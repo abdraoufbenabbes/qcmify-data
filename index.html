@@ -92,9 +92,26 @@ button{font-family:inherit}
 .site-header{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--bg) 94%,transparent);border-bottom:1px solid var(--border)}
 @supports not (background:color-mix(in srgb,red,blue)){.site-header{background:var(--bg)}}
 .site-header .container{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;color:var(--text);cursor:pointer;background:none;border:none;padding:0}
+.header-left{display:flex;align-items:center;gap:6px;min-width:0}
+.logo{display:flex;align-items:center;flex:none;color:var(--text);cursor:pointer;background:none;border:none;padding:0}
 .logo-mark{width:30px;height:30px;background:linear-gradient(135deg,var(--accent),#20b2aa);border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:15px;letter-spacing:-.02em}
-.logo-text{font-weight:600;font-size:16px;letter-spacing:-.02em}
+.header-i7,.header-tg{width:34px;height:34px;flex:none;display:flex;align-items:center;justify-content:center;background:transparent;border:none;border-radius:50%;color:var(--text-2);transition:background .2s var(--ease),color .2s var(--ease),transform .2s var(--ease)}
+.header-i7{position:relative;border-radius:9px}
+.header-i7 img{width:26px;height:26px;border-radius:7px;display:block}
+.header-i7:hover{background:rgba(46,126,151,.12);transform:translateY(-1px)}
+.header-i7:active{transform:translateY(0)}
+.header-i7:focus-visible,.header-tg:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.header-sep{width:1px;height:20px;flex:none;background:var(--border-2);margin:0 2px}
+.header-tg{position:relative;border-radius:50%}
+.header-tg::before{content:"";position:absolute;inset:2px;border-radius:50%;background:transparent;transition:background .2s var(--ease);pointer-events:none}
+.header-tg:hover{color:#229ED9}
+.header-tg:hover::before{background:rgba(41,171,226,.14)}
+html.theme-dark .header-tg:hover::before{background:rgba(41,171,226,.2)}
+.header-tg svg{position:relative;z-index:1;width:17px;height:17px}
+.i7-bubble{--bubble-bg:rgba(255,255,255,.86);position:absolute;top:calc(100% + 8px);left:0;z-index:4;width:max-content;max-width:min(190px,calc(100vw - 68px));padding:7px 11px;border:1px solid var(--border-2);border-radius:9px;background:var(--bubble-bg);color:var(--text-2);box-shadow:var(--shadow-md);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-size:11px;font-weight:600;line-height:1.3;letter-spacing:0;text-align:center;cursor:pointer;transition:opacity .28s var(--ease)}
+.i7-bubble.is-dismissed{opacity:0;pointer-events:none}
+.i7-bubble::before{content:"";position:absolute;left:17px;top:-5px;width:9px;height:9px;transform:rotate(45deg);background:var(--bubble-bg);border-left:1px solid var(--border-2);border-top:1px solid var(--border-2)}
+html.theme-dark .i7-bubble{--bubble-bg:rgba(24,14,38,.9)}
 .header-right{display:flex;align-items:center;gap:8px}
 .lang-toggle{display:inline-flex;background:rgba(0,0,0,.05);border-radius:var(--radius-pill);padding:3px;gap:2px}
 html.theme-dark .lang-toggle{background:rgba(255,255,255,.06)}
@@ -459,9 +476,32 @@ html.theme-dark .q-copy:hover{background:rgba(255,255,255,.08)}
 .btn-primary{background:var(--accent-btn);color:#fff}
 .btn-primary:hover:not(:disabled){background:var(--accent-btn-hover)}
 
-#sound-btn .sound-off{display:none}
-#sound-btn[aria-pressed="false"] .sound-on{display:none}
-#sound-btn[aria-pressed="false"] .sound-off{display:block}
+/* ── v1.14.0 · Telegram promo (24 h dismiss / 30 d link reminder) ── */
+.tg-promo{width:min(440px,calc(100vw - 28px));max-width:440px;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);margin:auto;padding:0;border:0;border-radius:22px;background:transparent;color:var(--text);overflow:hidden;overscroll-behavior:contain}
+.tg-promo:not([open]){display:none}
+.tg-promo::backdrop{background:rgba(4,12,8,.62);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.tg-promo-card{position:relative;background:var(--card);border:1px solid var(--border-2);border-radius:22px;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto;box-shadow:0 24px 70px rgba(0,0,0,.35),0 2px 10px rgba(0,0,0,.14);animation:tgPromoIn .32s var(--ease-out)}
+.tg-promo-poster{display:block;background:#073a22;color:#eafff1}
+.tg-promo-poster img{display:block;width:100%;height:auto;aspect-ratio:880/660}
+.tg-promo-poster:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.tg-promo-close{position:absolute;top:10px;right:10px;z-index:2;width:34px;height:34px;display:grid;place-items:center;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(6,20,12,.5);color:#fff;cursor:pointer;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:background .2s var(--ease)}
+.tg-promo-close:hover{background:rgba(6,20,12,.75)}
+.tg-promo-close:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.tg-promo-close svg{width:16px;height:16px}
+.tg-promo-close::before{content:"";position:absolute;inset:-5px;border-radius:50%}
+.tg-promo-body{padding:14px 16px 14px}
+.tg-promo-cta{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;min-height:48px;padding:12px 18px;border-radius:var(--radius-pill);background:var(--accent-btn);color:#fff;text-decoration:none;font-size:15px;font-weight:700;letter-spacing:-.01em;box-shadow:0 6px 18px rgba(21,122,55,.22);transition:background .2s var(--ease),transform .2s var(--ease)}
+.tg-promo-cta:hover{background:var(--accent-btn-hover);transform:translateY(-1px)}
+.tg-promo-cta:active{transform:translateY(0)}
+.tg-promo-cta:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.tg-promo-cta svg{width:18px;height:18px;flex:none}
+.tg-promo-already{display:block;margin:8px auto 0;padding:5px 8px;border:0;border-radius:7px;background:none;color:var(--text-3);font-family:inherit;font-size:12.5px;font-weight:600;line-height:1.4;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;cursor:pointer;transition:color .2s var(--ease)}
+.tg-promo-already:hover{color:var(--text)}
+.tg-promo-already:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+body.tg-promo-open{overflow:hidden}
+@keyframes tgPromoIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.tg-promo-card{animation:none}.tg-promo-cta,.tg-promo-already{transition:none}}
+@media print{.tg-promo{display:none !important}}
 
 @media print{
   .site-header,.controls,.back-to-filters,footer,.exam-bar,.exam-actions,.empty,.skip-link,.route-loading,.tag-repeat,.repeat-nav,.q-copy{display:none !important}
@@ -501,10 +541,19 @@ html.theme-dark .q-copy:hover{background:rgba(255,255,255,.08)}
 
 <header class="site-header">
   <div class="container">
-    <button class="logo" data-action="home" aria-label="QCMify">
-      <span class="logo-mark">Q</span>
-      <span class="logo-text">QCMify</span>
-    </button>
+    <div class="header-left">
+      <button class="logo" data-action="home" aria-label="QCMify">
+        <span class="logo-mark">Q</span>
+      </button>
+      <a class="header-i7" id="header-i7" href="https://abdraoufbenabbes.github.io/i7ssen-academy/" target="_blank" rel="noopener noreferrer" aria-label="Découvrez notre nouvelle plateforme — i7ssen Academy" title="Découvrez notre nouvelle plateforme — i7ssen Academy">
+        <img src="i7ssen-icon.png" alt="" width="26" height="26" draggable="false">
+        <span class="i7-bubble" id="i7-bubble" aria-hidden="true">Découvrez notre nouvelle plateforme</span>
+      </a>
+      <span class="header-sep" aria-hidden="true"></span>
+      <a class="header-tg" id="header-tg" href="https://t.me/QCMify" target="_blank" rel="noopener noreferrer" aria-label="Canal Telegram QCMify" title="Canal Telegram QCMify">
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+      </a>
+    </div>
     <div class="header-right">
       <div class="lang-toggle" role="group" aria-label="Language">
         <button id="lang-fr" class="active" data-lang="fr" aria-pressed="true">FR</button>
@@ -513,10 +562,6 @@ html.theme-dark .q-copy:hover{background:rgba(255,255,255,.08)}
       <button class="theme-btn" id="theme-btn" aria-label="Changer de thème">
         <svg class="moon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
         <svg class="sun" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
-      </button>
-      <button class="theme-btn" id="sound-btn" aria-label="Effets sonores" aria-pressed="true">
-        <svg class="sound-on" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
-        <svg class="sound-off" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="m16 9 6 6"/><path d="m22 9-6 6"/></svg>
       </button>
     </div>
   </div>
@@ -704,6 +749,26 @@ html.theme-dark .q-copy:hover{background:rgba(255,255,255,.08)}
   <p><b>QCMify</b> · <span id="footer-tag">Banque de QCM</span> · 2026 · <span class="app-version" id="footer-version"></span></p>
 </footer>
 
+<!-- v1.14.0 · Telegram promo — 24 h after dismissal, 30 d after a channel visit -->
+<dialog class="tg-promo" id="tg-promo" aria-labelledby="tg-promo-title">
+  <div class="tg-promo-card">
+    <button class="tg-promo-close" id="tg-promo-close" type="button" aria-label="Fermer">
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+    <a class="tg-promo-poster" id="tg-promo-poster" href="https://t.me/QCMify" target="_blank" rel="noopener noreferrer">
+      <img id="tg-promo-img" src="telegram-poster.svg" width="880" height="660" alt="QCMify sur Telegram — nouveaux QCM, mises à jour et annonces de la plateforme">
+    </a>
+    <div class="tg-promo-body">
+      <h2 class="sr-only" id="tg-promo-title">QCMify sur Telegram</h2>
+      <a class="tg-promo-cta" id="tg-promo-cta" href="https://t.me/QCMify" target="_blank" rel="noopener noreferrer">
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+        <span id="tg-promo-cta-label">Abonnez-vous maintenant</span>
+      </a>
+      <button class="tg-promo-already" id="tg-promo-already" type="button">Déjà abonné</button>
+    </div>
+  </div>
+</dialog>
+
 <script>
 'use strict';
 
@@ -753,9 +818,21 @@ html.theme-dark .q-copy:hover{background:rgba(255,255,255,.08)}
        long jumps center the target reliably
      · tap sound on every click, selectable option text, top-screen toast, and a
        theme-matched glow on “intelligemment”
+   v1.15.0 — leaner header:
+     · removed the wordmark and the in-app sound switch; the logo mark alone
+       returns home and device volume is the only mute control
+     · i7ssen Academy icon + thin rule + Telegram channel link, with a frosted
+       “Découvrez notre nouvelle plateforme” callout under the i7ssen icon
+   v1.15.1 — header follow-ups:
+     · i7ssen icon + callout open the live GitHub Pages site
+     · callout fades on click and stays hidden via qcm-i7-seen
+     · Telegram hover halo tightened to a centred 30 px circle
+   v1.16.0 — year-5 endocrinology:
+     · 498 exam questions (2020–2026), mapped to the 18 core courses and the
+       TD review themes; manifest count + data version refreshed
    ════════════════════════════════════════════════════════════════ */
 
-const APP_VERSION = "1.12.0";
+const APP_VERSION = "1.16.0";
 /* Relative on purpose: the app, questions/ and manifest.json ship from the same
    origin. Absolute URLs made previews/localhost fetch cross-origin, which the
    service worker then refused to cache, so banks were not available offline.
@@ -768,7 +845,7 @@ const DATA_BASE = location.protocol === 'file:'
 const DATA_DIR = 'questions/';
 /* Bump DATA_VERSION only when the question banks change: the app version must not
    force every returning client to re-download ~1.3 MB of JSON after a code patch. */
-const DATA_VERSION = '6';
+const DATA_VERSION = '8';
 const DATA_VERSION_QS = '?v=' + DATA_VERSION;
 const MANIFEST_URL = DATA_BASE + DATA_DIR + 'manifest.json' + DATA_VERSION_QS;
 /* Delay between two cards entering, in ms. 60 ms keeps the cascade snappy. */
@@ -865,7 +942,8 @@ const T = {
     loadError: 'Chargement impossible · touchez pour réessayer',
     unitsHeader: 'Unités', modulesHeader: 'Modules',
     footerTag: 'Banque de QCM',
-    themeLabel: 'Changer de thème', sortYearLabel: 'Trier par année', soundLabel: 'Effets sonores',
+    themeLabel: 'Changer de thème', sortYearLabel: 'Trier par année',
+    i7HeaderLabel: 'Découvrez notre nouvelle plateforme — i7ssen Academy', i7Bubble: 'Découvrez notre nouvelle plateforme',
     welcomeTitle: 'Prêt à réviser ?',
     welcomeSub: (n) => `${n} questions disponibles · filtrez ci-dessus, ou partez directement :`,
     showAll: 'Tout afficher',
@@ -911,7 +989,13 @@ const T = {
     examAgain: 'Nouvelle série',
     examQuit: 'Quitter',
     examEmpty: 'Aucune question dans ce filtre',
-    updateReady: 'Nouvelle version disponible · touchez pour recharger'
+    updateReady: 'Nouvelle version disponible · touchez pour recharger',
+    tgTitle: 'QCMify sur Telegram',
+    tgPromoAlt: 'QCMify sur Telegram — nouveaux QCM, mises à jour et annonces de la plateforme',
+    tgPromoCta: 'Abonnez-vous maintenant',
+    tgPromoAlready: 'Déjà abonné',
+    tgHeaderLabel: 'Canal Telegram QCMify',
+    tgPromoClose: 'Fermer'
   },
   en: {
     heroBadge: 'QCM Bank',
@@ -958,7 +1042,8 @@ const T = {
     loadError: 'Could not load · tap to retry',
     unitsHeader: 'Units', modulesHeader: 'Modules',
     footerTag: 'QCM Bank',
-    themeLabel: 'Toggle theme', sortYearLabel: 'Sort by year', soundLabel: 'Sound effects',
+    themeLabel: 'Toggle theme', sortYearLabel: 'Sort by year',
+    i7HeaderLabel: 'Discover our new platform — i7ssen Academy', i7Bubble: 'Discover our new platform',
     welcomeTitle: 'Ready to review?',
     welcomeSub: (n) => `${n} questions available · filter above, or jump straight in:`,
     showAll: 'Show all',
@@ -1004,7 +1089,13 @@ const T = {
     examAgain: 'New set',
     examQuit: 'Leave',
     examEmpty: 'No question in this filter',
-    updateReady: 'New version available · tap to reload'
+    updateReady: 'New version available · tap to reload',
+    tgTitle: 'QCMify on Telegram',
+    tgPromoAlt: 'QCMify on Telegram — new QCMs, updates and platform announcements',
+    tgPromoCta: 'Subscribe now',
+    tgPromoAlready: 'Already subscribed',
+    tgHeaderLabel: 'QCMify Telegram channel',
+    tgPromoClose: 'Close'
   }
 };
 
@@ -1707,8 +1798,7 @@ const state = {
   checkedQuestions: {},
   modulePhase: 'welcome',
   visibleCount: 0,
-  exam: null,
-  sound: (function () { try { return localStorage.getItem('qcm-sound') !== 'off'; } catch (e) { return true; } })()
+  exam: null
 };
 
 let msYear = null, msRot = null, msUnit = null, msLesson = null;
@@ -2267,6 +2357,18 @@ function runToastAction() {
 }
 
 /* ════════════ PAGE CHROME (language-dependent, view-independent) ════════════ */
+const I7_SEEN_KEY = 'qcm-i7-seen';
+
+function i7BubbleWasSeen() {
+  try { return localStorage.getItem(I7_SEEN_KEY) === '1'; } catch (e) { return false; }
+}
+
+function dismissI7Bubble() {
+  const bubble = $('i7-bubble');
+  if (bubble) bubble.classList.add('is-dismissed');
+  try { localStorage.setItem(I7_SEEN_KEY, '1'); } catch (e) {}
+}
+
 function renderChrome() {
   const L = state.lang;
   document.documentElement.lang = L;
@@ -2287,7 +2389,22 @@ function renderChrome() {
   $('footer-contact-text').textContent = t('footerContact');
   $('footer-tag').textContent = t('footerTag');
   $('theme-btn').setAttribute('aria-label', t('themeLabel'));
-  syncSoundButton();
+  const headerTg = $('header-tg');
+  if (headerTg) {
+    headerTg.setAttribute('aria-label', t('tgHeaderLabel'));
+    headerTg.title = t('tgHeaderLabel');
+  }
+  const headerI7 = $('header-i7');
+  if (headerI7) {
+    headerI7.setAttribute('aria-label', t('i7HeaderLabel'));
+    headerI7.title = t('i7HeaderLabel');
+  }
+  const i7Bubble = $('i7-bubble');
+  if (i7Bubble) {
+    i7Bubble.textContent = t('i7Bubble');
+    if (i7BubbleWasSeen()) i7Bubble.classList.add('is-dismissed');
+  }
+  localizeTelegramPromo();
   $('f-search').setAttribute('aria-label', t('searchLabel'));
   ['fr', 'en'].forEach(l => {
     const b = $('lang-' + l);
@@ -3173,7 +3290,6 @@ const TAP_STYLE = (() => {
   try { v = new URLSearchParams(location.search).get('tap'); } catch (e) { /* very old browser */ }
   return TAP_STYLES.includes(v) ? v : 'pop';
 })();
-const SOUND_KEY = 'qcm-sound';
 let audioCtx = null;
 let clickNoise = null;
 
@@ -3242,13 +3358,12 @@ function noiseTick(ctx, at, cutoff, dur, peak) {
 /* Play only once the AudioContext is running. Scheduling while it is
    suspended was the intermittent “no click sound” bug on mobile. */
 function withAudio(run) {
-  if (!state.sound) return;
   const ctx = ensureAudio();
   if (!ctx) return;
   if (ctx.state === 'suspended') {
     const resumed = ctx.resume();
     if (resumed && typeof resumed.then === 'function') {
-      resumed.then(() => { if (state.sound) run(ctx); }).catch(() => {});
+      resumed.then(() => run(ctx)).catch(() => {});
     } else {
       run(ctx);
     }
@@ -3291,26 +3406,6 @@ function playResult(kind) {
       tone(ctx, 190, t + 0.09, 0.24, 0.09, 'triangle');
     }
   });
-}
-
-function syncSoundButton() {
-  const btn = $('sound-btn');
-  if (!btn) return;
-  btn.setAttribute('aria-pressed', String(!!state.sound));
-  btn.setAttribute('aria-label', t('soundLabel'));
-  btn.title = t('soundLabel');
-}
-
-function toggleSound() {
-  if (state.sound) {
-    playClick();            // audible confirmation before going quiet
-    state.sound = false;
-  } else {
-    state.sound = true;
-    playClick();
-  }
-  try { localStorage.setItem(SOUND_KEY, state.sound ? 'on' : 'off'); } catch (e) {}
-  syncSoundButton();
 }
 
 /* ════════════ THEME ════════════ */
@@ -3815,13 +3910,14 @@ function quitExam() {
    handler can stop propagation). The validate button is skipped — it gets the
    answer motif instead. */
 document.addEventListener('click', (e) => {
-  if (!state.sound) return;
   if (!e.target || !e.target.closest) return;
-  if (e.target.closest('[data-validate-qid]') || e.target.closest('#sound-btn')) return;
+  if (e.target.closest('[data-validate-qid]')) return;
   playClick();
 }, true);
 
 document.addEventListener('click', (e) => {
+  const i7Link = e.target.closest('#header-i7');
+  if (i7Link) dismissI7Bubble();
   const toastEl = e.target.closest('#toast.actionable');
   if (toastEl) { runToastAction(); return; }
   const cardHit = e.target.closest('.q-card');
@@ -3846,8 +3942,6 @@ document.addEventListener('click', (e) => {
 
   const themeBtn = e.target.closest('#theme-btn');
   if (themeBtn) { toggleTheme(themeBtn); return; }
-
-  if (e.target.closest('#sound-btn')) { toggleSound(); return; }
 
   if (e.target.closest('#search-clear')) { clearSearch(); return; }
 
@@ -4033,6 +4127,127 @@ function registerServiceWorker() {
   });
 }
 
+/* ════════════ TELEGRAM PROMO (24 h dismiss / 30 d reminder) ════════════ */
+const TG_PROMO_KEY = 'qcm-tg-promo';
+const TG_PROMO_DAY = 24 * 60 * 60 * 1000;
+const TG_PROMO_MONTH = 30 * TG_PROMO_DAY;
+const TG_PROMO_DELAY = 900;
+let tgPromoShown = false;
+let tgPromoState;
+
+function readTgPromo() {
+  if (tgPromoState !== undefined) return tgPromoState;
+  try {
+    const saved = JSON.parse(localStorage.getItem(TG_PROMO_KEY) || 'null');
+    if (!saved) {
+      tgPromoState = null;
+    } else if (saved.v === 2) {
+      tgPromoState = saved;
+    } else {
+      /* v1 stored `clicked` after a channel click; honour that old "never". */
+      const at = Number(saved.at) || 0;
+      tgPromoState = saved.clicked
+        ? { v: 2, stop: true, mode: 'stop', at, nextAt: 0 }
+        : { v: 2, stop: false, mode: 'day', at, nextAt: at ? at + TG_PROMO_DAY : 0 };
+    }
+  } catch (e) {
+    tgPromoState = null;
+  }
+  return tgPromoState;
+}
+
+function saveTgPromo(patch) {
+  const now = Date.now();
+  const saved = readTgPromo() || {};
+  tgPromoState = Object.assign(
+    { v: 2, stop: false, mode: 'day', at: now, nextAt: 0 },
+    saved,
+    patch,
+    { v: 2, at: now }
+  );
+  try { localStorage.setItem(TG_PROMO_KEY, JSON.stringify(tgPromoState)); } catch (e) {
+    /* private mode: the in-memory state still controls this session */
+  }
+}
+
+function tgPromoDue() {
+  if (tgPromoShown) return false;
+  const saved = readTgPromo();
+  if (!saved) return true;
+  if (saved.stop) return false;
+  return !saved.nextAt || Date.now() >= Number(saved.nextAt);
+}
+
+function noteTgPromoShown() {
+  tgPromoShown = true;
+  const saved = readTgPromo();
+  /* A monthly reminder keeps its monthly cadence if it is ignored. */
+  const mode = saved && saved.mode === 'link' ? 'link' : 'day';
+  saveTgPromo({ mode, nextAt: Date.now() + (mode === 'link' ? TG_PROMO_MONTH : TG_PROMO_DAY) });
+}
+
+function localizeTelegramPromo() {
+  if (!$('tg-promo')) return;
+  $('tg-promo-title').textContent = t('tgTitle');
+  $('tg-promo-img').alt = t('tgPromoAlt');
+  $('tg-promo-cta-label').textContent = t('tgPromoCta');
+  $('tg-promo-already').textContent = t('tgPromoAlready');
+  $('tg-promo-close').setAttribute('aria-label', t('tgPromoClose'));
+}
+
+function closeTelegramPromo() {
+  const dlg = $('tg-promo');
+  if (dlg && dlg.open) dlg.close();
+}
+
+function dismissTelegramPromo() {
+  saveTgPromo({ stop: false, mode: 'day', nextAt: Date.now() + TG_PROMO_DAY });
+  closeTelegramPromo();
+}
+
+function followTelegramPromo() {
+  /* A channel visit is real interest, but not proof of a subscription:
+     remind again in a month unless the user says they already subscribed. */
+  saveTgPromo({ stop: false, mode: 'link', nextAt: Date.now() + TG_PROMO_MONTH });
+  closeTelegramPromo();
+}
+
+function alreadySubscribedTelegramPromo() {
+  saveTgPromo({ stop: true, mode: 'stop', nextAt: 0 });
+  closeTelegramPromo();
+}
+
+function showTelegramPromo() {
+  if (state.view !== 'home' || state.exam) return;
+  /* A module deep link must never be interrupted, even while its bank loads. */
+  if (location.hash.indexOf('#module=') === 0) return;
+  if (!tgPromoDue()) return;
+  const dlg = $('tg-promo');
+  if (!dlg || typeof dlg.showModal !== 'function' || dlg.open) return;
+  localizeTelegramPromo();
+  try { dlg.showModal(); } catch (e) { return; }
+  document.body.classList.add('tg-promo-open');
+  noteTgPromoShown();
+}
+
+const tgPromoDlg = $('tg-promo');
+if (tgPromoDlg) {
+  $('tg-promo-close').addEventListener('click', dismissTelegramPromo);
+  $('tg-promo-poster').addEventListener('click', followTelegramPromo);
+  $('tg-promo-cta').addEventListener('click', followTelegramPromo);
+  $('tg-promo-already').addEventListener('click', alreadySubscribedTelegramPromo);
+  tgPromoDlg.addEventListener('click', e => { if (e.target === tgPromoDlg) dismissTelegramPromo(); });
+  tgPromoDlg.addEventListener('cancel', e => { e.preventDefault(); dismissTelegramPromo(); });
+  tgPromoDlg.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { e.preventDefault(); dismissTelegramPromo(); }
+  });
+  /* Keep the scroll lock in sync with every close path (button, backdrop,
+     Escape, native close) rather than relying on a single event. */
+  new MutationObserver(() => {
+    if (!tgPromoDlg.open) document.body.classList.remove('tg-promo-open');
+  }).observe(tgPromoDlg, { attributes: true, attributeFilter: ['open'] });
+}
+
 /* ════════════ INIT ════════════ */
 function runRoute() {
   if (suppressHashRoute) { suppressHashRoute = false; return Promise.resolve(); }
@@ -4044,6 +4259,9 @@ syncThemeColor();
 $('footer-version').textContent = 'v' + APP_VERSION;   // support: "which build do you see?"
 runRoute();
 registerServiceWorker();
+
+/* Give the home screen a short beat to paint; the cadence is stored separately. */
+setTimeout(showTelegramPromo, TG_PROMO_DELAY);
 
 if (DEBUG) console.info('[QCMify] v' + APP_VERSION + ' · data source: ' + DATA_BASE);
 </script>

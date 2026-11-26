@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 660" width="880" height="660" role="img" aria-labelledby="tg-poster-title tg-poster-desc">
+  <title id="tg-poster-title">QCMify sur Telegram</title>
+  <desc id="tg-poster-desc">Rejoignez le canal officiel QCMify sur Telegram : nouveaux QCM, mises à jour et annonces de la plateforme.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a4f2d"/>
+      <stop offset=".55" stop-color="#073a22"/>
+      <stop offset="1" stop-color="#041f13"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#34c759" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#34c759" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2aabee" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#2aabee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#d8ffe5" opacity=".12"/>
+    </pattern>
+  </defs>
+
+  <rect width="880" height="660" fill="url(#bg)"/>
+  <rect width="880" height="660" fill="url(#dots)"/>
+  <ellipse cx="716" cy="128" rx="360" ry="270" fill="url(#glow)"/>
+  <ellipse cx="820" cy="590" rx="300" ry="240" fill="url(#glow2)"/>
+  <path d="M-80 660 380 0h120L40 660Z" fill="#ffffff" opacity=".022"/>
+
+  <!-- watermark -->
+  <g fill="none" stroke="#8cf0b0">
+    <circle cx="756" cy="336" r="206" stroke-opacity=".10"/>
+    <circle cx="756" cy="336" r="268" stroke-opacity=".055"/>
+  </g>
+  <text x="756" y="452" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="300" font-weight="800" fill="#ffffff" opacity=".028">Q</text>
+
+  <!-- decorative answer cards -->
+  <g transform="rotate(7 744 350)" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+    <g opacity=".95">
+      <rect x="636" y="176" width="208" height="120" rx="18" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".14"/>
+      <circle cx="664" cy="208" r="13" fill="#ffffff" fill-opacity=".15"/>
+      <text x="664" y="213" text-anchor="middle" font-size="12" font-weight="700" fill="#E9FFF0">A</text>
+      <rect x="686" y="199" width="128" height="8" rx="4" fill="#ffffff" opacity=".24"/>
+      <rect x="686" y="217" width="86" height="7" rx="3.5" fill="#ffffff" opacity=".14"/>
+      <rect x="664" y="246" width="150" height="7" rx="3.5" fill="#ffffff" opacity=".11"/>
+      <rect x="664" y="262" width="110" height="7" rx="3.5" fill="#ffffff" opacity=".11"/>
+    </g>
+    <g>
+      <rect x="672" y="312" width="202" height="124" rx="18" fill="#8cf0b0" fill-opacity=".13" stroke="#8cf0b0" stroke-opacity=".55"/>
+      <circle cx="700" cy="344" r="13" fill="#8cf0b0"/>
+      <text x="700" y="349" text-anchor="middle" font-size="12" font-weight="800" fill="#06351f">B</text>
+      <rect x="722" y="335" width="118" height="8" rx="4" fill="#ffffff" opacity=".34"/>
+      <rect x="722" y="353" width="78" height="7" rx="3.5" fill="#ffffff" opacity=".18"/>
+      <rect x="700" y="382" width="132" height="7" rx="3.5" fill="#ffffff" opacity=".16"/>
+      <circle cx="836" cy="400" r="13" fill="#8cf0b0"/>
+      <path d="m830 400 4.2 4.2 8-8.4" fill="none" stroke="#06351f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g opacity=".8">
+      <rect x="620" y="456" width="198" height="106" rx="18" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".12"/>
+      <circle cx="648" cy="486" r="12" fill="#ffffff" fill-opacity=".13"/>
+      <text x="648" y="491" text-anchor="middle" font-size="11" font-weight="700" fill="#E9FFF0">C</text>
+      <rect x="670" y="478" width="104" height="7" rx="3.5" fill="#ffffff" opacity=".17"/>
+      <rect x="670" y="495" width="76" height="6" rx="3" fill="#ffffff" opacity=".10"/>
+      <rect x="648" y="522" width="130" height="6" rx="3" fill="#ffffff" opacity=".09"/>
+    </g>
+  </g>
+
+  <!-- header -->
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
+    <rect x="64" y="46" width="58" height="58" rx="17" fill="#f2fff7"/>
+    <text x="93" y="88" text-anchor="middle" font-size="38" font-weight="800" fill="#0a4f2d">Q</text>
+    <text x="136" y="86" font-size="29" font-weight="700" letter-spacing="-.7" fill="#ffffff">QCMify</text>
+
+  </g>
+
+  <!-- copy -->
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
+    <text x="64" y="166" font-size="18" font-weight="700" letter-spacing="3" fill="#8cf0b0">LE CANAL OFFICIEL</text>
+    <text x="64" y="236" font-size="56" font-weight="800" letter-spacing="-1.8" fill="#f4fff8">Toute l'actu QCMify</text>
+    <text x="64" y="300" font-size="56" font-weight="800" letter-spacing="-1.8" fill="#8cf0b0">sur Telegram.</text>
+    <text x="64" y="344" font-size="26" font-weight="400" fill="#d5ecdc">Nouveaux QCM, mises à jour et annonces</text>
+    <text x="64" y="376" font-size="26" font-weight="400" fill="#d5ecdc">de la plateforme, directement sur Telegram.</text>
+
+    <g font-size="21" font-weight="600">
+      <rect x="64" y="410" width="190" height="46" rx="23" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".16"/>
+      <circle cx="88" cy="433" r="4.5" fill="#8cf0b0"/>
+      <text x="104" y="440" fill="#eafff1">Nouveaux QCM</text>
+
+      <rect x="266" y="410" width="178" height="46" rx="23" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".16"/>
+      <circle cx="290" cy="433" r="4.5" fill="#8cf0b0"/>
+      <text x="306" y="440" fill="#eafff1">Mises à jour</text>
+
+      <rect x="456" y="410" width="146" height="46" rx="23" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".16"/>
+      <circle cx="480" cy="433" r="4.5" fill="#8cf0b0"/>
+      <text x="496" y="440" fill="#eafff1">Annonces</text>
+    </g>
+
+    <!-- handle -->
+    <rect x="64" y="532" width="372" height="86" rx="22" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".17"/>
+    <circle cx="108" cy="575" r="25" fill="#2aabee"/>
+    <g transform="translate(95 562) scale(.92)">
+      <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z" fill="#ffffff"/>
+    </g>
+    <text x="148" y="569" font-size="22" font-weight="700" fill="#ffffff">@QCMify</text>
+    <text x="148" y="594" font-size="16" font-weight="500" fill="#a9d6bb">t.me/QCMify</text>
+    <path d="M394 575h16M404 569l6 6-6 6" fill="none" stroke="#8cf0b0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

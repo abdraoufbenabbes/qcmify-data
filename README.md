@@ -1,4 +1,4 @@
-# QCMify — app + tooling (v1.12.0)
+# QCMify — app + tooling (v1.16.0)
 
 The revision app plus the development tooling around it. The app itself is still a
 single `index.html` with no runtime dependencies; everything else is only needed
@@ -15,6 +15,8 @@ qcmify/
 ├── icon-maskable-512.png      maskable icon (safe-zone padding)
 ├── apple-touch-icon.png       iOS home-screen icon (180×180)
 ├── og-image.png               social preview (1200×630)
+├── telegram-poster.svg        Telegram promo poster (880×660)
+├── i7ssen-icon.png            i7ssen Academy header icon (48×48)
 ├── package.json               dev scripts only
 ├── tests/
 │   ├── run.mjs                unit suite (60 checks)
@@ -40,6 +42,46 @@ Open `index.html` in a browser. Three behaviours to know:
   `questions/` folder, so previews and mirrors work without editing the code.
 - **Old question links** (`index.html#module=neurologie&q=<hash>`) still resolve
   if you already have one, but the app no longer generates new per-question links.
+
+## What changed in 1.16.0
+
+- **Endocrinology for year 5.** Added 498 exam questions from 2020–2026,
+  organized into the 18 core courses and the TD review themes.
+- **Data refresh.** The module now appears in year 5 with its own question and
+  lesson counts; `DATA_VERSION` moved to 7 so returning clients fetch the new
+  bank.
+
+## What changed in 1.15.1
+
+- **i7ssen goes live.** The header icon and its callout now open
+  `https://abdraoufbenabbes.github.io/i7ssen-academy/`.
+- **Callout retires after use.** Clicking the icon or the bubble fades it out and
+  stores `qcm-i7-seen`, so it stays gone for returning visitors.
+- **Tighter Telegram hover.** The halo is a centred 30 px circle with no 1 px
+  lift, so it lines up with the icon and the rest of the row.
+
+## What changed in 1.15.0
+
+- **Leaner top bar.** The “QCMify” wordmark and the in-app sound switch are gone;
+  the mark alone returns home, and the device volume is the only mute control.
+  An i7ssen Academy icon now sits beside it, then a thin rule, then the Telegram
+  channel icon, with a frosted callout below it reading “Découvrez notre nouvelle
+  plateforme” (“Discover our new platform” in English).
+
+## What changed in 1.14.0
+
+- **Faster, smarter Telegram nudge.** The prompt now opens about 0.9 s after the
+  first paint instead of after 2.4 s. Closing it with X, the backdrop or Escape
+  brings it back after 24 hours. Visiting the channel via the poster or
+  “Abonnez-vous maintenant” schedules a 30-day reminder; the new “Déjà abonné”
+  link below the button stops it permanently. The last action is stored under
+  `qcm-tg-promo` (`{ v, stop, mode, at, nextAt }`); old `{ at, clicked: true }`
+  entries remain permanently suppressed.
+- **Top-bar channel link.** A Telegram icon sits just after the QCMify logo and
+  opens `https://t.me/QCMify` in a new tab.
+- **Self-contained poster.** `telegram-poster.svg` (880×660) uses the app palette
+  and is precached by the service worker. Both the poster and the
+  “Abonnez-vous maintenant” button open the channel in a new tab.
 
 ## What changed in 1.12.0
 
@@ -177,8 +219,8 @@ fallback.
 **Polish**
 - Inter webfont and the original font stack; the logo mark is a text glyph.
 - Dark theme, with green `--success`.
-- Web Audio sound effects, no audio files; choice remembered (`qcm-sound`) and
-  tap timbre selectable with `?tap=pop|tick|tock`.
+- Web Audio sound effects, no audio files; device volume is the only mute control,
+  and tap timbre is selectable with `?tap=pop|tick|tock`.
 - Offline shell is network-first; banks are stale-while-revalidate, versioned by
   `?v=DATA_VERSION`.
 - `?debug` enables informational console logs.
