@@ -1,4 +1,4 @@
-# QCMify — app + tooling (v1.16.0)
+# QCMify — app + tooling (v1.16.1)
 
 The revision app plus the development tooling around it. The app itself is still a
 single `index.html` with no runtime dependencies; everything else is only needed
@@ -43,12 +43,20 @@ Open `index.html` in a browser. Three behaviours to know:
 - **Old question links** (`index.html#module=neurologie&q=<hash>`) still resolve
   if you already have one, but the app no longer generates new per-question links.
 
+## What changed in 1.16.1
+
+- **Uro-nephrology rebuilt for year 5.** Replaced the old 435-question bank
+  with 616 questions from all 15 provided papers (2021–2026), organized into
+  the 16 core courses and the 9 TD review themes.
+- **Data refresh.** Manifest counts now report 616 questions and 25 active
+  lessons; `DATA_VERSION` moved to 9 so returning clients fetch the new bank.
+
 ## What changed in 1.16.0
 
 - **Endocrinology for year 5.** Added 498 exam questions from 2020–2026,
   organized into the 18 core courses and the TD review themes.
 - **Data refresh.** The module now appears in year 5 with its own question and
-  lesson counts; `DATA_VERSION` moved to 7 so returning clients fetch the new
+  lesson counts; `DATA_VERSION` moved to 8 so returning clients fetch the new
   bank.
 
 ## What changed in 1.15.1
@@ -112,7 +120,8 @@ Open `index.html` in a browser. Three behaviours to know:
   `content-visibility:auto`, and the expensive fixed/backdrop-filter backgrounds
   were removed. The home-card cascade is 60 ms instead of 300 ms.
 - **Generated manifest included.** `questions/manifest.json` now lists the six
-  current banks (3,576 questions) so opening a year does not prefetch every bank.
+  banks available then (3,576 questions) so opening a year does not prefetch every
+  bank.
   Copy it into the data repo alongside the bank folders; regenerate it when the
   banks change.
 
