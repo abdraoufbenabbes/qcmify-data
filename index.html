@@ -879,6 +879,10 @@ body.tg-promo-open{overflow:hidden}
         disagreed (dialysis, renal biopsy, kidney size, haematuria, IIEF-5)
       · clarified five stem/option/answer mismatches (paraneoplastic phosphate,
         stone imaging, obstructive anuria)
+    v1.18.1 — deep-link Telegram promo + Uro review flags:
+      · the Telegram poster now appears after the initial route on year and
+        module links too, not only on the home page
+      · 19 Uro–Nephro questions flagged for review; three wording fixes
     v1.18.0 — review flags + bank editor:
       · optional needsReview flag on a bank question; after verification, a
         light-red “Tu dois revérifier celui-ci” tag appears under the result and
@@ -897,7 +901,7 @@ body.tg-promo-open{overflow:hidden}
       · restored the original BE key on the CKD / renal-size question
    ════════════════════════════════════════════════════════════════ */
 
-const APP_VERSION = "1.18.0";
+const APP_VERSION = "1.18.1";
 /* Relative on purpose: the app, questions/ and manifest.json ship from the same
    origin. Absolute URLs made previews/localhost fetch cross-origin, which the
    service worker then refused to cache, so banks were not available offline.
@@ -4467,9 +4471,9 @@ function alreadySubscribedTelegramPromo() {
 }
 
 function showTelegramPromo() {
-  if (state.view !== 'home' || state.exam) return;
-  /* A module deep link must never be interrupted, even while its bank loads. */
-  if (location.hash.indexOf('#module=') === 0) return;
+  /* The promo belongs to the whole app, not only the home screen: a direct
+     year/module link is still a valid landing page. Never interrupt an exam. */
+  if (state.exam) return;
   if (!tgPromoDue()) return;
   const dlg = $('tg-promo');
   if (!dlg || typeof dlg.showModal !== 'function' || dlg.open) return;
@@ -4506,11 +4510,12 @@ window.addEventListener('hashchange', runRoute);
 renderChrome();
 syncThemeColor();
 $('footer-version').textContent = 'v' + APP_VERSION;   // support: "which build do you see?"
-runRoute();
+runRoute().finally(() => {
+  /* Give the landing view a short beat to paint, including after a deep link's
+     bank has loaded; the cadence is stored separately. */
+  setTimeout(showTelegramPromo, TG_PROMO_DELAY);
+});
 registerServiceWorker();
-
-/* Give the home screen a short beat to paint; the cadence is stored separately. */
-setTimeout(showTelegramPromo, TG_PROMO_DELAY);
 
 if (DEBUG) console.info('[QCMify] v' + APP_VERSION + ' · data source: ' + DATA_BASE);
 </script>

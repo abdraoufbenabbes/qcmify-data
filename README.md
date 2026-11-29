@@ -1,4 +1,4 @@
-# QCMify — app + tooling (v1.18.0)
+# QCMify — app + tooling (v1.18.1)
 
 The revision app plus the development tooling around it. The app itself is still a
 single `index.html` with no runtime dependencies; everything else is only needed
@@ -54,6 +54,19 @@ the opened file; other browsers download a corrected copy to replace in the repo
 The per-question **“Tu dois revérifier celui-ci”** checkbox stores an optional
 `needsReview: true` on that question. In quiz mode the flag stays invisible until
 the answer is verified, then shows the light-red review tag and card frame.
+
+## What changed in 1.18.1
+
+- **Telegram promo on deep links.** The poster now waits for the initial route
+  to finish and appears on year and module links too, not only on the home page.
+  It still never opens during a running exam.
+- **Uro–Nephro review flags.** Nineteen questions now carry
+  `needsReview: true` for a second look; no answer key was changed.
+- **Wording cleanup.** Terminal haematuria is now “Fin de miction”, the missing
+  2022 R3 alpha-receptor option has a real distractor, and the 2022 R1
+  CCB question no longer asks for “réponses fausses” after a negative stem.
+- **Data refresh.** `DATA_VERSION` moved to 16 so returning clients fetch the
+  flagged bank and wording fixes.
 
 ## What changed in 1.18.0
 
