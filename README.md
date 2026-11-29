@@ -1,4 +1,4 @@
-# QCMify — app + tooling (v1.17.1)
+# QCMify — app + tooling (v1.17.2)
 
 The revision app plus the development tooling around it. The app itself is still a
 single `index.html` with no runtime dependencies; everything else is only needed
@@ -42,6 +42,25 @@ Open `index.html` in a browser. Three behaviours to know:
   `questions/` folder, so previews and mirrors work without editing the code.
 - **Old question links** (`index.html#module=neurologie&q=<hash>`) still resolve
   if you already have one, but the app no longer generates new per-question links.
+
+## What changed in 1.17.2
+
+- **Uro-nephrology answer audit.** All 616 questions were revalidated
+  structurally, and every lesson section was reviewed for topical fit. Thirteen
+  answer keys were corrected across sixteen questions, including dialysis scope,
+  renal-biopsy indication, preserved kidney size, haematuria origin, hyperalgic
+  colic, retrograde ejaculation, IIEF-5, torsion pain, palpable prostate findings
+  and gross-haematuria drainage.
+- **Duplicate conflicts unified.** The two dialysis questions now both select
+  peritoneal dialysis + haemodialysis; the two renal-biopsy questions both select
+  “systematic in adults”; the two kidney-size questions both select ADPKD as the
+  false option; the two haematuria questions both select lithiasis + LGM.
+- **Clearer options.** The paraneoplastic phosphate option now reads
+  “hypophosphataemia”, the stone case uses non-contrast CT as the single
+  reference examination, and the obstructive-anuria case now offers urgent
+  percutaneous nephrostomy instead of open surgery.
+- **Data refresh.** `DATA_VERSION` moved to 12 so returning clients fetch the
+  corrected bank.
 
 ## What changed in 1.17.1
 

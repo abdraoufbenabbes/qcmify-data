@@ -797,7 +797,7 @@
         "L'amylose rénale",
         "La lithiase rénale"
       ],
-      "answer": "BE"
+      "answer": "AE"
     },
     {
       "year": 2022,
@@ -3391,7 +3391,7 @@
         "Pas de réponse aux AINS",
         "Ne répond pas aux agents morphiniques"
       ],
-      "answer": "D"
+      "answer": "C"
     },
     {
       "year": 2023,
@@ -3582,7 +3582,7 @@
       "text": "— Parmi les modifications biologiques suivantes évocatrices d'un syndrome paranéoplasique, lesquelles peuvent se rencontrer chez un malade porteur d'un cancer du rein ?",
       "options": [
         "Hypercalcémie.",
-        "Hypophosphorémie.",
+        "Hypophosphatémie.",
         "Polyglobulie.",
         "Hyperuricémie."
       ],
@@ -3872,7 +3872,7 @@
         "La transplantation rénale.",
         "Toutes ces réponses."
       ],
-      "answer": "D"
+      "answer": "AB"
     },
     {
       "year": 2024,
@@ -3924,7 +3924,7 @@
         "Est systématique chez l'adulte.",
         "Aucune de ces propositions."
       ],
-      "answer": "D"
+      "answer": "C"
     },
     {
       "year": 2024,
@@ -4600,7 +4600,7 @@
         "Prostate globalement douloureuse à la palpation",
         "Induration localisée d'un lobe prostatique"
       ],
-      "answer": "ABD"
+      "answer": "BD"
     },
     {
       "year": 2024,
@@ -5062,7 +5062,7 @@
         "L'éjaculation précoce est plus fréquente chez l'adulte jeune.",
         "Une baisse du taux de testostérone peut être à l'origine de troubles de la libido."
       ],
-      "answer": "ACD"
+      "answer": "CD"
     },
     {
       "year": 2025,
@@ -5114,7 +5114,7 @@
         "Fonction urinaire.",
         "Fonction testiculaire."
       ],
-      "answer": "AB"
+      "answer": "B"
     },
     {
       "year": 2025,
@@ -5340,7 +5340,7 @@
         "La polykystose rénale autosomique dominante.",
         "La thrombose de la veine rénale."
       ],
-      "answer": "C"
+      "answer": "D"
     },
     {
       "year": 2025,
@@ -5637,7 +5637,7 @@
       "text": "Parmi les modifications biologiques suivantes évocatrices d'un syndrome paranéoplasique, lesquelles peuvent se rencontrer chez un malade porteur d'un cancer du rein ?",
       "options": [
         "Hypocalcémie",
-        "Hyperphosphatémie",
+        "Hypophosphatémie",
         "Polyglobulie",
         "Hyperuricémie"
       ],
@@ -5732,7 +5732,7 @@
         "Réflexe crémastérien aboli",
         "Douleur non soulagée par la surélévation du testicule"
       ],
-      "answer": "BCD"
+      "answer": "ACD"
     },
     {
       "year": 2025,
@@ -5966,7 +5966,7 @@
         "La maladie de Berger",
         "La polykystose rénale autosomique dominante"
       ],
-      "answer": "C"
+      "answer": "D"
     },
     {
       "year": 2025,
@@ -5998,14 +5998,14 @@
       "year": 2025,
       "rot": 2,
       "lesson": "Néphropathie glomérulaire primitive et secondaire",
-      "text": "Au cours des situations cliniques suivantes, on peut noter la présence d'hématurie d'origine glomérulaire : (cochez la réponse fausse)",
+      "text": "Au cours des situations cliniques suivantes, on peut noter la présence d'hématurie d'origine glomérulaire : (cochez les réponses fausses)",
       "options": [
         "La maladie d'Alport",
         "Le syndrome néphrotique impur",
         "La maladie lithiasique",
         "Le syndrome néphrotique à lésions glomérulaires minimes (LGM)"
       ],
-      "answer": "D"
+      "answer": "CD"
     },
     {
       "year": 2025,
@@ -7097,7 +7097,7 @@
         "Une uro-IRM",
         "Une scintigraphie rénale"
       ],
-      "answer": "BC"
+      "answer": "B"
     },
     {
       "year": 2026,
@@ -7105,8 +7105,8 @@
       "lesson": "Lithiases urinaires et ses complications",
       "text": "Cas clinique : Monsieur M. K., âgé de 67 ans, est adressé par son médecin traitant pour une douleur lombaire gauche accompagnée de vomissements et d’une altération de l’état général évoluant depuis 8 jours. Ses principaux antécédents comportent un diabète de type 1, une hypertension artérielle (HTA) et une néphrectomie droite réalisée 20 ans auparavant pour pyonéphrose lithiasique. À l’interrogatoire, le patient signale qu’il n’a pas uriné depuis plus de 24 heures. L’examen physique est sans particularité hormis une température à 39 °C. L’échographie abdomino-pelvienne met en évidence une dilatation rénale gauche en amont d’une image hyperéchogène pyélique de 15 mm avec cône d’ombre postérieur et une vessie vide. — L’imagerie objective une lithiase pyélique de 15 mm mesurant 800 UH de densité, avec un parenchyme rénal normal. Quelle est votre conduite à tenir ?",
       "options": [
-        "L’alcalinisation des urines n’est pas indiquée",
-        "La chirurgie à ciel ouvert constitue le traitement le plus sûr",
+        "Une alcalinisation prolongée des urines.",
+        "La mise en place d’une néphrostomie percutanée en urgence.",
         "L’urétéroscopie souple est réalisable avec un taux de stone-free de 20 %",
         "La lithotritie extracorporelle (LEC) ne présente aucune complication"
       ],
@@ -8111,7 +8111,7 @@
         "Demander une NFS, une créatininémie et un bilan d’hémostase (INR).",
         "Clamper la sonde vésicale."
       ],
-      "answer": "CD"
+      "answer": "C"
     },
     {
       "year": 2026,
