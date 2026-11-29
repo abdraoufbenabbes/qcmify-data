@@ -1,4 +1,4 @@
-# QCMify — app + tooling (v1.17.2)
+# QCMify — app + tooling (v1.17.3)
 
 The revision app plus the development tooling around it. The app itself is still a
 single `index.html` with no runtime dependencies; everything else is only needed
@@ -42,6 +42,14 @@ Open `index.html` in a browser. Three behaviours to know:
   `questions/` folder, so previews and mirrors work without editing the code.
 - **Old question links** (`index.html#module=neurologie&q=<hash>`) still resolve
   if you already have one, but the app no longer generates new per-question links.
+
+## What changed in 1.17.3
+
+- **Teacher review adjustment.** Restored the original `BE` key on the CKD /
+  preserved-kidney-size question (IgA nephropathy + lithiasis). All other
+  corrections from 1.17.2 are unchanged.
+- **Data refresh.** `DATA_VERSION` moved to 13 so returning clients fetch the
+  revised key.
 
 ## What changed in 1.17.2
 

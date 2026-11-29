@@ -874,9 +874,11 @@ body.tg-promo-open{overflow:hidden}
         disagreed (dialysis, renal biopsy, kidney size, haematuria, IIEF-5)
       · clarified five stem/option/answer mismatches (paraneoplastic phosphate,
         stone imaging, obstructive anuria)
+    v1.17.3 — teacher review:
+      · restored the original BE key on the CKD / renal-size question
    ════════════════════════════════════════════════════════════════ */
 
-const APP_VERSION = "1.17.2";
+const APP_VERSION = "1.17.3";
 /* Relative on purpose: the app, questions/ and manifest.json ship from the same
    origin. Absolute URLs made previews/localhost fetch cross-origin, which the
    service worker then refused to cache, so banks were not available offline.
@@ -889,7 +891,7 @@ const DATA_BASE = location.protocol === 'file:'
 const DATA_DIR = 'questions/';
 /* Bump DATA_VERSION only when the question banks change: the app version must not
    force every returning client to re-download ~1.3 MB of JSON after a code patch. */
-const DATA_VERSION = '12';
+const DATA_VERSION = '13';
 const DATA_VERSION_QS = '?v=' + DATA_VERSION;
 const MANIFEST_URL = DATA_BASE + DATA_DIR + 'manifest.json' + DATA_VERSION_QS;
 /* Delay between two cards entering, in ms. 60 ms keeps the cascade snappy. */
