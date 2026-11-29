@@ -1,4 +1,4 @@
-# QCMify — app + tooling (v1.17.5)
+# QCMify — app + tooling (v1.18.0)
 
 The revision app plus the development tooling around it. The app itself is still a
 single `index.html` with no runtime dependencies; everything else is only needed
@@ -7,6 +7,7 @@ for content QA, manifest generation and browser tests.
 ```
 qcmify/
 ├── index.html                 the app (open this)
+├── editor.html                question-bank editor (open this to edit JSON)
 ├── sw.js                      service worker — offline shell + banks
 ├── manifest.webmanifest       installable PWA metadata
 ├── icon.svg                   vector app icon
@@ -42,6 +43,30 @@ Open `index.html` in a browser. Three behaviours to know:
   `questions/` folder, so previews and mirrors work without editing the code.
 - **Old question links** (`index.html#module=neurologie&q=<hash>`) still resolve
   if you already have one, but the app no longer generates new per-question links.
+
+## Bank editor
+
+Open `editor.html` from the same folder as the app. It loads a bank JSON, shows
+one editable card per question (stem, options, correct answers) and saves each
+question separately once its fields validate. Chrome/Edge can write straight to
+the opened file; other browsers download a corrected copy to replace in the repo.
+
+The per-question **“Tu dois revérifier celui-ci”** checkbox stores an optional
+`needsReview: true` on that question. In quiz mode the flag stays invisible until
+the answer is verified, then shows the light-red review tag and card frame.
+
+## What changed in 1.18.0
+
+- **Review flags.** A bank question can carry `needsReview: true`. After the
+  learner verifies it, a light-red **“Tu dois revérifier celui-ci”** tag appears
+  under the correct/partial/wrong result and the outer card frame turns the same
+  light red. Supported phones also get a short vibration.
+- **Copy without spoilers.** The copy button now copies the stem and choices
+  only; the answer key is no longer included.
+- **Question-bank editor.** New `editor.html` for opening a JSON bank, correcting
+  a question’s stem/options/key and saving it independently, with search, a
+  review filter and per-question validation. The editor preserves the bank’s
+  one-question-per-line format and its CRLF/LF line endings.
 
 ## What changed in 1.17.5
 
@@ -173,10 +198,10 @@ Open `index.html` in a browser. Three behaviours to know:
 
 - **Copy a question.** Each card has a small copy button. It writes a plain-text
   block to the clipboard in this exact shape:
-  `Question` / `Les Choix` / `La Réponse`, with the options lettered A–E and the
-  correct answer letter(s) plus their text. A toast confirms “La question a été
-  copiée”. The copy is independent of the user's current selection; HTML tags are
-  stripped and entities decoded.
+  `Question` / `Les Choix`, with the options lettered A–E. Since 1.18.0 the key is
+  deliberately omitted so a copied question does not spoil the answer. A toast
+  confirms “La question a été copiée”. The copy is independent of the user's
+  current selection; HTML tags are stripped and entities decoded.
 - **Repeat arrows follow the display order.** Up goes to the occurrence above,
   down to the one below, with no wrapping; the arrow is disabled at either end.
   Long jumps use an instant scroll and re-center once the card has laid out.
@@ -295,8 +320,8 @@ fallback.
   / “review my mistakes”. An abandoned attempt restores the answers it displaced.
 - **Repeated questions**: yellow/red **Répétée** tag, ↑/↓ occurrence navigation,
   independent answers per occurrence.
-- **Copy question**: plain-text Question / Les Choix / La Réponse block with a
-  confirmation toast.
+- **Copy question**: plain-text Question / Les Choix block, without the answer
+  key, with a confirmation toast.
 - **Welcome shortcuts**: “Tout afficher” starts at the first question; all matching
   cards stream in progressively. “Au hasard” draws a question and applies its year,
   rotation and course.

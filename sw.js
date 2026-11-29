@@ -1,6 +1,6 @@
 /* QCMify service worker — offline app shell + question banks.
  *
- * Strategy v1.17.5:
+ * Strategy v1.18.0:
  *
  *   · navigations + shell files → NETWORK FIRST, revalidated with `no-cache`,
  *     with a short network timeout. The cache is only the offline fallback.
@@ -20,10 +20,11 @@
  *
  * Bump CACHE on every deploy so activate() drops the previous one.
  */
-const CACHE = 'qcmify-v1.17.5';
+const CACHE = 'qcmify-v1.18.0';
 const SHELL = [
   './',
   './index.html',
+  './editor.html',
   './i7ssen-icon.png',
   './manifest.webmanifest',
   './icon.svg',

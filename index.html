@@ -281,6 +281,7 @@ main{padding:14px 0 80px}
 .q-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:22px;margin-bottom:12px;scroll-margin-top:73px;transition:border-color .2s var(--ease),box-shadow .2s var(--ease);animation:cardIn .5s var(--ease-out) both;content-visibility:auto;contain-intrinsic-size:auto 280px}
 .q-card.q-card-static{animation:none}
 .q-card:hover{border-color:var(--border-2);box-shadow:var(--shadow-md)}
+.q-card.needs-review,.q-card.needs-review:hover{border-color:var(--danger-border);box-shadow:0 0 0 1px var(--danger-soft),var(--shadow-sm)}
 .q-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:12px;flex-wrap:wrap}
 .q-meta{display:flex;gap:6px;flex-wrap:wrap}
 .q-index{font-size:11.5px;color:var(--text-4);font-weight:500;font-variant-numeric:tabular-nums;flex-shrink:0;padding-top:3px}
@@ -299,6 +300,7 @@ html.theme-dark .repeat-session-banner::after{background:linear-gradient(110deg,
 .q-card.repeat-card.diff{border-left-color:var(--danger);background:linear-gradient(90deg,var(--danger-soft),var(--card) 34%)}
 .q-card.repeat-card.repeat-anchor{box-shadow:0 0 0 2px var(--warning-border),var(--shadow-sm)}
 .q-card.repeat-card.diff.repeat-anchor{box-shadow:0 0 0 2px var(--danger-border),var(--shadow-sm)}
+.q-card.repeat-card.needs-review{border-left-color:var(--danger);background:linear-gradient(90deg,var(--danger-soft),var(--card) 34%)}
 #questions-container.repeat-leaving{pointer-events:none}
 #questions-container.repeat-leaving .repeat-session-banner{animation:repeatBannerOut .18s var(--ease) both}
 #questions-container.repeat-leaving .q-card{animation:repeatCardOut .18s var(--ease) both}
@@ -350,6 +352,9 @@ html.theme-dark .clear-btn:hover{background:rgba(255,255,255,.10)}
 .feedback.incorrect{background:var(--danger-soft);color:var(--danger-text)}
 .feedback.partial{background:var(--warning-soft);color:var(--warning-text)}
 .feedback .dot{width:6px;height:6px;border-radius:50%;background:currentColor}
+.q-result-stack{display:flex;flex-direction:column;align-items:flex-end;gap:7px;margin-left:auto}
+.review-flag{display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:var(--radius-pill);background:var(--danger-soft);border:1px solid var(--danger-border);color:var(--danger-text);font-size:12px;font-weight:700;line-height:1.25;text-align:left;animation:feedbackPop .3s var(--ease-out) both}
+@media (max-width:520px){.q-result-stack{width:100%;align-items:flex-start}}
 
 .welcome{text-align:center;padding:60px 20px 50px;animation:cardIn .5s var(--ease-out) both}
 .welcome-icon{width:72px;height:72px;margin:0 auto 20px;background:var(--accent-soft);border-radius:20px;display:flex;align-items:center;justify-content:center;color:var(--accent-text)}
@@ -835,7 +840,7 @@ body.tg-promo-open{overflow:hidden}
        backdrop-filter backgrounds
    v1.12.0 — copy + interaction polish:
      · a small copy button on each card copies the plain-text block
-       Question / Les Choix / La Réponse and shows a “copiée” toast
+       Question / Les Choix (without the key) and shows a “copiée” toast
      · repeat arrows follow the displayed order, are disabled at the ends, and
        long jumps center the target reliably
      · tap sound on every click, selectable option text, top-screen toast, and a
@@ -874,6 +879,15 @@ body.tg-promo-open{overflow:hidden}
         disagreed (dialysis, renal biopsy, kidney size, haematuria, IIEF-5)
       · clarified five stem/option/answer mismatches (paraneoplastic phosphate,
         stone imaging, obstructive anuria)
+    v1.18.0 — review flags + bank editor:
+      · optional needsReview flag on a bank question; after verification, a
+        light-red “Tu dois revérifier celui-ci” tag appears under the result and
+        the card frame picks up the same light-red accent
+      · supported phones get a short vibration when a flagged result is shown
+      · the copy button now copies the stem and choices only, never the key
+      · new self-contained editor.html for opening, correcting and saving a
+        question bank (one question at a time, with per-question validation)
+
     v1.17.5 — endocrinology answer audit:
       · corrected 15 keys across the 2020–2026 endocrinology bank
       · clarified De Quervain, propranolol and cardiothyreosis wording
@@ -883,7 +897,7 @@ body.tg-promo-open{overflow:hidden}
       · restored the original BE key on the CKD / renal-size question
    ════════════════════════════════════════════════════════════════ */
 
-const APP_VERSION = "1.17.5";
+const APP_VERSION = "1.18.0";
 /* Relative on purpose: the app, questions/ and manifest.json ship from the same
    origin. Absolute URLs made previews/localhost fetch cross-origin, which the
    service worker then refused to cache, so banks were not available offline.
@@ -1017,6 +1031,7 @@ const T = {
     copyQuestion: 'Copier la question',
     questionCopied: 'La question a été copiée',
     copyFailed: 'Copie impossible',
+    needsReviewNote: 'Tu dois revérifier celui-ci',
 
     repeated: 'Répétée',
     repeatTitle: 'Cette question apparaît plusieurs fois',
@@ -1123,6 +1138,7 @@ const T = {
     copyQuestion: 'Copy question',
     questionCopied: 'Question copied',
     copyFailed: 'Could not copy',
+    needsReviewNote: 'You need to double-check this one',
 
     repeated: 'Repeated',
     repeatTitle: 'This question appears more than once',
@@ -1609,7 +1625,8 @@ function normalizeModuleData(raw, slug) {
       year, rot,
       unit: String(q.unit == null ? '' : q.unit).trim(),
       lesson: String(q.lesson == null ? '' : q.lesson).trim() || '—',
-      text, options, answer
+      text, options, answer,
+      needsReview: q.needsReview === true
     };
     /* Every row gets its own occurrence key. The answer state is NOT shared
        between repeated rows any more: each card is answered independently.
@@ -3020,6 +3037,7 @@ function questionCardMarkup(q, idx) {
   const qid = qidFor(state.currentModule.slug, q);
   const inRepeat = !!repeatSession && q._repKey === repeatSession.repKey;
   let cls = idx < RENDER_ANIMATE_LIMIT ? 'q-card' : 'q-card q-card-static';
+  if (q.needsReview && state.checkedQuestions[qid]) cls += ' needs-review';
   let style = '';
   if (inRepeat) {
     cls += ' repeat-card ' + (repeatSession.diff ? 'diff' : 'same');
@@ -3318,9 +3336,13 @@ function renderQuestionCard(q, idx, qid) {
   }).join('');
 
   let feedback = '';
+  let reviewNote = '';
   if (isChecked) {
     const label = result === 'correct' ? t('correct') : result === 'partial' ? t('partial') : t('incorrect');
     feedback = `<div class="feedback show ${result}"><span class="dot"></span>${label}</div>`;
+    if (q.needsReview) {
+      reviewNote = `<div class="review-flag" role="status">${esc(t('needsReviewNote'))}</div>`;
+    }
   }
   const clearStyle = (!isChecked && uAns.size === 0) ? 'style="display:none"' : '';
 
@@ -3348,7 +3370,10 @@ function renderQuestionCard(q, idx, qid) {
         <button class="validate-btn" data-validate-qid="${qid}" ${isChecked || uAns.size === 0 ? 'disabled' : ''}>${t('verify')}</button>
         <button class="clear-btn" data-clear-qid="${qid}" ${clearStyle}>${t('clear')}</button>
       </div>
-      ${feedback}
+      <div class="q-result-stack">
+        ${feedback}
+        ${reviewNote}
+      </div>
     </div>`;
 }
 
@@ -3383,6 +3408,7 @@ function updateCard(qid) {
   cards.forEach(card => {
     const q = questions[+card.dataset.idx];
     if (!q) return;
+    card.classList.toggle('needs-review', !!(q.needsReview && state.checkedQuestions[qid]));
     card.innerHTML = renderQuestionCard(q, +card.dataset.pos, qid);
   });
 
@@ -3669,6 +3695,16 @@ function playResult(kind) {
   });
 }
 
+/* A flagged question gets a short double pulse on devices that expose the
+   Vibration API. Feature detection plus try/catch keeps desktop browsers and
+   restricted webviews quiet. */
+function vibrateReview(q) {
+  if (!q || !q.needsReview || prefersReducedMotion()) return;
+  try {
+    if (typeof navigator.vibrate === 'function') navigator.vibrate([18, 45, 18]);
+  } catch (e) {}
+}
+
 /* ════════════ THEME ════════════ */
 const THEME_KEY = 'qcm-theme';
 let activeThemeVT = null;
@@ -3762,24 +3798,16 @@ function questionPlainText(value) {
     .trim();
 }
 
-/* Clipboard payload: Question / Les Choix / La Réponse. */
+/* Clipboard payload: stem and choices only. The answer key deliberately stays
+   out of the text so the question can be shared without spoiling it. */
 function questionClipboardText(q) {
   const choices = q.options.map((opt, i) => `${LETTERS[i]}. ${questionPlainText(opt)}`).join('\n');
-  const letters = q._answerLetters || q.answer.split('').filter(letter => LETTERS.includes(letter));
-  const answers = letters.map(letter => {
-    const idx = LETTERS.indexOf(letter);
-    const opt = idx >= 0 && idx < q.options.length ? questionPlainText(q.options[idx]) : '';
-    return opt ? `${letter}. ${opt}` : letter;
-  });
   return [
     'Question',
     questionPlainText(q.text),
     '',
     'Les Choix',
-    choices,
-    '',
-    'La Réponse',
-    answers.join('\n')
+    choices
   ].join('\n');
 }
 
@@ -4212,7 +4240,10 @@ document.addEventListener('click', (e) => {
       afterAnswerChange(qid);
       announceResult(qid);
       const q = questionByQid(qid);
-      if (q) playResult(classifyAnswer(state.userAnswers[qid], q._answerLetters || q.answer.split('')));
+      if (q) {
+        playResult(classifyAnswer(state.userAnswers[qid], q._answerLetters || q.answer.split('')));
+        vibrateReview(q);
+      }
     }
     return;
   }
