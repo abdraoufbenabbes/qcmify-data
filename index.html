@@ -88,6 +88,7 @@ html.theme-dark body{background-image:radial-gradient(ellipse 90% 60% at 50% -10
 .container{max-width:1080px;margin:0 auto;padding:0 24px}
 svg{display:block}
 button{font-family:inherit}
+button,a,.ms-trigger,.ms-option{touch-action:manipulation}
 
 .site-header{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--bg) 94%,transparent);border-bottom:1px solid var(--border)}
 @supports not (background:color-mix(in srgb,red,blue)){.site-header{background:var(--bg)}}
@@ -207,7 +208,7 @@ html.theme-dark .tag-repeat.diff:hover,html.theme-dark .tag-repeat.diff[aria-exp
 .tag-repeat-count{display:inline-flex;align-items:center;justify-content:center;min-width:15px;height:15px;padding:0 4px;border-radius:var(--radius-pill);background:rgba(0,0,0,.08);font-size:10px;font-weight:700;font-variant-numeric:tabular-nums}
 html.theme-dark .tag-repeat-count{background:rgba(255,255,255,.14)}
 .tag-repeat-warn{font-weight:800;font-size:11px}
-.tag-repeat:focus-visible,.repeat-arrow:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tag-repeat:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
 .btn{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:var(--radius-pill);font-size:13.5px;font-weight:500;border:1px solid transparent;cursor:pointer;transition:all .2s var(--ease);white-space:nowrap}
 .btn-secondary{background:rgba(0,0,0,.04);color:var(--text)}
@@ -238,7 +239,7 @@ html.theme-dark .search-wrap input:focus{background:var(--card)}
 
 .filters-row{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap}
 .multiselect{position:relative;flex:1 1 160px;min-width:0}
-.ms-trigger{width:100%;display:flex;align-items:center;position:relative;padding:10px 36px 10px 13px;background:rgba(0,0,0,.04);border:1px solid transparent;border-radius:var(--radius-sm);font-family:inherit;font-size:13.5px;font-weight:500;color:var(--text);cursor:pointer;transition:all .2s var(--ease);text-align:left}
+.ms-trigger{width:100%;display:flex;align-items:center;touch-action:manipulation;position:relative;padding:10px 36px 10px 13px;background:rgba(0,0,0,.04);border:1px solid transparent;border-radius:var(--radius-sm);font-family:inherit;font-size:13.5px;font-weight:500;color:var(--text);cursor:pointer;transition:all .2s var(--ease);text-align:left}
 html.theme-dark .ms-trigger{background:rgba(255,255,255,.06)}
 .ms-trigger:hover{filter:brightness(0.97)}
 .ms-trigger:focus-visible,.ms-trigger[aria-expanded="true"]{outline:none;background:var(--card);border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
@@ -251,14 +252,14 @@ html.theme-dark .ms-trigger:focus-visible,html.theme-dark .ms-trigger[aria-expan
 @keyframes msIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:translateY(0)}}
 .ms-panel.open{display:flex}
 .ms-actions{display:flex;gap:6px;padding:8px 10px;border-bottom:1px solid var(--border);flex-shrink:0}
-.ms-actions button{flex:1;padding:5px 8px;background:rgba(0,0,0,.04);border:none;border-radius:6px;font-family:inherit;font-size:11.5px;font-weight:600;color:var(--text-2);cursor:pointer;transition:background .15s var(--ease),color .15s var(--ease)}
+.ms-actions button{flex:1;padding:5px 8px;touch-action:manipulation;background:rgba(0,0,0,.04);border:none;border-radius:6px;font-family:inherit;font-size:11.5px;font-weight:600;color:var(--text-2);cursor:pointer;transition:background .15s var(--ease),color .15s var(--ease)}
 html.theme-dark .ms-actions button{background:rgba(255,255,255,.06)}
 .ms-actions button:hover{background:var(--accent-soft);color:var(--accent-text)}
 .ms-list{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:5px}
-.ms-option{display:flex;align-items:center;gap:10px;padding:7px 9px;border-radius:6px;font-size:13px;color:var(--text);cursor:pointer;user-select:none;transition:background .1s var(--ease)}
+.ms-option{display:flex;align-items:center;gap:10px;padding:7px 9px;border-radius:6px;font-size:13px;color:var(--text);cursor:pointer;user-select:none;touch-action:manipulation;transition:background .1s var(--ease)}
 .ms-option:hover{background:rgba(0,0,0,.04)}
 html.theme-dark .ms-option:hover{background:rgba(255,255,255,.06)}
-.ms-option input{width:15px;height:15px;cursor:pointer;accent-color:var(--accent);flex-shrink:0}
+.ms-option input{width:15px;height:15px;cursor:pointer;accent-color:var(--accent);flex-shrink:0;touch-action:manipulation}
 .ms-option.checked{background:var(--accent-soft);color:var(--accent-text);font-weight:500}
 .ms-option.checked:hover{background:var(--accent-soft)}
 
@@ -275,26 +276,36 @@ html.theme-dark .sort-select{background-color:rgba(255,255,255,.06);background-i
 .result-count b{color:var(--text);font-weight:600}
 
 main{padding:14px 0 80px}
-.q-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:22px;margin-bottom:12px;transition:border-color .2s var(--ease),box-shadow .2s var(--ease);animation:cardIn .5s var(--ease-out) both;content-visibility:auto;contain-intrinsic-size:auto 280px}
+.q-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:22px;margin-bottom:12px;scroll-margin-top:73px;transition:border-color .2s var(--ease),box-shadow .2s var(--ease);animation:cardIn .5s var(--ease-out) both;content-visibility:auto;contain-intrinsic-size:auto 280px}
 .q-card.q-card-static{animation:none}
 .q-card:hover{border-color:var(--border-2);box-shadow:var(--shadow-md)}
 .q-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:12px;flex-wrap:wrap}
 .q-meta{display:flex;gap:6px;flex-wrap:wrap}
 .q-index{font-size:11.5px;color:var(--text-4);font-weight:500;font-variant-numeric:tabular-nums;flex-shrink:0;padding-top:3px}
-.repeat-nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:-2px 0 12px;padding:7px 10px;border:1px dashed rgba(255,204,0,.55);border-radius:var(--radius-sm);background:rgba(255,204,0,.16);font-size:12px;color:#7a5b00}
-.repeat-nav[hidden]{display:none}
-html.theme-dark .repeat-nav{background:rgba(250,204,21,.14);border-color:rgba(250,204,21,.45);color:#fde047}
-.repeat-nav.diff{border-color:var(--danger-border);background:var(--danger-soft);color:var(--danger-text)}
-html.theme-dark .repeat-nav.diff{border-color:var(--danger-border);background:var(--danger-soft);color:var(--danger-text)}
-.repeat-arrow{width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;border:1px solid currentColor;border-radius:50%;background:var(--card);color:inherit;cursor:pointer;transition:transform .15s var(--ease),background .15s var(--ease)}
-.repeat-arrow:hover{transform:translateY(-1px);background:rgba(255,255,255,.55)}
-html.theme-dark .repeat-arrow{background:rgba(255,255,255,.06)}
-.repeat-arrow:active{transform:translateY(0)}
-.repeat-arrow:disabled,.repeat-arrow:disabled:hover{opacity:.35;cursor:default;transform:none;background:var(--card)}
-.repeat-arrow svg{width:13px;height:13px}
-.repeat-count{font-weight:700;font-variant-numeric:tabular-nums}
-.repeat-diff{font-weight:700;margin-left:auto}
-@media (max-width:520px){.repeat-diff{width:100%;margin-left:0}}
+/* ── repeated-question session ── */
+.repeat-session-banner{display:flex;align-items:center;gap:12px;margin:0 0 14px;padding:13px 15px;scroll-margin-top:73px;border:1px solid var(--warning-border);border-radius:var(--radius);background:linear-gradient(135deg,var(--warning-soft),var(--card) 72%);color:var(--warning-text);animation:repeatBannerIn .45s var(--ease-out) both;position:relative;overflow:hidden}
+.repeat-session-banner::after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 48%,transparent 66%);transform:translateX(-120%);animation:repeatShine .9s var(--ease-out) .18s both;pointer-events:none}
+html.theme-dark .repeat-session-banner::after{background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.07) 48%,transparent 66%)}
+.repeat-session-banner.diff{border-color:var(--danger-border);background:linear-gradient(135deg,var(--danger-soft),var(--card) 72%);color:var(--danger-text)}
+.repeat-session-icon{width:38px;height:38px;flex:0 0 38px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--card);border:1px solid currentColor;box-shadow:var(--shadow-sm)}
+.repeat-session-icon svg{width:19px;height:19px}
+.repeat-session-copy{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.repeat-session-copy strong{font-size:14px;font-weight:700;letter-spacing:-.01em}
+.repeat-session-copy span{font-size:12px;font-weight:500;opacity:.9;line-height:1.35}
+.repeat-session-count{font-size:13px;font-weight:800;font-variant-numeric:tabular-nums;padding:4px 9px;border-radius:var(--radius-pill);background:var(--card);border:1px solid currentColor;flex-shrink:0}
+.q-card.repeat-card{border-left:4px solid var(--warning);background:linear-gradient(90deg,var(--warning-soft),var(--card) 34%);content-visibility:visible;animation:repeatCardIn .5s var(--ease-out) both;animation-delay:calc(var(--repeat-i,0) * 65ms)}
+.q-card.repeat-card.diff{border-left-color:var(--danger);background:linear-gradient(90deg,var(--danger-soft),var(--card) 34%)}
+.q-card.repeat-card.repeat-anchor{box-shadow:0 0 0 2px var(--warning-border),var(--shadow-sm)}
+.q-card.repeat-card.diff.repeat-anchor{box-shadow:0 0 0 2px var(--danger-border),var(--shadow-sm)}
+#questions-container.repeat-leaving{pointer-events:none}
+#questions-container.repeat-leaving .repeat-session-banner{animation:repeatBannerOut .18s var(--ease) both}
+#questions-container.repeat-leaving .q-card{animation:repeatCardOut .18s var(--ease) both}
+@keyframes repeatBannerIn{from{opacity:0;transform:translateY(-10px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes repeatBannerOut{to{opacity:0;transform:translateY(-8px) scale(.99)}}
+@keyframes repeatCardIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes repeatCardOut{to{opacity:0;transform:translateY(-8px)}}
+@keyframes repeatShine{to{transform:translateX(120%)}}
+@media (max-width:520px){.repeat-session-banner{gap:9px;padding:11px 12px}.repeat-session-icon{width:32px;height:32px;flex-basis:32px}.repeat-session-icon svg{width:16px;height:16px}.repeat-session-copy strong{font-size:13px}.repeat-session-copy span{font-size:11.5px}.repeat-session-count{font-size:12px;padding:3px 7px}}
 .q-text{font-size:15.5px;font-weight:500;line-height:1.55;letter-spacing:-.015em;margin-bottom:14px;white-space:pre-wrap}
 .options{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
 .opt{display:flex;align-items:flex-start;gap:11px;padding:10px 13px;background:rgba(0,0,0,.02);border:1px solid transparent;border-radius:var(--radius-sm);font-family:inherit;font-size:14px;color:var(--text);line-height:1.5;text-align:left;width:100%;transition:all .15s var(--ease);cursor:pointer;user-select:text;-webkit-user-select:text}
@@ -367,6 +378,15 @@ html.theme-dark .empty-icon{background:rgba(255,255,255,.05)}
 html.theme-dark .back-to-filters{box-shadow:0 8px 32px rgba(0,0,0,.55),0 0 24px rgba(147,51,234,.18)}
 html.theme-dark .back-to-filters.visible{box-shadow:0 8px 32px rgba(0,0,0,.55),0 0 28px rgba(147,51,234,.28)}
 @media(max-width:500px){.back-to-filters{bottom:18px;padding:11px 18px;font-size:13px;gap:6px}.back-to-filters svg{width:14px;height:14px}}
+.back-to-filters.repeat-back{background:var(--warning-soft);border-color:var(--warning-border);color:var(--warning-text);box-shadow:0 8px 32px rgba(0,0,0,.14),0 0 0 3px var(--warning-soft)}
+.back-to-filters.repeat-back.diff{background:var(--danger-soft);border-color:var(--danger-border);color:var(--danger-text);box-shadow:0 8px 32px rgba(0,0,0,.14),0 0 0 3px var(--danger-soft)}
+.back-to-filters.repeat-back svg{color:currentColor;transform:rotate(180deg);transition:transform .35s var(--ease-out),color .2s var(--ease)}
+.back-to-filters.repeat-back:hover{background:var(--warning-border);border-color:var(--warning-text)}
+.back-to-filters.repeat-back.diff:hover{background:var(--danger-border);border-color:var(--danger-text)}
+.back-to-filters.repeat-back.visible{animation:repeatBackIn .35s var(--ease-out)}
+@keyframes repeatBackIn{from{opacity:0;transform:translate(-50%,12px) scale(.96)}to{opacity:1;transform:translate(-50%,0) scale(1)}}
+html.theme-dark .back-to-filters.repeat-back{box-shadow:0 8px 32px rgba(0,0,0,.55),0 0 0 3px var(--warning-soft)}
+html.theme-dark .back-to-filters.repeat-back.diff{box-shadow:0 8px 32px rgba(0,0,0,.55),0 0 0 3px var(--danger-soft)}
 
 footer{padding:40px 24px;text-align:center;font-size:12.5px;color:var(--text-3);border-top:1px solid var(--border);background:var(--bg-2);margin-top:40px;display:flex;flex-direction:column;align-items:center;gap:20px}
 .footer-contact{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;background:var(--accent-soft);color:var(--accent-text);border-radius:var(--radius-pill);font-size:14px;font-weight:600;text-decoration:none;transition:all .2s var(--ease)}
@@ -504,7 +524,7 @@ body.tg-promo-open{overflow:hidden}
 @media print{.tg-promo{display:none !important}}
 
 @media print{
-  .site-header,.controls,.back-to-filters,footer,.exam-bar,.exam-actions,.empty,.skip-link,.route-loading,.tag-repeat,.repeat-nav,.q-copy{display:none !important}
+  .site-header,.controls,.back-to-filters,footer,.exam-bar,.exam-actions,.empty,.skip-link,.route-loading,.tag-repeat,.repeat-session-banner,.q-copy{display:none !important}
   body{background:#fff;color:#000;background-image:none}
   .container{max-width:none;padding:0}
   main{padding:0}
@@ -835,9 +855,16 @@ body.tg-promo-open{overflow:hidden}
         mapped to the 16 core courses and the 9 TD review themes
       · replaces the previous 435-question bank; manifest count + data version
         refreshed
+    v1.17.0 — uro-nephrology review polish:
+      · repeat sessions open inline under the clicked question: yellow for the
+        same answer key, red when occurrences disagree, with a coloured return
+        button and smooth enter/exit animations
+      · course-vs-TD classification audited; TD06 is now inactive (24 active
+        lessons) and manifest/data version refreshed
+      · mobile filter rows select on the first tap
    ════════════════════════════════════════════════════════════════ */
 
-const APP_VERSION = "1.16.1";
+const APP_VERSION = "1.17.0";
 /* Relative on purpose: the app, questions/ and manifest.json ship from the same
    origin. Absolute URLs made previews/localhost fetch cross-origin, which the
    service worker then refused to cache, so banks were not available offline.
@@ -850,7 +877,7 @@ const DATA_BASE = location.protocol === 'file:'
 const DATA_DIR = 'questions/';
 /* Bump DATA_VERSION only when the question banks change: the app version must not
    force every returning client to re-download ~1.3 MB of JSON after a code patch. */
-const DATA_VERSION = '9';
+const DATA_VERSION = '10';
 const DATA_VERSION_QS = '?v=' + DATA_VERSION;
 const MANIFEST_URL = DATA_BASE + DATA_DIR + 'manifest.json' + DATA_VERSION_QS;
 /* Delay between two cards entering, in ms. 60 ms keeps the cascade snappy. */
@@ -889,7 +916,8 @@ const ICONS = {
   clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>',
   arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>',
   chevronUp: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>',
-  chevronDown: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>'
+  chevronDown: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>',
+  repeat: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m17 2 4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>'
 };
 
 /* every icon here is decorative: hide it from assistive tech and the tab order */
@@ -899,6 +927,7 @@ const ICON_ARROW = icon('arrow');
 const ICON_CLOCK = icon('clock');
 const ICON_UP = icon('chevronUp');
 const ICON_DOWN = icon('chevronDown');
+const ICON_REPEAT = icon('repeat');
 
 /* ════════════ i18n ════════════ */
 const T = {
@@ -977,6 +1006,12 @@ const T = {
     repeatPrev: 'Occurrence précédente',
     repeatNext: 'Occurrence suivante',
     repeatNavLabel: 'Comparer les occurrences de cette question',
+    repeatSessionTitle: 'Questions répétées',
+    repeatSessionSub: (n, diff) => diff
+      ? `${n} occurrences · réponses différentes`
+      : `${n} occurrences · même clé de réponses`,
+    repeatBack: 'Revenir à la question',
+    repeatBackDiff: 'Revenir à la question',
     repeatFiltersAdjusted: 'Filtres ajustés pour afficher cette occurrence',
     repeatUnavailable: 'Cette occurrence est masquée',
     examMode: 'Mode examen',
@@ -1077,6 +1112,12 @@ const T = {
     repeatPrev: 'Previous occurrence',
     repeatNext: 'Next occurrence',
     repeatNavLabel: 'Compare occurrences of this question',
+    repeatSessionTitle: 'Repeated questions',
+    repeatSessionSub: (n, diff) => diff
+      ? `${n} occurrences · different answers`
+      : `${n} occurrences · same answer key`,
+    repeatBack: 'Back to the question',
+    repeatBackDiff: 'Back to the question',
     repeatFiltersAdjusted: 'Filters adjusted to show this occurrence',
     repeatUnavailable: 'This occurrence is hidden',
     examMode: 'Exam mode',
@@ -1811,7 +1852,9 @@ let lastModuleSlug = null;
 let routeGeneration = 0;
 let lastCardQid = null;
 /* qid of the card whose “Répétée” arrows are currently open (null = closed) */
-let repeatOpenQid = null;
+let repeatSession = null;
+let repeatReturnY = 0;
+let repeatExitTimer = null;
 /* signature of the module+language the filter widgets were built for */
 let filtersBuiltFor = '';
 
@@ -2097,7 +2140,7 @@ async function applyRoute() {
         state.checkedQuestions = {};
         state.modulePhase = 'welcome';
         state.visibleCount = 0;
-        repeatOpenQid = null;
+        resetRepeatState();
         restoreProgress(moduleSlug, MODULE_DATA[moduleSlug]);
       }
       lastModuleSlug = moduleSlug;
@@ -2278,6 +2321,19 @@ function createMultiselect(rootEl, opts) {
     refresh();
     onFilterChange();
   }));
+  /* Mobile browsers can make the first tap on a <label> only focus the row.
+     Toggle explicitly for taps on the label text and keep the native checkbox
+     tap working; touch-action:manipulation removes the double-tap zoom delay. */
+  rootEl.querySelectorAll('.ms-option').forEach(option => {
+    option.addEventListener('click', (e) => {
+      if (e.target.closest('input')) return;
+      e.preventDefault();
+      const cb = option.querySelector('input[type="checkbox"]');
+      if (!cb) return;
+      cb.checked = !cb.checked;
+      cb.dispatchEvent(new Event('change', { bubbles: true }));
+    });
+  });
   rootEl.querySelector('[data-ms-all]').addEventListener('click', (e) => {
     e.stopPropagation();
     state[stateKey] = items.map(i => i.value);
@@ -2302,12 +2358,28 @@ function closeAllPanels(except = null) {
 }
 
 /* ════════════ BACK-TO-FILTERS VISIBILITY ════════════ */
+function syncBackButtonAppearance() {
+  const btn = $('back-to-filters');
+  if (!btn) return;
+  const inRepeat = !!repeatSession && state.view === 'module' && state.modulePhase === 'results';
+  const label = inRepeat
+    ? t(repeatSession.diff ? 'repeatBackDiff' : 'repeatBack')
+    : t('backToFilters');
+  $('back-to-filters-label').textContent = label;
+  btn.setAttribute('aria-label', label);
+  btn.setAttribute('title', label);
+  btn.classList.toggle('repeat-back', inRepeat);
+  btn.classList.toggle('same', inRepeat && !repeatSession.diff);
+  btn.classList.toggle('diff', inRepeat && !!repeatSession.diff);
+}
+
 function updateBarVisibility() {
   const ctrl = $('controls');
   const btn = $('back-to-filters');
   if (!ctrl || !btn) return;
-  const show = state.view === 'module' && state.modulePhase === 'results'
-    && ctrl.getBoundingClientRect().top < 0;
+  const inRepeat = !!repeatSession && state.view === 'module' && state.modulePhase === 'results';
+  const show = inRepeat || (state.view === 'module' && state.modulePhase === 'results'
+    && ctrl.getBoundingClientRect().top < 0);
   btn.classList.toggle('visible', show);
 }
 
@@ -2426,7 +2498,7 @@ function renderHome(animate = true, pending = false) {
   cancelQuestionRender();
   pendingRevealQid = null;
   state.visibleCount = 0;
-  repeatOpenQid = null;
+  resetRepeatState();
   /* only one <main> may be exposed at a time */
   $('main-home').hidden = false;
   $('main-module').hidden = true;
@@ -2636,8 +2708,7 @@ function renderModuleView() {
   document.title = name + ' · QCMify';
 
   $('back-label').textContent = t('back');
-  $('back-to-filters-label').textContent = t('backToFilters');
-  $('back-to-filters').setAttribute('aria-label', t('backToFilters'));
+  syncBackButtonAppearance();
   $('sort-year').setAttribute('aria-label', t('sortYearLabel'));
   $('reset-label').textContent = t('reset');
   $('empty-title').textContent = t('emptyTitle');
@@ -2780,7 +2851,7 @@ function renderModuleBody() {
 
 function onFilterChange() {
   const wasWelcome = state.modulePhase === 'welcome';
-  repeatOpenQid = null;
+  resetRepeatState();
   state.modulePhase = 'results';
   state.visibleCount = 0;
   renderModuleBody();
@@ -2794,7 +2865,7 @@ function onFilterChange() {
    appended progressively, so the list is complete without a pager. */
 function showAllQuestions() {
   if (!state.currentModule) return;
-  repeatOpenQid = null;
+  resetRepeatState();
   state.filterMistakes = false;
   state.modulePhase = 'results';
   state.visibleCount = 0;
@@ -2809,7 +2880,7 @@ function showAllQuestions() {
 function randomizeFilters() {
   const data = currentModuleData();
   if (!data || !state.currentModule || !data.questions.length) return;
-  repeatOpenQid = null;
+  resetRepeatState();
 
   const showRot = shouldShowRotation(state.selectedYear, state.currentModule.slug);
   const seed = data.questions[Math.floor(Math.random() * data.questions.length)];
@@ -2857,26 +2928,7 @@ function getFilteredQuestions() {
   const sorted = state.exam
     ? out.sort((a, b) => (state.exam.order.get(a._idx) || 0) - (state.exam.order.get(b._idx) || 0))
     : out.sort(compareQuestions);
-  assignRepeatNavPositions(sorted);
   return sorted;
-}
-
-/* Up/down follows the order the user can actually see (current sort + filters),
-   not the occurrence order inside the source bank. */
-function assignRepeatNavPositions(list) {
-  const groups = new Map();
-  list.forEach(q => {
-    if (!q._repKey) return;
-    const group = groups.get(q._repKey);
-    if (group) group.push(q);
-    else groups.set(q._repKey, [q]);
-  });
-  groups.forEach(group => {
-    group.forEach((q, i) => {
-      q._navPos = i;
-      q._navCount = group.length;
-    });
-  });
 }
 
 function compareQuestions(a, b) {
@@ -2912,8 +2964,37 @@ function cancelQuestionRender() {
 
 function questionCardMarkup(q, idx) {
   const qid = qidFor(state.currentModule.slug, q);
-  const cls = idx < RENDER_ANIMATE_LIMIT ? 'q-card' : 'q-card q-card-static';
-  return `<div class="${cls}" data-qid="${qid}" data-idx="${q._idx}" data-pos="${idx}">${renderQuestionCard(q, idx, qid)}</div>`;
+  const inRepeat = !!repeatSession && q._repKey === repeatSession.repKey;
+  let cls = idx < RENDER_ANIMATE_LIMIT ? 'q-card' : 'q-card q-card-static';
+  let style = '';
+  if (inRepeat) {
+    cls += ' repeat-card ' + (repeatSession.diff ? 'diff' : 'same');
+    if (qid === repeatSession.anchorQid) cls += ' repeat-anchor';
+    style = ` style="--repeat-i:${idx}"`;
+  }
+  return `<div class="${cls}" data-qid="${qid}" data-idx="${q._idx}" data-pos="${idx}"${style}>${renderQuestionCard(q, idx, qid)}</div>`;
+}
+
+function repeatSessionQuestions() {
+  const data = currentModuleData();
+  if (!data || !repeatSession) return [];
+  const group = data.questions.filter(q => q._repKey === repeatSession.repKey);
+  const anchor = group.find(q => qidFor(state.currentModule.slug, q) === repeatSession.anchorQid);
+  if (!anchor) return group;
+  return [anchor, ...group.filter(q => q !== anchor)];
+}
+
+function repeatSessionBannerMarkup() {
+  const diff = !!repeatSession.diff;
+  const n = repeatSession.n;
+  return `<div class="repeat-session-banner ${diff ? 'diff' : 'same'}" role="status">
+    <span class="repeat-session-icon">${ICON_REPEAT}</span>
+    <div class="repeat-session-copy">
+      <strong>${esc(t('repeatSessionTitle'))}</strong>
+      <span>${esc(t('repeatSessionSub')(n, diff))}</span>
+    </div>
+    <span class="repeat-session-count">×${n}</span>
+  </div>`;
 }
 
 function centerCardInView(card) {
@@ -2953,7 +3034,6 @@ function focusQuestionCard(qid) {
     card.scrollIntoView({ behavior: 'smooth', block: 'center' });
     setTimeout(() => centerCardInView(card), 420);
   }
-  if (repeatOpenQid === qid) syncRepeatNav();
   return true;
 }
 
@@ -2962,6 +3042,8 @@ function startQuestionRender(list) {
   const token = questionRenderToken;
   const container = $('questions-container');
   container.innerHTML = '';
+  container.classList.remove('repeat-leaving');
+  if (repeatSession) container.insertAdjacentHTML('beforeend', repeatSessionBannerMarkup());
   state.visibleCount = 0;
   let cursor = 0;
 
@@ -2992,11 +3074,84 @@ function startQuestionRender(list) {
   questionRenderTimer = setTimeout(pump, 16);
 }
 
+function startRepeatSession(qid) {
+  const data = currentModuleData();
+  const q = questionByQid(qid);
+  if (!data || !q || !q._repKey || state.exam) return;
+  const group = data.questions.filter(x => x._repKey === q._repKey);
+  if (group.length < 2) return;
+  clearTimeout(repeatExitTimer);
+  repeatExitTimer = null;
+  $('questions-container').classList.remove('repeat-leaving');
+  repeatReturnY = window.scrollY;
+  repeatSession = {
+    repKey: q._repKey,
+    anchorQid: qid,
+    diff: group.some(x => x._repDiff),
+    n: group.length
+  };
+  state.modulePhase = 'results';
+  state.visibleCount = 0;
+  closeAllPanels();
+  renderModuleBody();
+  syncBackButtonAppearance();
+  updateBarVisibility();
+  const focusSession = () => {
+    const banner = document.querySelector('.repeat-session-banner');
+    if (banner) banner.scrollIntoView({ behavior: smoothBehavior(), block: 'start' });
+    updateBarVisibility();
+  };
+  requestAnimationFrame(focusSession);
+  setTimeout(focusSession, 140);
+  announce(t('repeatSessionTitle'));
+}
+
+function exitRepeatSession() {
+  if (!repeatSession || repeatExitTimer) return;
+  const anchorQid = repeatSession.anchorQid;
+  const returnY = repeatReturnY;
+  const container = $('questions-container');
+  repeatSession = null;
+  updateBarVisibility();
+
+  const restore = () => {
+    repeatExitTimer = null;
+    container.classList.remove('repeat-leaving');
+    renderModuleBody();
+    syncBackButtonAppearance();
+    requestAnimationFrame(() => {
+      const card = document.querySelector(`.q-card[data-qid="${CSS.escape(anchorQid)}"]`);
+      if (card) card.scrollIntoView({ behavior: smoothBehavior(), block: 'start' });
+      else window.scrollTo({ top: Math.max(0, returnY), behavior: smoothBehavior() });
+      updateBarVisibility();
+    });
+  };
+
+  if (prefersReducedMotion()) {
+    restore();
+    return;
+  }
+  container.classList.add('repeat-leaving');
+  repeatExitTimer = setTimeout(restore, 190);
+}
+
+function resetRepeatState() {
+  clearTimeout(repeatExitTimer);
+  repeatExitTimer = null;
+  repeatSession = null;
+  const container = $('questions-container');
+  if (container) container.classList.remove('repeat-leaving');
+  syncBackButtonAppearance();
+}
+
 function renderQuestions() {
   if (state.modulePhase !== 'results') return;
-  const list = getFilteredQuestions();
+  const inRepeat = !!repeatSession;
+  const list = inRepeat ? repeatSessionQuestions() : getFilteredQuestions();
   const n = list.length;
-  $('result-count').innerHTML = `<b>${n}</b> ${n > 1 ? t('resultsPlural') : t('results')}`;
+  $('result-count').innerHTML = inRepeat
+    ? `<b>${n}</b> ${n > 1 ? t('resultsPlural') : t('results')} · ${esc(t('repeatSessionTitle'))}`
+    : `<b>${n}</b> ${n > 1 ? t('resultsPlural') : t('results')}`;
 
   if (!n) {
     cancelQuestionRender();
@@ -3022,13 +3177,7 @@ function renderQuestionCard(q, idx, qid) {
   const result = isChecked ? classifyAnswer(uAns, correctAns) : null;
   const showRot = shouldShowRotation(state.selectedYear, state.currentModule.slug);
   const showUnit = shouldShowUnit(state.currentModule.slug);
-  const showRepeat = q._repCount > 1 && !state.exam;
-  const repeatOpen = showRepeat && repeatOpenQid === qid;
-  const repeatId = 'repeat-' + String(qid).replace(/\|/g, '-');
-  const navPos = q._navPos != null ? q._navPos : (q._repPos || 0);
-  const navCount = q._navCount != null ? q._navCount : (q._repCount || 1);
-  const canGoUp = navPos > 0;
-  const canGoDown = navPos < navCount - 1;
+  const showRepeat = q._repCount > 1 && !state.exam && !repeatSession;
 
   const optionHtml = q._optionHtml || q.options.map(o => richText(o));
   const opts = q.options.map((c, j) => {
@@ -3068,7 +3217,7 @@ function renderQuestionCard(q, idx, qid) {
         ${showRot ? `<span class="tag tag-rot">${rotName(q.rot || 0)}</span>` : ''}
         ${showUnit && q.unit ? `<span class="tag tag-unit">${esc(q.unit)}</span>` : ''}
         <span class="tag tag-lesson">${esc(q.lesson)}</span>
-        ${showRepeat ? `<button class="tag tag-repeat${q._repDiff ? ' diff' : ''}" type="button" data-repeat-toggle="${esc(qid)}" aria-expanded="${repeatOpen}" aria-controls="${repeatId}" title="${esc(t(q._repDiff ? 'repeatDiffTitle' : 'repeatTitle'))}">
+        ${showRepeat ? `<button class="tag tag-repeat${q._repDiff ? ' diff' : ''}" type="button" data-repeat-toggle="${esc(qid)}" title="${esc(t(q._repDiff ? 'repeatDiffTitle' : 'repeatTitle'))}" aria-label="${esc(t('repeated'))} ×${q._repCount}${q._repDiff ? ' · ' + esc(t('repeatDiff')) : ''}">
           <span>${esc(t('repeated'))}</span><span class="tag-repeat-count">×${q._repCount}</span>${q._repDiff ? `<span class="tag-repeat-warn" aria-hidden="true">!</span><span class="sr-only">${esc(t('repeatDiff'))}</span>` : ''}
         </button>` : ''}
       </div>
@@ -3079,12 +3228,6 @@ function renderQuestionCard(q, idx, qid) {
         <span class="q-index">${String(idx + 1).padStart(2, '0')}</span>
       </div>
     </div>
-    ${showRepeat ? `<div class="repeat-nav${q._repDiff ? ' diff' : ''}" id="${repeatId}" data-repeat-nav="${esc(qid)}" role="group" aria-label="${esc(t('repeatNavLabel'))}" ${repeatOpen ? '' : 'hidden'}>
-      <button class="repeat-arrow" type="button" data-repeat-qid="${esc(qid)}" data-repeat-dir="-1" aria-label="${esc(t('repeatPrev'))}" title="${esc(t('repeatPrev'))}" ${canGoUp ? '' : 'disabled'}>${ICON_UP}</button>
-      <span class="repeat-count">${navPos + 1}/${navCount}</span>
-      <button class="repeat-arrow" type="button" data-repeat-qid="${esc(qid)}" data-repeat-dir="1" aria-label="${esc(t('repeatNext'))}" title="${esc(t('repeatNext'))}" ${canGoDown ? '' : 'disabled'}>${ICON_DOWN}</button>
-      ${q._repDiff ? `<span class="repeat-diff">${esc(t('repeatDiff'))}</span>` : ''}
-    </div>` : ''}
     <div class="q-text">${q._textHtml != null ? q._textHtml : richText(q.text)}</div>
     <div class="options">${opts}</div>
     <div class="q-footer">
@@ -3229,7 +3372,7 @@ function goBackFromModule() {
 }
 
 function resetFilters() {
-  repeatOpenQid = null;
+  resetRepeatState();
   closeAllPanels();
   state.filterYear = [];
   state.filterRot = [];
@@ -3256,7 +3399,7 @@ function resetFilters() {
 /* Filters reset must not wipe progress any more — that is a separate, explicit action. */
 function toggleMistakes() {
   if (!state.currentModule) return;
-  repeatOpenQid = null;
+  resetRepeatState();
   state.filterMistakes = !state.filterMistakes;
   state.modulePhase = 'results';
   state.visibleCount = 0;
@@ -3273,7 +3416,7 @@ function resetProgress() {
   Object.keys(state.userAnswers).forEach(qid => { if (qid.indexOf(prefix) === 0) delete state.userAnswers[qid]; });
   Object.keys(state.checkedQuestions).forEach(qid => { if (qid.indexOf(prefix) === 0) delete state.checkedQuestions[qid]; });
   try { localStorage.removeItem(progressKey(m.slug)); } catch (e) {}
-  repeatOpenQid = null;
+  resetRepeatState();
   state.filterMistakes = false;
   renderModuleBody();
   const stats = moduleStats();
@@ -3560,25 +3703,6 @@ function copyQuestion(qid) {
   );
 }
 
-/* The tag and its ↑/↓ row are rendered with the card; this only toggles the
-   current one, so a card re-render keeps the same panel open. */
-function syncRepeatNav() {
-  /* Close only the panel(s) that are actually open and open the current one.
-     Scanning every card here was noticeable with hundreds of questions. */
-  document.querySelectorAll('[data-repeat-nav]:not([hidden])').forEach(nav => {
-    nav.hidden = true;
-    const tag = nav.closest('.q-card')?.querySelector('[data-repeat-toggle]');
-    if (tag) tag.setAttribute('aria-expanded', 'false');
-  });
-  if (!repeatOpenQid) return;
-  const card = document.querySelector(`.q-card[data-qid="${CSS.escape(repeatOpenQid)}"]`);
-  if (!card) return;
-  const tag = card.querySelector('[data-repeat-toggle]');
-  const nav = card.querySelector('[data-repeat-nav]');
-  if (tag) tag.setAttribute('aria-expanded', 'true');
-  if (nav) nav.hidden = false;
-}
-
 /* Repeated occurrences can have different years, rotations or courses. If the
    current filters hide the target, clear only the filters that block it so the
    comparison can continue without discarding the whole selection. */
@@ -3626,7 +3750,7 @@ function revealQuestion(target, opts = {}) {
       || data.questions.find(q => q._base === target);
   }
   if (!target) return false;
-  if (!opts.keepRepeat) repeatOpenQid = null;
+  if (!opts.keepRepeat) resetRepeatState();
   pendingRevealQid = null;
 
   let filtersChanged = false;
@@ -3665,24 +3789,6 @@ function revealQuestion(target, opts = {}) {
   renderQuestions();
   pendingRevealQid = qid;
   return true;
-}
-
-function goToRepeat(qid, dir) {
-  const q = questionByQid(qid);
-  if (!q || !q._repKey) return;
-  /* Use the list exactly as displayed (current sort/filters). Up means the
-     occurrence above, down the one below; no wrapping at either end. */
-  const list = getFilteredQuestions();
-  const group = list.filter(x => x._repKey === q._repKey);
-  const i = group.findIndex(x => x._key === q._key);
-  if (i === -1) return;
-  const target = group[i + dir];
-  if (!target) return;
-  repeatOpenQid = qidFor(state.currentModule.slug, target);
-  if (!revealQuestion(target, { keepRepeat: true })) {
-    repeatOpenQid = null;
-    syncRepeatNav();
-  }
 }
 
 /* Deep link #module=x&q=<key>: reveal the exact occurrence and highlight it.
@@ -3812,7 +3918,7 @@ function startExam() {
     slug: state.currentModule.slug, rows, order, snapshot,
     total: picked.length, deadline: minutes ? Date.now() + minutes * 60000 : 0, finished: false
   };
-  repeatOpenQid = null;
+  resetRepeatState();
   state.modulePhase = 'results';
   state.filterMistakes = false;
   state.visibleCount = 0;
@@ -3893,7 +3999,7 @@ function clearExamState() {
   clearInterval(examTicker);
   examTicker = null;
   state.exam = null;
-  repeatOpenQid = null;
+  resetRepeatState();
   const summary = $('exam-summary');
   if (summary) { summary.hidden = true; summary.innerHTML = ''; }
   if ($('exam-finish')) $('exam-finish').hidden = false;
@@ -3929,14 +4035,7 @@ document.addEventListener('click', (e) => {
   if (cardHit && cardHit.dataset.qid) lastCardQid = cardHit.dataset.qid;
   const repeatToggle = e.target.closest('[data-repeat-toggle]');
   if (repeatToggle) {
-    const qid = repeatToggle.dataset.repeatToggle;
-    repeatOpenQid = repeatOpenQid === qid ? null : qid;
-    syncRepeatNav();
-    return;
-  }
-  const repeatArrow = e.target.closest('[data-repeat-dir]');
-  if (repeatArrow) {
-    goToRepeat(repeatArrow.dataset.repeatQid, Number(repeatArrow.dataset.repeatDir) || 1);
+    startRepeatSession(repeatToggle.dataset.repeatToggle);
     return;
   }
   const copyBtn = e.target.closest('[data-copy-qid]');
@@ -4032,12 +4131,9 @@ document.addEventListener('input', (e) => {
 document.addEventListener('keydown', (e) => {
   const active = document.activeElement;
   if (e.key === 'Escape') {
-    if (repeatOpenQid) {
-      const openCard = document.querySelector(`.q-card[data-qid="${CSS.escape(repeatOpenQid)}"]`);
-      const repeatTag = openCard && openCard.querySelector('[data-repeat-toggle]');
-      repeatOpenQid = null;
-      syncRepeatNav();
-      if (repeatTag) repeatTag.focus({ preventScroll: true });
+    if (repeatSession) {
+      exitRepeatSession();
+      return;
     }
     const openPanel = document.querySelector('.ms-panel.open');
     const trigger = openPanel && openPanel.closest('.multiselect')?.querySelector('.ms-trigger');
@@ -4090,6 +4186,10 @@ document.addEventListener('focusin', (e) => {
 });
 
 $('back-to-filters').addEventListener('click', () => {
+  if (repeatSession) {
+    exitRepeatSession();
+    return;
+  }
   const ctrl = $('controls');
   if (!ctrl) return;
   const y = ctrl.getBoundingClientRect().top + window.scrollY - 16;

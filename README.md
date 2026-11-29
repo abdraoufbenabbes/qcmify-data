@@ -1,4 +1,4 @@
-# QCMify — app + tooling (v1.16.1)
+# QCMify — app + tooling (v1.17.0)
 
 The revision app plus the development tooling around it. The app itself is still a
 single `index.html` with no runtime dependencies; everything else is only needed
@@ -42,6 +42,21 @@ Open `index.html` in a browser. Three behaviours to know:
   `questions/` folder, so previews and mirrors work without editing the code.
 - **Old question links** (`index.html#module=neurologie&q=<hash>`) still resolve
   if you already have one, but the app no longer generates new per-question links.
+
+## What changed in 1.17.0
+
+- **Inline repeat sessions.** Tapping **Répétée** now opens every occurrence
+  directly below the clicked question instead of a compact ↑/↓ row. Same-key
+  groups use the yellow treatment; groups whose occurrences disagree use red.
+  A matching yellow/red **Revenir à la question** button replaces the normal
+  filters button for the whole session, and both entry and exit are animated.
+- **Classification audit.** Course-specific questions that were sitting in TD
+  filters moved to their core course (including glomerular disease, torsion and
+  testicular tumours); TD06 is now inactive, leaving 24 active lessons.
+- **Mobile filters.** First-tap selection is fixed for course/rotation/year rows,
+  with touch-action tuning so a single tap no longer needs a double tap.
+- **Data refresh.** 616 questions across 24 active lessons; `DATA_VERSION` moved
+  to 10 so returning clients fetch the corrected bank.
 
 ## What changed in 1.16.1
 

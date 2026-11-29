@@ -21,7 +21,6 @@
     "TD 03. Conduite à tenir devant une anurie obstructive",
     "TD 04. Syndrome néphritique",
     "TD 05. Conduite à tenir devant une colique néphrétique",
-    "TD 06. Diurétiques",
     "TD 07. Conduite à tenir devant une rétention d'urine",
     "TD 08. Conduite à tenir devant une hématurie",
     "TD 09. Conduite à tenir devant une grosse bourse aiguë"
@@ -402,7 +401,7 @@
     {
       "year": 2021,
       "rot": 1,
-      "lesson": "IRA – IRC",
+      "lesson": "Néphropathie glomérulaire primitive et secondaire",
       "text": "Les lésions élémentaires en néphrologie peuvent être : (cochez la réponse juste)",
       "options": [
         "Segmentaires et globales en même temps",
@@ -2975,7 +2974,7 @@
     {
       "year": 2023,
       "rot": 2,
-      "lesson": "TD 04. Syndrome néphritique",
+      "lesson": "Néphropathie glomérulaire primitive et secondaire",
       "text": "Les syndromes néphritiques à complément bas s'observent :",
       "options": [
         "Dans le cas de GNA post-infectieuse",
@@ -3188,7 +3187,7 @@
     {
       "year": 2023,
       "rot": 3,
-      "lesson": "IRA – IRC",
+      "lesson": "Transplantation rénale et épuration extrarénale",
       "text": "La dialyse proposée aux patients en IRC : (cochez la réponse fausse)",
       "options": [
         "Peut-être l'hémodialyse",
@@ -3227,7 +3226,7 @@
     {
       "year": 2023,
       "rot": 3,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "Parmi ces structures une ne fait pas parti de moyen de fixité du testicule cochez la réponse juste ?",
       "options": [
         "Mesorchium",
@@ -3318,7 +3317,7 @@
     {
       "year": 2023,
       "rot": 3,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "En cas de torsion du cordon spermatique, le reflexe cremasterien est : Cochez la réponse juste ?",
       "options": [
         "Exagéré avec hypo vascularisation du testicule à l'écho-doppler",
@@ -3553,7 +3552,7 @@
     {
       "year": 2024,
       "rot": 1,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "— Parmi les signes suivants, quel est celui (ou ceux) qui est (ou sont) habituellement retrouvé(s) en cas de torsion du testicule :",
       "options": [
         "Aspect inflammatoire de la bourse.",
@@ -3566,7 +3565,7 @@
     {
       "year": 2024,
       "rot": 1,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "— La torsion du cordon spermatique est caractérisée par :",
       "options": [
         "Elle est souvent déclenchée par un traumatisme des bourses.",
@@ -4216,7 +4215,7 @@
     {
       "year": 2024,
       "rot": 2,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "Lors d'une torsion du cordon spermatique (Cochez la ou les réponses justes) :",
       "options": [
         "Le début des symptômes est brutal.",
@@ -4502,7 +4501,7 @@
     {
       "year": 2024,
       "rot": 3,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "Signes cliniques orientant vers une torsion du cordon spermatique devant une bourse aiguë douloureuse chez un adulte jeune :",
       "options": [
         "Hyperthermie à 39 °C",
@@ -4750,7 +4749,7 @@
     {
       "year": 2024,
       "rot": 3,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "Néphropathie glomérulaire primitive et secondaire",
       "text": "Lésions histologiques que peut traduire un syndrome néphrotique (réponses exactes) :",
       "options": [
         "Perte des charges positives de la membrane de filtration",
@@ -4834,7 +4833,7 @@
     {
       "year": 2024,
       "rot": 3,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "Néphropathie glomérulaire primitive et secondaire",
       "text": "Classification topographique des lésions à la biopsie rénale (une seule réponse exacte) :",
       "options": [
         "Segmentaires et globales",
@@ -4848,7 +4847,7 @@
     {
       "year": 2024,
       "rot": 3,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "Néphropathie glomérulaire primitive et secondaire",
       "text": "Sièges possibles des dépôts au niveau du glomérule (cocher la proposition inexacte) :",
       "options": [
         "Sous-endothéliaux",
@@ -5346,7 +5345,7 @@
     {
       "year": 2025,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "Néphropathie glomérulaire primitive et secondaire",
       "text": "Les pathologies suivantes peuvent se compliquer d'un syndrome néphrotique (cochez la réponse fausse) :",
       "options": [
         "Le diabète.",
@@ -5712,7 +5711,7 @@
     {
       "year": 2025,
       "rot": 2,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "Cas clinique : Un adolescent de 17 ans, sans antécédents médicaux notables, se présente aux urgences pour une douleur testiculaire aiguë à gauche survenue il y a environ 4 heures, au cours de la nuit. Il décrit une douleur brutale, intense, sans facteur déclenchant identifié, associée à des nausées mais sans fièvre ni signes urinaires. À l'examen clinique : le testicule gauche est en position haute, transversale, augmenté de volume, très douloureux à la palpation. Le réflexe crémastérien est aboli à gauche. Le testicule droit est normal. La douleur n'était pas soulagée par la surélévation de la bourse. Le patient a déclaré qu'il a eu des épisodes similaires mais spontanément résolutifs. — Quel est le diagnostic le plus probable ?",
       "options": [
         "Orchiépididymite",
@@ -5725,7 +5724,7 @@
     {
       "year": 2025,
       "rot": 2,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "Cas clinique : Un adolescent de 17 ans, sans antécédents médicaux notables, se présente aux urgences pour une douleur testiculaire aiguë à gauche survenue il y a environ 4 heures, au cours de la nuit. Il décrit une douleur brutale, intense, sans facteur déclenchant identifié, associée à des nausées mais sans fièvre ni signes urinaires. À l'examen clinique : le testicule gauche est en position haute, transversale, augmenté de volume, très douloureux à la palpation. Le réflexe crémastérien est aboli à gauche. Le testicule droit est normal. La douleur n'était pas soulagée par la surélévation de la bourse. Le patient a déclaré qu'il a eu des épisodes similaires mais spontanément résolutifs. — Quels sont les éléments cliniques évocateurs du diagnostic ?",
       "options": [
         "Épisodes similaires spontanément résolutifs",
@@ -5738,7 +5737,7 @@
     {
       "year": 2025,
       "rot": 2,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "Cas clinique : Un adolescent de 17 ans, sans antécédents médicaux notables, se présente aux urgences pour une douleur testiculaire aiguë à gauche survenue il y a environ 4 heures, au cours de la nuit. Il décrit une douleur brutale, intense, sans facteur déclenchant identifié, associée à des nausées mais sans fièvre ni signes urinaires. À l'examen clinique : le testicule gauche est en position haute, transversale, augmenté de volume, très douloureux à la palpation. Le réflexe crémastérien est aboli à gauche. Le testicule droit est normal. La douleur n'était pas soulagée par la surélévation de la bourse. Le patient a déclaré qu'il a eu des épisodes similaires mais spontanément résolutifs. — Quelle est la prise en charge immédiate à réaliser ?",
       "options": [
         "Surveillance aux urgences avec antalgiques",
@@ -5751,7 +5750,7 @@
     {
       "year": 2025,
       "rot": 2,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "Cas clinique : Un adolescent de 17 ans, sans antécédents médicaux notables, se présente aux urgences pour une douleur testiculaire aiguë à gauche survenue il y a environ 4 heures, au cours de la nuit. Il décrit une douleur brutale, intense, sans facteur déclenchant identifié, associée à des nausées mais sans fièvre ni signes urinaires. À l'examen clinique : le testicule gauche est en position haute, transversale, augmenté de volume, très douloureux à la palpation. Le réflexe crémastérien est aboli à gauche. Le testicule droit est normal. La douleur n'était pas soulagée par la surélévation de la bourse. Le patient a déclaré qu'il a eu des épisodes similaires mais spontanément résolutifs. — Quelle est la fenêtre thérapeutique idéale pour espérer sauver le testicule ?",
       "options": [
         "2 heures",
@@ -5764,7 +5763,7 @@
     {
       "year": 2025,
       "rot": 2,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "Cas clinique : Un adolescent de 17 ans, sans antécédents médicaux notables, se présente aux urgences pour une douleur testiculaire aiguë à gauche survenue il y a environ 4 heures, au cours de la nuit. Il décrit une douleur brutale, intense, sans facteur déclenchant identifié, associée à des nausées mais sans fièvre ni signes urinaires. À l'examen clinique : le testicule gauche est en position haute, transversale, augmenté de volume, très douloureux à la palpation. Le réflexe crémastérien est aboli à gauche. Le testicule droit est normal. La douleur n'était pas soulagée par la surélévation de la bourse. Le patient a déclaré qu'il a eu des épisodes similaires mais spontanément résolutifs. — Quel est l'examen paraclinique de première intention à réaliser devant ce diagnostic ?",
       "options": [
         "Écho-doppler testiculaire",
@@ -5777,7 +5776,7 @@
     {
       "year": 2025,
       "rot": 2,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "Cas clinique : Un adolescent de 17 ans, sans antécédents médicaux notables, se présente aux urgences pour une douleur testiculaire aiguë à gauche survenue il y a environ 4 heures, au cours de la nuit. Il décrit une douleur brutale, intense, sans facteur déclenchant identifié, associée à des nausées mais sans fièvre ni signes urinaires. À l'examen clinique : le testicule gauche est en position haute, transversale, augmenté de volume, très douloureux à la palpation. Le réflexe crémastérien est aboli à gauche. Le testicule droit est normal. La douleur n'était pas soulagée par la surélévation de la bourse. Le patient a déclaré qu'il a eu des épisodes similaires mais spontanément résolutifs. — L'écho-doppler testiculaire revenant non concluant, quelle est la conduite à tenir ?",
       "options": [
         "Prescrire une IRM pelvienne",
@@ -5790,7 +5789,7 @@
     {
       "year": 2025,
       "rot": 2,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "Cas clinique : Un adolescent de 17 ans, sans antécédents médicaux notables, se présente aux urgences pour une douleur testiculaire aiguë à gauche survenue il y a environ 4 heures, au cours de la nuit. Il décrit une douleur brutale, intense, sans facteur déclenchant identifié, associée à des nausées mais sans fièvre ni signes urinaires. À l'examen clinique : le testicule gauche est en position haute, transversale, augmenté de volume, très douloureux à la palpation. Le réflexe crémastérien est aboli à gauche. Le testicule droit est normal. La douleur n'était pas soulagée par la surélévation de la bourse. Le patient a déclaré qu'il a eu des épisodes similaires mais spontanément résolutifs. — Quel geste est recommandé lors de l'intervention chirurgicale, même si le testicule est viable ?",
       "options": [
         "Biopsie testiculaire",
@@ -5803,7 +5802,7 @@
     {
       "year": 2025,
       "rot": 2,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "Cas clinique : Un adolescent de 17 ans, sans antécédents médicaux notables, se présente aux urgences pour une douleur testiculaire aiguë à gauche survenue il y a environ 4 heures, au cours de la nuit. Il décrit une douleur brutale, intense, sans facteur déclenchant identifié, associée à des nausées mais sans fièvre ni signes urinaires. À l'examen clinique : le testicule gauche est en position haute, transversale, augmenté de volume, très douloureux à la palpation. Le réflexe crémastérien est aboli à gauche. Le testicule droit est normal. La douleur n'était pas soulagée par la surélévation de la bourse. Le patient a déclaré qu'il a eu des épisodes similaires mais spontanément résolutifs. — Quelle anomalie anatomique favorise la torsion testiculaire ?",
       "options": [
         "Testicule en position basse",
@@ -5907,7 +5906,7 @@
     {
       "year": 2025,
       "rot": 2,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "Néphropathie glomérulaire primitive et secondaire",
       "text": "Les pathologies suivantes peuvent se compliquer d'un syndrome néphrotique (cochez la réponse fausse) :",
       "options": [
         "Le diabète",
@@ -5972,7 +5971,7 @@
     {
       "year": 2025,
       "rot": 2,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "Néphropathie glomérulaire primitive et secondaire",
       "text": "Concernant l'hématurie d'origine glomérulaire : (cochez les réponses justes)",
       "options": [
         "Elle est toujours microscopique, détectée à la bandelette urinaire",
@@ -5998,7 +5997,7 @@
     {
       "year": 2025,
       "rot": 2,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "Néphropathie glomérulaire primitive et secondaire",
       "text": "Au cours des situations cliniques suivantes, on peut noter la présence d'hématurie d'origine glomérulaire : (cochez la réponse fausse)",
       "options": [
         "La maladie d'Alport",
@@ -6141,7 +6140,7 @@
     {
       "year": 2026,
       "rot": 0,
-      "lesson": "TD 04. Syndrome néphritique",
+      "lesson": "Néphropathie glomérulaire primitive et secondaire",
       "text": "Chez un patient âgé de 12 ans, en pleine infection ORL, qui présente un syndrome néphritique avec un complément normal, le diagnostic le plus probable est (cochez la réponse juste) :",
       "options": [
         "GNA post-infectieuse",
@@ -6219,7 +6218,7 @@
     {
       "year": 2026,
       "rot": 0,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "Néphropathie glomérulaire primitive et secondaire",
       "text": "La première cause du syndrome néphrotique secondaire est (cochez la réponse juste) :",
       "options": [
         "Lupus",
@@ -6323,7 +6322,7 @@
     {
       "year": 2026,
       "rot": 0,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "Néphropathie glomérulaire primitive et secondaire",
       "text": "Les pathologies suivantes peuvent se compliquer d'un syndrome néphrotique (cochez la réponse fausse) :",
       "options": [
         "Le diabète",
@@ -6336,7 +6335,7 @@
     {
       "year": 2026,
       "rot": 0,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "Concernant la torsion du testicule (cochez la ou les réponses justes) :",
       "options": [
         "C'est une urgence chirurgicale",
@@ -6479,7 +6478,7 @@
     {
       "year": 2026,
       "rot": 0,
-      "lesson": "TD 05. Conduite à tenir devant une colique néphrétique",
+      "lesson": "Lithiases urinaires et ses complications",
       "text": "Concernant une lithiase urétérale de 5 mm du tiers distal, sans fièvre ni insuffisance rénale (cochez la réponse juste) :",
       "options": [
         "Une néphrostomie percutanée est systématique",
@@ -6570,7 +6569,7 @@
     {
       "year": 2026,
       "rot": 0,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "Concernant la torsion du cordon spermatique (cochez la réponse juste) :",
       "options": [
         "Le Doppler est indispensable avant toute intervention",
@@ -6583,7 +6582,7 @@
     {
       "year": 2026,
       "rot": 0,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "Lors d'une exploration chirurgicale pour torsion testiculaire avec testicule viable (cochez la réponse juste) :",
       "options": [
         "Une orchidectomie est systématique",
@@ -6661,7 +6660,7 @@
     {
       "year": 2026,
       "rot": 1,
-      "lesson": "TD 04. Syndrome néphritique",
+      "lesson": "Néphropathie glomérulaire primitive et secondaire",
       "text": "Chez un enfant de 12 ans présentant un syndrome néphritique en pleine infection ORL avec un taux normal du complément sérique, quel est le diagnostic le plus probable ?",
       "options": [
         "Une glomérulonéphrite aiguë (GNA) post-infectieuse",
@@ -6739,7 +6738,7 @@
     {
       "year": 2026,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "Néphropathie glomérulaire primitive et secondaire",
       "text": "Quelle est la première cause de syndrome néphrotique secondaire ?",
       "options": [
         "Le lupus",
@@ -6843,7 +6842,7 @@
     {
       "year": 2026,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "Néphropathie glomérulaire primitive et secondaire",
       "text": "Parmi les pathologies suivantes, laquelle ne se complique pas d’un syndrome néphrotique ? (Cochez la réponse fausse)",
       "options": [
         "Le diabète",
@@ -6973,7 +6972,7 @@
     {
       "year": 2026,
       "rot": 1,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "Concernant la torsion du cordon spermatique, cochez la ou les réponses justes :",
       "options": [
         "Il s’agit d’une urgence urologique différée",
@@ -7181,7 +7180,7 @@
     {
       "year": 2026,
       "rot": 2,
-      "lesson": "IRA – IRC",
+      "lesson": "Rein et médicament",
       "text": "Un patient qui présente une réaction allergique systémique compliquée d'IRA, suite à l'administration de pénicilline, la cause évoquée de cette IRA est :",
       "options": [
         "Glomérulonéphrite rapidement progressive",
@@ -7259,7 +7258,7 @@
     {
       "year": 2026,
       "rot": 2,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "Néphropathie glomérulaire primitive et secondaire",
       "text": "La première cause à évoquer devant un syndrome néphrotique primitif chez un adulte 60 ans est :",
       "options": [
         "Diabète",
@@ -7324,7 +7323,7 @@
     {
       "year": 2026,
       "rot": 2,
-      "lesson": "TD 04. Syndrome néphritique",
+      "lesson": "Néphropathie glomérulaire primitive et secondaire",
       "text": "Un enfant âgé de 8 ans qui présente une hématurie macroscopique en pleine infection ORL, le premier diagnostic à évoquer est :",
       "options": [
         "GNA post-infectieuse",
@@ -7454,7 +7453,7 @@
     {
       "year": 2026,
       "rot": 2,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "Concernant la torsion testiculaire :",
       "options": [
         "C'est une urgence chirurgicale",
@@ -7545,7 +7544,7 @@
     {
       "year": 2026,
       "rot": 2,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "Concernant l'imagerie de la torsion testiculaire :",
       "options": [
         "L'échographie Doppler scrotale peut montrer une diminution du flux sanguin",
@@ -7558,7 +7557,7 @@
     {
       "year": 2026,
       "rot": 2,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "Pathologie génito-scrotale (torsion et tumeur testiculaire)",
       "text": "Concernant le traitement d'une torsion testiculaire :",
       "options": [
         "La torsion testiculaire est une urgence chirurgicale",
@@ -7662,7 +7661,7 @@
     {
       "year": 2026,
       "rot": 3,
-      "lesson": "TD 06. Diurétiques",
+      "lesson": "IRA – IRC",
       "text": "L’insuffisance rénale aiguë fonctionnelle peut être induite par : (cochez la ou les réponses justes)",
       "options": [
         "Abus de diurétiques",
@@ -7792,7 +7791,7 @@
     {
       "year": 2026,
       "rot": 3,
-      "lesson": "TD 04. Syndrome néphritique",
+      "lesson": "Néphropathie glomérulaire primitive et secondaire",
       "text": "La GNA post-streptococcique : (cochez la réponse fausse)",
       "options": [
         "Est une pathologie de l’enfant d’âge scolaire.",
@@ -7818,7 +7817,7 @@
     {
       "year": 2026,
       "rot": 3,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "Néphropathie glomérulaire primitive et secondaire",
       "text": "Au cours des situations cliniques suivantes, on peut noter la présence d’une hématurie d’origine glomérulaire : (cochez les réponses fausses)",
       "options": [
         "La maladie d’Alport",
