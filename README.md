@@ -1,4 +1,4 @@
-# QCMify — app + tooling (v1.17.4)
+# QCMify — app + tooling (v1.17.5)
 
 The revision app plus the development tooling around it. The app itself is still a
 single `index.html` with no runtime dependencies; everything else is only needed
@@ -42,6 +42,19 @@ Open `index.html` in a browser. Three behaviours to know:
   `questions/` folder, so previews and mirrors work without editing the code.
 - **Old question links** (`index.html#module=neurologie&q=<hash>`) still resolve
   if you already have one, but the app no longer generates new per-question links.
+
+## What changed in 1.17.5
+
+- **Endocrinology answer audit.** Corrected 15 answer keys across the 2020–2026
+  endocrinology bank (adrenal causes, Cushing, thyroid nodules/cancer,
+  hypocalcaemia, pituitary adenomas, diabetes treatment and surgical
+  indications). The 306/386 cataract pair is intentionally left as two
+  different variants.
+- **Wording fixes.** De Quervain now uses fibrinémie (not ferritinémie), the
+  propranolol option now says T4 → T3, and the cardiothyreosis option now says
+  decompensated heart failure instead of “insuffisance thyréotrope”.
+- **Data refresh.** `DATA_VERSION` moved to 15 so returning clients fetch the
+  corrected bank.
 
 ## What changed in 1.17.4
 
