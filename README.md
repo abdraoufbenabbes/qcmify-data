@@ -1,4 +1,4 @@
-# QCMify — app + tooling (v1.17.0)
+# QCMify — app + tooling (v1.17.1)
 
 The revision app plus the development tooling around it. The app itself is still a
 single `index.html` with no runtime dependencies; everything else is only needed
@@ -42,6 +42,22 @@ Open `index.html` in a browser. Three behaviours to know:
   `questions/` folder, so previews and mirrors work without editing the code.
 - **Old question links** (`index.html#module=neurologie&q=<hash>`) still resolve
   if you already have one, but the app no longer generates new per-question links.
+
+## What changed in 1.17.1
+
+- **Repeat return lands on the clicked question.** Exiting an inline repeat
+  session restores the exact card you opened it from, at the same viewport
+  offset, instead of jumping to the first occurrence or to the top.
+- **Opaque repeat action.** The yellow/red `Revenir à la question` button now
+  has a solid white fill; its tinted text, border and outer glow stay coloured,
+  so question text can no longer show through the button.
+- **First-tap filters on iPhone.** Filter rows toggle on the first tap, with a
+  completed-touch fallback for iOS and hover styling disabled on touch devices.
+  Slight finger movement while scrolling no longer selects an option.
+- **Uniform TD labels.** Every module now uses `TD. Name`; numbered prefixes
+  such as `TD 1.` and `TD 01.` and dash prefixes such as `TD -` are gone.
+- **Data refresh.** `DATA_VERSION` moved to 11 so returning clients fetch the
+  renamed lesson labels.
 
 ## What changed in 1.17.0
 

@@ -16,20 +16,20 @@
     "Transplantation rénale et épuration extrarénale",
     "Traumatisme du rein et de l'uretère – Complication urinaire de fracture du bassin",
     "Infertilité masculine et trouble de la fertilité",
-    "TD 01. Exploration en urologie",
-    "TD 02. Œdème, protéinurie et syndrome néphrotique",
-    "TD 03. Conduite à tenir devant une anurie obstructive",
-    "TD 04. Syndrome néphritique",
-    "TD 05. Conduite à tenir devant une colique néphrétique",
-    "TD 07. Conduite à tenir devant une rétention d'urine",
-    "TD 08. Conduite à tenir devant une hématurie",
-    "TD 09. Conduite à tenir devant une grosse bourse aiguë"
+    "TD. Exploration en urologie",
+    "TD. Œdème, protéinurie et syndrome néphrotique",
+    "TD. Conduite à tenir devant une anurie obstructive",
+    "TD. Syndrome néphritique",
+    "TD. Conduite à tenir devant une colique néphrétique",
+    "TD. Conduite à tenir devant une rétention d'urine",
+    "TD. Conduite à tenir devant une hématurie",
+    "TD. Conduite à tenir devant une grosse bourse aiguë"
   ],
   "questions": [
     {
       "year": 2021,
       "rot": 1,
-      "lesson": "TD 01. Exploration en urologie",
+      "lesson": "TD. Exploration en urologie",
       "text": "L'urologie est une spécialité qui a connu son heure de gloire avec l'avènement de la radiologie. L'enquête radiologique est primordiale devant la présence de syndrome obstructif urinaire. Que peut montrer cette enquête ?",
       "options": [
         "Retentissement rénal",
@@ -42,7 +42,7 @@
     {
       "year": 2021,
       "rot": 1,
-      "lesson": "TD 01. Exploration en urologie",
+      "lesson": "TD. Exploration en urologie",
       "text": "Le toucher rectal est un examen enseigné avec précision à l'étudiant en médecine ; sa réalisation est importante. Indiquez parmi les propositions suivantes la (les) réponse(s) juste(s) ?",
       "options": [
         "Permet de palper le plancher vésical",
@@ -107,7 +107,7 @@
     {
       "year": 2021,
       "rot": 1,
-      "lesson": "TD 03. Conduite à tenir devant une anurie obstructive",
+      "lesson": "TD. Conduite à tenir devant une anurie obstructive",
       "text": "Concernant la colique néphrétique associée à une anurie, quelle(s) est (sont) la (les) proposition(s) juste(s) ?",
       "options": [
         "Peut se voir chez un patient porteur de lithiases urétérales bilatérales",
@@ -120,7 +120,7 @@
     {
       "year": 2021,
       "rot": 1,
-      "lesson": "TD 05. Conduite à tenir devant une colique néphrétique",
+      "lesson": "TD. Conduite à tenir devant une colique néphrétique",
       "text": "La colique néphrétique est due à une obstruction aiguë des voies urinaires, le plus souvent secondaire à une lithiase. Parmi les propositions suivantes, quelles sont la (les) bonne(s) réponse(s) ?",
       "options": [
         "Douleur isolée sans signes accompagnateurs",
@@ -133,7 +133,7 @@
     {
       "year": 2021,
       "rot": 1,
-      "lesson": "TD 05. Conduite à tenir devant une colique néphrétique",
+      "lesson": "TD. Conduite à tenir devant une colique néphrétique",
       "text": "Parmi ces propositions concernant le traitement d'une colique néphrétique, laquelle est inexacte ?",
       "options": [
         "Une perfusion avec AINS et Spasfon",
@@ -291,7 +291,7 @@
     {
       "year": 2021,
       "rot": 1,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "L'hématurie constitue un péril pour le malade ; pour mieux la cerner, le médecin doit savoir son origine. Quelle origine traduit l'hématurie terminale ?",
       "options": [
         "Rénale",
@@ -318,7 +318,7 @@
     {
       "year": 2021,
       "rot": 1,
-      "lesson": "TD 01. Exploration en urologie",
+      "lesson": "TD. Exploration en urologie",
       "text": "Afin d'estimer la fonction rénale, le clinicien dispose de plusieurs formules, et celle de Cockcroft & Gault, proposée en 1976, garde sa place dans l'exercice médical de tous les jours ; elle repose sur l'usage de deux variables parmi les suivantes : (cochez les deux réponses justes)",
       "options": [
         "Le tour de taille",
@@ -332,7 +332,7 @@
     {
       "year": 2021,
       "rot": 1,
-      "lesson": "TD 04. Syndrome néphritique",
+      "lesson": "TD. Syndrome néphritique",
       "text": "Le syndrome néphrétique aigu comporte : (cochez la réponse fausse)",
       "options": [
         "Une prise de poids",
@@ -346,7 +346,7 @@
     {
       "year": 2021,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Parmi les propositions suivantes, quelles sont les complications possibles du syndrome néphrotique ? (cochez la réponse fausse)",
       "options": [
         "Thromboses artérielles",
@@ -360,7 +360,7 @@
     {
       "year": 2021,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Un état œdémateux est attribuable à une cause rénale lorsqu'un mécanisme parmi les suivants domine :",
       "options": [
         "Hyperperméabilité capillaire",
@@ -443,7 +443,7 @@
     {
       "year": 2021,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Le syndrome néphrotique inclut : (cochez la réponse juste)",
       "options": [
         "Un tableau purement clinique",
@@ -457,7 +457,7 @@
     {
       "year": 2021,
       "rot": 1,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "L'hématurie d'origine rénale se qualifie par : (cochez la réponse juste)",
       "options": [
         "Cailloutage",
@@ -471,7 +471,7 @@
     {
       "year": 2021,
       "rot": 1,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "L'hématurie d'origine urologique se qualifie par : (cochez la réponse fausse)",
       "options": [
         "Cailloutage",
@@ -578,7 +578,7 @@
     {
       "year": 2022,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Parmi les complications éventuelles du syndrome néphrotique, laquelle est inexacte ? (Cochez la réponse fausse)",
       "options": [
         "Les thromboses artérielles et veineuses",
@@ -604,7 +604,7 @@
     {
       "year": 2022,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "La définition du syndrome néphrotique repose sur les critères suivants, sauf un ; lequel ? (Cochez la réponse fausse)",
       "options": [
         "Une protéinurie supérieure à 3 g/24 h",
@@ -643,7 +643,7 @@
     {
       "year": 2022,
       "rot": 1,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "La définition de l'hématurie macroscopique regroupe l'ensemble des caractéristiques suivantes, à l'exception d'une seule ; laquelle ?",
       "options": [
         "Elle est perceptible à l'œil nu",
@@ -830,7 +830,7 @@
     {
       "year": 2022,
       "rot": 1,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "Quels éléments orientent vers l'origine glomérulaire d'une hématurie ?",
       "options": [
         "L'association à des leucocytes altérés",
@@ -843,7 +843,7 @@
     {
       "year": 2022,
       "rot": 1,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "Afin d'orienter sa démarche diagnostique devant une hématurie, le praticien doit en préciser le siège : quelle est l'origine d'une hématurie terminale ?",
       "options": [
         "Rénale",
@@ -1085,7 +1085,7 @@
     {
       "year": 2022,
       "rot": 1,
-      "lesson": "TD 05. Conduite à tenir devant une colique néphrétique",
+      "lesson": "TD. Conduite à tenir devant une colique néphrétique",
       "text": "Parmi les tableaux de colique néphrétique suivants, lequel ou lesquels imposent un drainage urologique en urgence ?",
       "options": [
         "Une colique néphrétique sur terrain d'uropathie ancienne",
@@ -1124,7 +1124,7 @@
     {
       "year": 2022,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "La ponction-biopsie rénale (PBR) est contre-indiquée chez les patients présentant :",
       "options": [
         "Des troubles hydro-électrolytiques primaires ou secondaires",
@@ -1137,7 +1137,7 @@
     {
       "year": 2022,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Devant la découverte d'une protéinurie à trois croix (+++) à la bandelette urinaire, quel examen convient-il de demander en première intention ?",
       "options": [
         "Une biopsie rénale",
@@ -1150,7 +1150,7 @@
     {
       "year": 2022,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Par quelle caractéristique clinique reconnaît-on un œdème d'origine rénale ?",
       "options": [
         "Il prend le godet et s'accompagne d'une douleur spontanée",
@@ -1176,7 +1176,7 @@
     {
       "year": 2022,
       "rot": 1,
-      "lesson": "TD 03. Conduite à tenir devant une anurie obstructive",
+      "lesson": "TD. Conduite à tenir devant une anurie obstructive",
       "text": "Par quel seuil de diurèse définit-on l'anurie ?",
       "options": [
         "Comprise entre 100 et 400 mL/24 h",
@@ -1189,7 +1189,7 @@
     {
       "year": 2022,
       "rot": 1,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "Quel élément est retenu pour distinguer une hématurie glomérulaire d'une hématurie extraglomérulaire ?",
       "options": [
         "La morphologie déformée des hématies",
@@ -1475,7 +1475,7 @@
     {
       "year": 2022,
       "rot": 2,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "Parmi les éléments suivants, quels sont ceux qui argumentent le caractère glomérulaire d'une hématurie ?",
       "options": [
         "Association à la présence de leucocytes altérés",
@@ -1488,7 +1488,7 @@
     {
       "year": 2022,
       "rot": 2,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "L'hématurie constitue un péril pour le malade, pour mieux la cerner le médecin doit savoir son origine, quelle est l'origine de l'hématurie terminale ?",
       "options": [
         "Rénale",
@@ -1730,7 +1730,7 @@
     {
       "year": 2022,
       "rot": 2,
-      "lesson": "TD 05. Conduite à tenir devant une colique néphrétique",
+      "lesson": "TD. Conduite à tenir devant une colique néphrétique",
       "text": "Parmi les coliques néphrétiques suivantes, laquelle ou lesquelles constituent une indication urgente de geste urologique ?",
       "options": [
         "Colique néphrétique avec antécédent d'uropathies",
@@ -1797,7 +1797,7 @@
     {
       "year": 2022,
       "rot": 2,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "La PBR (ponction-biopsie-rénale) est contre-indiquée chez les personnes présentant :",
       "options": [
         "Des troubles ioniques primaires ou secondaires",
@@ -1811,7 +1811,7 @@
     {
       "year": 2022,
       "rot": 2,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Devant une protéinurie à trois croix (+++) à la BU, l'examen à réaliser en première intention est :",
       "options": [
         "Une biopsie rénale",
@@ -1837,7 +1837,7 @@
     {
       "year": 2022,
       "rot": 2,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "L'élément le plus fiable pour différencier entre l'hématurie glomérulaire et extra-glomérulaire :",
       "options": [
         "L'aspect déformé des hématies",
@@ -1850,7 +1850,7 @@
     {
       "year": 2022,
       "rot": 2,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "Selon sa chronologie une hématurie est dite terminale si :",
       "options": [
         "D'origine urétro-prostatique",
@@ -2029,7 +2029,7 @@
     {
       "year": 2022,
       "rot": 3,
-      "lesson": "TD 04. Syndrome néphritique",
+      "lesson": "TD. Syndrome néphritique",
       "text": "Le syndrome néphrétique : (cochez les réponses justes)",
       "options": [
         "Est un syndrome biologique.",
@@ -2308,7 +2308,7 @@
     {
       "year": 2022,
       "rot": 3,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "L'hématurie constitue un péril pour le malade ; pour mieux la cerner, le médecin doit savoir son origine. Quelle origine traduit l'hématurie terminale ?",
       "options": [
         "Rénale",
@@ -2389,7 +2389,7 @@
     {
       "year": 2022,
       "rot": 3,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "Parmi les éléments suivants, quels sont ceux qui argumentent le caractère glomérulaire d'une hématurie ?",
       "options": [
         "Association à la présence de leucocytes altérés",
@@ -2428,7 +2428,7 @@
     {
       "year": 2022,
       "rot": 3,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "L'hématurie a une définition :",
       "options": [
         "Anatomopathologique",
@@ -2467,7 +2467,7 @@
     {
       "year": 2022,
       "rot": 3,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Devant une protéinurie à trois croix (+++) à la BU, l'examen à réaliser en première intention est :",
       "options": [
         "Une biopsie rénale.",
@@ -2480,7 +2480,7 @@
     {
       "year": 2022,
       "rot": 3,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Un œdème d'origine rénale est connu par :",
       "options": [
         "Garde le godet avec une douleur spontanée.",
@@ -2558,7 +2558,7 @@
     {
       "year": 2023,
       "rot": 2,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "L'hématurie constitue un péril pour le malade ; pour mieux la cerner, le médecin doit savoir son origine. Quelle est l'origine de l'hématurie terminale ? (Cochez la réponse juste)",
       "options": [
         "Rénale",
@@ -2571,7 +2571,7 @@
     {
       "year": 2023,
       "rot": 2,
-      "lesson": "TD 07. Conduite à tenir devant une rétention d'urine",
+      "lesson": "TD. Conduite à tenir devant une rétention d'urine",
       "text": "Chez une patiente de 70 ans qui présente une rétention vésicale aiguë, que devriez-vous faire en urgence ?",
       "options": [
         "Monter deux sondes JJ",
@@ -2584,7 +2584,7 @@
     {
       "year": 2023,
       "rot": 2,
-      "lesson": "TD 07. Conduite à tenir devant une rétention d'urine",
+      "lesson": "TD. Conduite à tenir devant une rétention d'urine",
       "text": "Chez une patiente âgée de 65 ans, nous découvrons un diabète insulinodépendant depuis 15 ans et une prise de Driptane 5 mg à raison de 3 cp × 3/j pour incontinence urinaire. Cochez les réponses justes :",
       "options": [
         "La rétention vésicale peut être une complication du diabète",
@@ -2597,7 +2597,7 @@
     {
       "year": 2023,
       "rot": 2,
-      "lesson": "TD 07. Conduite à tenir devant une rétention d'urine",
+      "lesson": "TD. Conduite à tenir devant une rétention d'urine",
       "text": "Parmi les contre-indications suivantes à la pose d'un cathéter sus-pubien, une est fausse, laquelle ?",
       "options": [
         "Pontage vasculaire extra-anatomique",
@@ -2766,7 +2766,7 @@
     {
       "year": 2023,
       "rot": 2,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "Quand peut-on se passer d'une cystoscopie dans le cadre du bilan d'une hématurie macroscopique ?",
       "options": [
         "Si l'hématurie est totale",
@@ -2961,7 +2961,7 @@
     {
       "year": 2023,
       "rot": 2,
-      "lesson": "TD 04. Syndrome néphritique",
+      "lesson": "TD. Syndrome néphritique",
       "text": "Le syndrome néphritique : (Cochez la réponse fausse)",
       "options": [
         "A une définition clinique",
@@ -2987,7 +2987,7 @@
     {
       "year": 2023,
       "rot": 2,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Le syndrome néphrotique : (Cochez la réponse fausse)",
       "options": [
         "Est à définition biologique",
@@ -3000,7 +3000,7 @@
     {
       "year": 2023,
       "rot": 2,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Les complications précoces du syndrome néphrotique incluent : (Cochez la réponse fausse)",
       "options": [
         "Les œdèmes des membres inférieurs",
@@ -3013,7 +3013,7 @@
     {
       "year": 2023,
       "rot": 2,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Le régime alimentaire proposé pour un patient qui présente un syndrome néphrotique doit être :",
       "options": [
         "Très riche en protéines",
@@ -3026,7 +3026,7 @@
     {
       "year": 2023,
       "rot": 2,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "L'indication de la ponction biopsique dans un syndrome néphrotique :",
       "options": [
         "Est systématique chez l'enfant",
@@ -3039,7 +3039,7 @@
     {
       "year": 2023,
       "rot": 3,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Parmi les facteurs suivants, quelles sont les complications possible du syndrome néphrotique ? Cochez la réponse fausse",
       "options": [
         "Thromboses artérielles",
@@ -3122,7 +3122,7 @@
     {
       "year": 2023,
       "rot": 3,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Le syndrome néphrotique est défini par : (Cochez la réponse fausse)",
       "options": [
         "Une protéinurie supérieure à 3 gr/24H",
@@ -3239,7 +3239,7 @@
     {
       "year": 2023,
       "rot": 3,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "TD. Conduite à tenir devant une grosse bourse aiguë",
       "text": "Quelle est la pathologie qui peut manifester par une bourse aigue ?",
       "options": [
         "Hydrocèle vaginale",
@@ -3252,7 +3252,7 @@
     {
       "year": 2023,
       "rot": 3,
-      "lesson": "TD 09. Conduite à tenir devant une grosse bourse aiguë",
+      "lesson": "TD. Conduite à tenir devant une grosse bourse aiguë",
       "text": "Quel est le premier diagnostic a éliminé devant une bourse aigue ?",
       "options": [
         "Orchite",
@@ -3383,7 +3383,7 @@
     {
       "year": 2023,
       "rot": 3,
-      "lesson": "TD 05. Conduite à tenir devant une colique néphrétique",
+      "lesson": "TD. Conduite à tenir devant une colique néphrétique",
       "text": "On parle de colique nephretique hyperalgique lorsque : Cochez la réponse juste ?",
       "options": [
         "Le malade rapporte le caractère hyperalgique de la douleur",
@@ -3474,7 +3474,7 @@
     {
       "year": 2024,
       "rot": 1,
-      "lesson": "TD 01. Exploration en urologie",
+      "lesson": "TD. Exploration en urologie",
       "text": "— Les examens complémentaires à réaliser devant une incontinence urinaire par urgenturie sont :",
       "options": [
         "Un bilan urodynamique.",
@@ -3487,7 +3487,7 @@
     {
       "year": 2024,
       "rot": 1,
-      "lesson": "TD 07. Conduite à tenir devant une rétention d'urine",
+      "lesson": "TD. Conduite à tenir devant une rétention d'urine",
       "text": "— Le traitement de l'incontinence urinaire d'effort de la femme se base sur :",
       "options": [
         "L'injection intravésicale de la toxine botulique.",
@@ -3630,7 +3630,7 @@
     {
       "year": 2024,
       "rot": 1,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "— Concernant l'hématurie (cochez les réponses fausses) :",
       "options": [
         "L'origine est toujours bénigne lorsqu'elle est microscopique.",
@@ -3669,7 +3669,7 @@
     {
       "year": 2024,
       "rot": 1,
-      "lesson": "TD 07. Conduite à tenir devant une rétention d'urine",
+      "lesson": "TD. Conduite à tenir devant une rétention d'urine",
       "text": "— Quelles sont les contre-indications absolues de la mise en place d'un cathéter sus-pubien :",
       "options": [
         "Absence de globe vésical.",
@@ -3877,7 +3877,7 @@
     {
       "year": 2024,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "— Le syndrome néphrotique (cochez la réponse fausse) :",
       "options": [
         "Est à définition clinique.",
@@ -3890,7 +3890,7 @@
     {
       "year": 2024,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "— Les complications précoces du syndrome néphrotique incluent (cochez la réponse fausse) :",
       "options": [
         "Les œdèmes des membres inférieurs.",
@@ -3903,7 +3903,7 @@
     {
       "year": 2024,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "— Le régime alimentaire proposé pour un patient qui présente un syndrome néphrotique doit être :",
       "options": [
         "Très riche en protéines.",
@@ -3916,7 +3916,7 @@
     {
       "year": 2024,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "— L'indication de la ponction biopsique dans un syndrome néphrotique :",
       "options": [
         "Est systématique chez l'enfant.",
@@ -4137,7 +4137,7 @@
     {
       "year": 2024,
       "rot": 2,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Le syndrome néphrotique (Cochez la ou les réponses fausses) :",
       "options": [
         "Est à définition clinique.",
@@ -4150,7 +4150,7 @@
     {
       "year": 2024,
       "rot": 2,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Les complications précoces du syndrome néphrotique incluent (Cochez la ou les réponses fausses) :",
       "options": [
         "Les œdèmes des membres inférieurs.",
@@ -4163,7 +4163,7 @@
     {
       "year": 2024,
       "rot": 2,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Le régime alimentaire proposé pour un patient qui présente un syndrome néphrotique doit être (Cochez la réponse juste) :",
       "options": [
         "Très riche en protéines.",
@@ -4176,7 +4176,7 @@
     {
       "year": 2024,
       "rot": 2,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "L'indication de la ponction biopsique dans un syndrome néphrotique (Cochez la ou les réponses fausses) :",
       "options": [
         "Est systématique chez l'enfant.",
@@ -4280,7 +4280,7 @@
     {
       "year": 2024,
       "rot": 2,
-      "lesson": "TD 05. Conduite à tenir devant une colique néphrétique",
+      "lesson": "TD. Conduite à tenir devant une colique néphrétique",
       "text": "Les indications d'hospitalisation d'une colique néphrétique sont (Cochez la ou les réponses justes) :",
       "options": [
         "Colique néphrétique fébrile.",
@@ -4397,7 +4397,7 @@
     {
       "year": 2024,
       "rot": 2,
-      "lesson": "TD 07. Conduite à tenir devant une rétention d'urine",
+      "lesson": "TD. Conduite à tenir devant une rétention d'urine",
       "text": "Quel est le type d'incontinence urinaire le plus fréquent chez la femme de moins de 60 ans (Cochez la réponse juste) ?",
       "options": [
         "Incontinence d'effort.",
@@ -4410,7 +4410,7 @@
     {
       "year": 2024,
       "rot": 2,
-      "lesson": "TD 07. Conduite à tenir devant une rétention d'urine",
+      "lesson": "TD. Conduite à tenir devant une rétention d'urine",
       "text": "Signalez dans la liste suivante les facteurs de risque d'une incontinence urinaire chez la femme (Cochez les réponses justes) :",
       "options": [
         "L'âge.",
@@ -4527,7 +4527,7 @@
     {
       "year": 2024,
       "rot": 3,
-      "lesson": "TD 07. Conduite à tenir devant une rétention d'urine",
+      "lesson": "TD. Conduite à tenir devant une rétention d'urine",
       "text": "Étiologies susceptibles d'entraîner une rétention aiguë d'urine :",
       "options": [
         "Rupture de l'urètre membraneux",
@@ -4566,7 +4566,7 @@
     {
       "year": 2024,
       "rot": 3,
-      "lesson": "TD 05. Conduite à tenir devant une colique néphrétique",
+      "lesson": "TD. Conduite à tenir devant une colique néphrétique",
       "text": "Prise en charge médicamenteuse initiale aux urgences d'une colique néphrétique non compliquée chez un sujet diabétique :",
       "options": [
         "Paracétamol",
@@ -4735,7 +4735,7 @@
     {
       "year": 2024,
       "rot": 3,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Critère définissant le syndrome néphrotique (une seule réponse exacte) :",
       "options": [
         "Œdèmes blancs, mous et prenant le godet",
@@ -4763,7 +4763,7 @@
     {
       "year": 2024,
       "rot": 3,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Mécanisme des œdèmes liés au syndrome néphrotique (une seule réponse exacte) :",
       "options": [
         "Augmentation de la pression hydrostatique capillaire",
@@ -4777,7 +4777,7 @@
     {
       "year": 2024,
       "rot": 3,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Complications connues du syndrome néphrotique (cocher la proposition inexacte) :",
       "options": [
         "État d'hypercoagulabilité",
@@ -4791,7 +4791,7 @@
     {
       "year": 2024,
       "rot": 3,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Risque thromboembolique veineux au cours du syndrome néphrotique (réponses exactes) :",
       "options": [
         "Secondaire à une surproduction rénale des protéines procoagulantes",
@@ -4805,7 +4805,7 @@
     {
       "year": 2024,
       "rot": 3,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Indication de la ponction-biopsie rénale au cours du syndrome néphrotique (une seule réponse exacte) :",
       "options": [
         "Diabète évoluant depuis plus de 20 ans",
@@ -4819,7 +4819,7 @@
     {
       "year": 2024,
       "rot": 3,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Modalités de la biopsie rénale (réponses exactes) :",
       "options": [
         "Ne nécessite pas d'hospitalisation",
@@ -4987,7 +4987,7 @@
     {
       "year": 2024,
       "rot": 3,
-      "lesson": "TD 04. Syndrome néphritique",
+      "lesson": "TD. Syndrome néphritique",
       "text": "Caractéristiques générales du syndrome néphritique aigu (cocher les réponses exactes) :",
       "options": [
         "Définition avant tout clinique",
@@ -5001,7 +5001,7 @@
     {
       "year": 2024,
       "rot": 3,
-      "lesson": "TD 04. Syndrome néphritique",
+      "lesson": "TD. Syndrome néphritique",
       "text": "Manifestations cliniques et biologiques du syndrome néphritique aigu (cocher les réponses exactes) :",
       "options": [
         "Œdèmes rouges et douloureux",
@@ -5158,7 +5158,7 @@
     {
       "year": 2025,
       "rot": 1,
-      "lesson": "TD 07. Conduite à tenir devant une rétention d'urine",
+      "lesson": "TD. Conduite à tenir devant une rétention d'urine",
       "text": "Une rétention aiguë d'urine peut résulter (cochez la ou les propositions justes) :",
       "options": [
         "D'une rupture de l'urètre membraneux.",
@@ -5171,7 +5171,7 @@
     {
       "year": 2025,
       "rot": 1,
-      "lesson": "TD 07. Conduite à tenir devant une rétention d'urine",
+      "lesson": "TD. Conduite à tenir devant une rétention d'urine",
       "text": "Quelles sont les contre-indications absolues de la mise en place d'un cathéter sus-pubien ?",
       "options": [
         "Absence de globe vésical.",
@@ -5249,7 +5249,7 @@
     {
       "year": 2025,
       "rot": 1,
-      "lesson": "TD 03. Conduite à tenir devant une anurie obstructive",
+      "lesson": "TD. Conduite à tenir devant une anurie obstructive",
       "text": "Concernant la colique néphrétique associée à une anurie, quelle(s) est (sont) la (les) proposition(s) juste(s) ?",
       "options": [
         "Est une urgence urologique.",
@@ -5275,7 +5275,7 @@
     {
       "year": 2025,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "La protéinurie glomérulaire est dite sélective si (cochez la réponse juste) :",
       "options": [
         "Elle est constituée de 80 % d'albumine.",
@@ -5289,7 +5289,7 @@
     {
       "year": 2025,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Dans les contextes suivants, on peut trouver une protéinurie dite « transitoire » (cochez la réponse fausse) :",
       "options": [
         "Après un effort physique important.",
@@ -5443,7 +5443,7 @@
     {
       "year": 2025,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Le syndrome néphrotique est défini par (cochez la réponse juste) :",
       "options": [
         "Une définition biologique.",
@@ -5513,7 +5513,7 @@
     {
       "year": 2025,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "La biopsie rénale s'impose au cours du syndrome néphrotique en cas (cochez la réponse juste) :",
       "options": [
         "De diabète de plus de 20 ans.",
@@ -5527,7 +5527,7 @@
     {
       "year": 2025,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Les œdèmes liés au syndrome néphrotique (cochez la réponse juste) :",
       "options": [
         "Sont la conséquence d'une augmentation de la pression hydrostatique.",
@@ -5541,7 +5541,7 @@
     {
       "year": 2025,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Les complications connues du syndrome néphrotique sont (cochez la réponse fausse) :",
       "options": [
         "Un état d'hypercoagulabilité.",
@@ -5555,7 +5555,7 @@
     {
       "year": 2025,
       "rot": 2,
-      "lesson": "TD 07. Conduite à tenir devant une rétention d'urine",
+      "lesson": "TD. Conduite à tenir devant une rétention d'urine",
       "text": "Une rétention aiguë d'urine peut résulter :",
       "options": [
         "D'une rupture de l'urètre membraneux",
@@ -5568,7 +5568,7 @@
     {
       "year": 2025,
       "rot": 2,
-      "lesson": "TD 07. Conduite à tenir devant une rétention d'urine",
+      "lesson": "TD. Conduite à tenir devant une rétention d'urine",
       "text": "Quelles sont les contre-indications absolues de la mise en place d'un cathéter sus-pubien ?",
       "options": [
         "Absence de globe vésical",
@@ -5659,7 +5659,7 @@
     {
       "year": 2025,
       "rot": 2,
-      "lesson": "TD 03. Conduite à tenir devant une anurie obstructive",
+      "lesson": "TD. Conduite à tenir devant une anurie obstructive",
       "text": "Le syndrome de la jonction pyélo-urétérale :",
       "options": [
         "Il se définit par un défaut de passage des urines du pyélon à l'uretère",
@@ -5672,7 +5672,7 @@
     {
       "year": 2025,
       "rot": 2,
-      "lesson": "TD 05. Conduite à tenir devant une colique néphrétique",
+      "lesson": "TD. Conduite à tenir devant une colique néphrétique",
       "text": "Concernant la colique néphrétique, quelles sont les propositions correctes ?",
       "options": [
         "Elle est toujours associée à une hématurie macroscopique",
@@ -5841,7 +5841,7 @@
     {
       "year": 2025,
       "rot": 2,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "La PBR est pratiquée devant toutes ces situations, sauf une, laquelle ?",
       "options": [
         "Syndrome néphrotique chez un adolescent de 15 ans",
@@ -5893,7 +5893,7 @@
     {
       "year": 2025,
       "rot": 2,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Le syndrome néphrotique répond à la définition suivante :",
       "options": [
         "Définition exclusivement biologique",
@@ -5919,7 +5919,7 @@
     {
       "year": 2025,
       "rot": 2,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Les œdèmes liés au syndrome néphrotique : (cochez la réponse juste)",
       "options": [
         "Sont la conséquence d'une augmentation de la pression hydrostatique",
@@ -6062,7 +6062,7 @@
     {
       "year": 2025,
       "rot": 2,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "La protéinurie glomérulaire est dite sélective si : (cochez la réponse juste)",
       "options": [
         "Elle est constituée de 80 % d'albumine",
@@ -6075,7 +6075,7 @@
     {
       "year": 2026,
       "rot": 0,
-      "lesson": "TD 03. Conduite à tenir devant une anurie obstructive",
+      "lesson": "TD. Conduite à tenir devant une anurie obstructive",
       "text": "Au cours d'un syndrome de levée d'obstacle, le pronostic vital est engagé immédiatement par (cochez la réponse juste) :",
       "options": [
         "Hyperkaliémie",
@@ -6153,7 +6153,7 @@
     {
       "year": 2026,
       "rot": 0,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Devant un syndrome néphrotique profond, une mesure thérapeutique parmi les mesures suivantes s'impose en urgence, laquelle (cochez la réponse juste) ?",
       "options": [
         "Antibiothérapie",
@@ -6166,7 +6166,7 @@
     {
       "year": 2026,
       "rot": 0,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Une ponction-biopsie rénale est contre-indiquée devant les situations suivantes (cochez la ou les réponses justes) :",
       "options": [
         "Thrombopénie à 50 000 éléments",
@@ -6205,7 +6205,7 @@
     {
       "year": 2026,
       "rot": 0,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Le syndrome néphrotique est de définition (cochez la réponse juste) :",
       "options": [
         "Biologique exclusivement",
@@ -6387,7 +6387,7 @@
     {
       "year": 2026,
       "rot": 0,
-      "lesson": "TD 07. Conduite à tenir devant une rétention d'urine",
+      "lesson": "TD. Conduite à tenir devant une rétention d'urine",
       "text": "Un homme âgé arrive aux urgences avec impossibilité d'uriner et globe vésical. Il s'agit de (cochez la ou les réponses justes) :",
       "options": [
         "Une urgence urologique",
@@ -6400,7 +6400,7 @@
     {
       "year": 2026,
       "rot": 0,
-      "lesson": "TD 07. Conduite à tenir devant une rétention d'urine",
+      "lesson": "TD. Conduite à tenir devant une rétention d'urine",
       "text": "La RAU peut être causée par (cochez la ou les réponses justes) :",
       "options": [
         "Une hypertrophie bénigne de la prostate",
@@ -6452,7 +6452,7 @@
     {
       "year": 2026,
       "rot": 0,
-      "lesson": "TD 07. Conduite à tenir devant une rétention d'urine",
+      "lesson": "TD. Conduite à tenir devant une rétention d'urine",
       "text": "Une difficulté lors du sondage vésical chez un homme âgé peut être liée à (cochez la ou les réponses justes) :",
       "options": [
         "Une sténose urétrale",
@@ -6465,7 +6465,7 @@
     {
       "year": 2026,
       "rot": 0,
-      "lesson": "TD 03. Conduite à tenir devant une anurie obstructive",
+      "lesson": "TD. Conduite à tenir devant une anurie obstructive",
       "text": "Un homme de 72 ans consulte pour une anurie de 24 heures avec une créatininémie à 650 µmol/L. L'échographie retrouve une hydronéphrose bilatérale. Quelle est la conduite à tenir en priorité (cochez la réponse juste) ?",
       "options": [
         "Administrer un diurétique de l'anse",
@@ -6491,7 +6491,7 @@
     {
       "year": 2026,
       "rot": 0,
-      "lesson": "TD 05. Conduite à tenir devant une colique néphrétique",
+      "lesson": "TD. Conduite à tenir devant une colique néphrétique",
       "text": "Chez un patient présentant une colique néphrétique fébrile (cochez la réponse juste) :",
       "options": [
         "Les AINS suffisent dans la majorité des cas",
@@ -6504,7 +6504,7 @@
     {
       "year": 2026,
       "rot": 0,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "Concernant une hématurie macroscopique totale chez un patient de 60 ans (cochez la réponse juste) :",
       "options": [
         "Elle est le plus souvent d'origine glomérulaire",
@@ -6595,7 +6595,7 @@
     {
       "year": 2026,
       "rot": 1,
-      "lesson": "TD 03. Conduite à tenir devant une anurie obstructive",
+      "lesson": "TD. Conduite à tenir devant une anurie obstructive",
       "text": "Lors d’un syndrome de levée d’obstacle, quelle complication met immédiatement en jeu le pronostic vital ? (Cochez la réponse juste)",
       "options": [
         "L’hyperkaliémie",
@@ -6673,7 +6673,7 @@
     {
       "year": 2026,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Face à un syndrome néphrotique, dans quelle(s) situation(s) la ponction-biopsie rénale (PBR) est-elle indiquée ?",
       "options": [
         "Un diabète accompagné d’une rétinopathie diabétique sans hématurie",
@@ -6686,7 +6686,7 @@
     {
       "year": 2026,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Quelles situations constituent une contre-indication à la ponction-biopsie rénale (PBR) ?",
       "options": [
         "Une thrombopénie à 50 000 éléments/mm³",
@@ -6725,7 +6725,7 @@
     {
       "year": 2026,
       "rot": 1,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Sur quels critères repose la définition du syndrome néphrotique ?",
       "options": [
         "Sur des critères exclusivement biologiques",
@@ -6881,7 +6881,7 @@
     {
       "year": 2026,
       "rot": 1,
-      "lesson": "TD 05. Conduite à tenir devant une colique néphrétique",
+      "lesson": "TD. Conduite à tenir devant une colique néphrétique",
       "text": "Au cours d’une colique néphrétique, dans quelles situations l’hospitalisation s’impose-t-elle ? (Cochez les réponses justes)",
       "options": [
         "En cas de diabète",
@@ -6894,7 +6894,7 @@
     {
       "year": 2026,
       "rot": 1,
-      "lesson": "TD 05. Conduite à tenir devant une colique néphrétique",
+      "lesson": "TD. Conduite à tenir devant une colique néphrétique",
       "text": "À propos de la colique néphrétique, quelles propositions sont exactes ?",
       "options": [
         "Il s’agit d’une douleur à irradiation descendante",
@@ -6920,7 +6920,7 @@
     {
       "year": 2026,
       "rot": 1,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "Une hématurie totale peut être secondaire à : (Cochez les réponses justes)",
       "options": [
         "Un cancer du rein",
@@ -7050,7 +7050,7 @@
     {
       "year": 2026,
       "rot": 1,
-      "lesson": "TD 03. Conduite à tenir devant une anurie obstructive",
+      "lesson": "TD. Conduite à tenir devant une anurie obstructive",
       "text": "Cas clinique : Monsieur M. K., âgé de 67 ans, est adressé par son médecin traitant pour une douleur lombaire gauche accompagnée de vomissements et d’une altération de l’état général évoluant depuis 8 jours. Ses principaux antécédents comportent un diabète de type 1, une hypertension artérielle (HTA) et une néphrectomie droite réalisée 20 ans auparavant pour pyonéphrose lithiasique. À l’interrogatoire, le patient signale qu’il n’a pas uriné depuis plus de 24 heures. L’examen physique est sans particularité hormis une température à 39 °C. L’échographie abdomino-pelvienne met en évidence une dilatation rénale gauche en amont d’une image hyperéchogène pyélique de 15 mm avec cône d’ombre postérieur et une vessie vide. — Quel diagnostic retenez-vous devant ce tableau ?",
       "options": [
         "Une anurie obstructive",
@@ -7063,7 +7063,7 @@
     {
       "year": 2026,
       "rot": 1,
-      "lesson": "TD 03. Conduite à tenir devant une anurie obstructive",
+      "lesson": "TD. Conduite à tenir devant une anurie obstructive",
       "text": "Cas clinique : Monsieur M. K., âgé de 67 ans, est adressé par son médecin traitant pour une douleur lombaire gauche accompagnée de vomissements et d’une altération de l’état général évoluant depuis 8 jours. Ses principaux antécédents comportent un diabète de type 1, une hypertension artérielle (HTA) et une néphrectomie droite réalisée 20 ans auparavant pour pyonéphrose lithiasique. À l’interrogatoire, le patient signale qu’il n’a pas uriné depuis plus de 24 heures. L’examen physique est sans particularité hormis une température à 39 °C. L’échographie abdomino-pelvienne met en évidence une dilatation rénale gauche en amont d’une image hyperéchogène pyélique de 15 mm avec cône d’ombre postérieur et une vessie vide. — Quelle est votre attitude en urgence ?",
       "options": [
         "Pratiquer un sondage urétro-vésical rétrograde",
@@ -7076,7 +7076,7 @@
     {
       "year": 2026,
       "rot": 1,
-      "lesson": "TD 03. Conduite à tenir devant une anurie obstructive",
+      "lesson": "TD. Conduite à tenir devant une anurie obstructive",
       "text": "Cas clinique : Monsieur M. K., âgé de 67 ans, est adressé par son médecin traitant pour une douleur lombaire gauche accompagnée de vomissements et d’une altération de l’état général évoluant depuis 8 jours. Ses principaux antécédents comportent un diabète de type 1, une hypertension artérielle (HTA) et une néphrectomie droite réalisée 20 ans auparavant pour pyonéphrose lithiasique. À l’interrogatoire, le patient signale qu’il n’a pas uriné depuis plus de 24 heures. L’examen physique est sans particularité hormis une température à 39 °C. L’échographie abdomino-pelvienne met en évidence une dilatation rénale gauche en amont d’une image hyperéchogène pyélique de 15 mm avec cône d’ombre postérieur et une vessie vide. — Le patient est désormais stabilisé sur le plan médical. Quelle conduite adoptez-vous ?",
       "options": [
         "Une séance de lithotritie extracorporelle (LEC)",
@@ -7089,7 +7089,7 @@
     {
       "year": 2026,
       "rot": 1,
-      "lesson": "TD 01. Exploration en urologie",
+      "lesson": "TD. Exploration en urologie",
       "text": "Cas clinique : Monsieur M. K., âgé de 67 ans, est adressé par son médecin traitant pour une douleur lombaire gauche accompagnée de vomissements et d’une altération de l’état général évoluant depuis 8 jours. Ses principaux antécédents comportent un diabète de type 1, une hypertension artérielle (HTA) et une néphrectomie droite réalisée 20 ans auparavant pour pyonéphrose lithiasique. À l’interrogatoire, le patient signale qu’il n’a pas uriné depuis plus de 24 heures. L’examen physique est sans particularité hormis une température à 39 °C. L’échographie abdomino-pelvienne met en évidence une dilatation rénale gauche en amont d’une image hyperéchogène pyélique de 15 mm avec cône d’ombre postérieur et une vessie vide. — L’état du patient s’est amélioré : la température est à 37 °C et la diurèse est conservée, mais une insuffisance rénale persiste (créatininémie à 23 mg/L). Quel est l’examen d’imagerie de référence pour explorer cette lithiase ?",
       "options": [
         "Un cliché d’abdomen sans préparation (couple échographie/ASP)",
@@ -7141,7 +7141,7 @@
     {
       "year": 2026,
       "rot": 2,
-      "lesson": "TD 03. Conduite à tenir devant une anurie obstructive",
+      "lesson": "TD. Conduite à tenir devant une anurie obstructive",
       "text": "Le syndrome de levée d'obstacle engendre les complications suivantes : « cochez la ou les réponses justes »",
       "options": [
         "Déshydratation",
@@ -7401,7 +7401,7 @@
     {
       "year": 2026,
       "rot": 2,
-      "lesson": "TD 07. Conduite à tenir devant une rétention d'urine",
+      "lesson": "TD. Conduite à tenir devant une rétention d'urine",
       "text": "Concernant la rétention vésicale aiguë :",
       "options": [
         "Elle correspond à l'impossibilité d'uriner avec vessie pleine",
@@ -7414,7 +7414,7 @@
     {
       "year": 2026,
       "rot": 2,
-      "lesson": "TD 07. Conduite à tenir devant une rétention d'urine",
+      "lesson": "TD. Conduite à tenir devant une rétention d'urine",
       "text": "Parmi les causes de RVA :",
       "options": [
         "HBP",
@@ -7492,7 +7492,7 @@
     {
       "year": 2026,
       "rot": 2,
-      "lesson": "TD 07. Conduite à tenir devant une rétention d'urine",
+      "lesson": "TD. Conduite à tenir devant une rétention d'urine",
       "text": "Concernant la prise en charge initiale d'une rétention aiguë d'urine :",
       "options": [
         "Le sondage vésical est le traitement de première intention",
@@ -7531,7 +7531,7 @@
     {
       "year": 2026,
       "rot": 2,
-      "lesson": "TD 05. Conduite à tenir devant une colique néphrétique",
+      "lesson": "TD. Conduite à tenir devant une colique néphrétique",
       "text": "Les critères de gravité d'une colique néphrétique sont :",
       "options": [
         "Fièvre associée",
@@ -7570,7 +7570,7 @@
     {
       "year": 2026,
       "rot": 2,
-      "lesson": "TD 03. Conduite à tenir devant une anurie obstructive",
+      "lesson": "TD. Conduite à tenir devant une anurie obstructive",
       "text": "Cas clinique : Un homme de 68 ans, tabagique chronique, consulte aux urgences pour absence d'urines depuis 36 heures associée à des douleurs lombaires bilatérales. Il rapporte depuis 3 mois des épisodes d'hématurie totale intermittente indolore avec parfois des caillots. Le bilan biologique montre : Créatinine = 50 mg/L. Une échographie réno-vésicale de débrouillage est réalisée au lit du malade et montre les aspects suivants sur les trois clichés : - Cliché 1 (Rein droit) : Importante dilatation anéchogène des cavités pyélocalicielles (urétéro-hydronéphrose droite). - Cliché 2 (Rein gauche) : Dilatation anéchogène marquée des cavités pyélocalicielles (urétéro-hydronéphrose gauche). - Cliché 3 (Vessie) : Absence de contenu liquidien anéchogène ; vessie totalement vide (collabée). — Que montre l'échographie ?",
       "options": [
         "Rétention vésicale avec dilatation rénale bilatérale",
@@ -7583,7 +7583,7 @@
     {
       "year": 2026,
       "rot": 2,
-      "lesson": "TD 03. Conduite à tenir devant une anurie obstructive",
+      "lesson": "TD. Conduite à tenir devant une anurie obstructive",
       "text": "Cas clinique : Un homme de 68 ans, tabagique chronique, consulte aux urgences pour absence d'urines depuis 36 heures associée à des douleurs lombaires bilatérales. Il rapporte depuis 3 mois des épisodes d'hématurie totale intermittente indolore avec parfois des caillots. Le bilan biologique montre : Créatinine = 50 mg/L. Une échographie réno-vésicale de débrouillage est réalisée au lit du malade et montre les aspects suivants sur les trois clichés : - Cliché 1 (Rein droit) : Importante dilatation anéchogène des cavités pyélocalicielles (urétéro-hydronéphrose droite). - Cliché 2 (Rein gauche) : Dilatation anéchogène marquée des cavités pyélocalicielles (urétéro-hydronéphrose gauche). - Cliché 3 (Vessie) : Absence de contenu liquidien anéchogène ; vessie totalement vide (collabée). — Quel est votre diagnostic :",
       "options": [
         "Une rétention vésicale chronique avec retentissement sur les deux reins",
@@ -7596,7 +7596,7 @@
     {
       "year": 2026,
       "rot": 2,
-      "lesson": "TD 03. Conduite à tenir devant une anurie obstructive",
+      "lesson": "TD. Conduite à tenir devant une anurie obstructive",
       "text": "Cas clinique : Un homme de 68 ans, tabagique chronique, consulte aux urgences pour absence d'urines depuis 36 heures associée à des douleurs lombaires bilatérales. Il rapporte depuis 3 mois des épisodes d'hématurie totale intermittente indolore avec parfois des caillots. Le bilan biologique montre : Créatinine = 50 mg/L. Une échographie réno-vésicale de débrouillage est réalisée au lit du malade et montre les aspects suivants sur les trois clichés : - Cliché 1 (Rein droit) : Importante dilatation anéchogène des cavités pyélocalicielles (urétéro-hydronéphrose droite). - Cliché 2 (Rein gauche) : Dilatation anéchogène marquée des cavités pyélocalicielles (urétéro-hydronéphrose gauche). - Cliché 3 (Vessie) : Absence de contenu liquidien anéchogène ; vessie totalement vide (collabée). Un scanner abdominopelvien réalisé en urgence montre la présence d'une masse tissulaire intravésicale. — Quelle est la première mesure thérapeutique en urgence ?",
       "options": [
         "Antibiothérapie",
@@ -7635,7 +7635,7 @@
     {
       "year": 2026,
       "rot": 3,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Une protéinurie qui dépasse les 3 g/24 h peut être : (cochez la ou les réponses justes)",
       "options": [
         "D’origine glomérulaire",
@@ -7648,7 +7648,7 @@
     {
       "year": 2026,
       "rot": 3,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Devant un syndrome néphrotique profond, une mesure thérapeutique parmi les mesures suivantes s’impose en urgence, laquelle ?",
       "options": [
         "Antibiothérapie",
@@ -7700,7 +7700,7 @@
     {
       "year": 2026,
       "rot": 3,
-      "lesson": "TD 02. Œdème, protéinurie et syndrome néphrotique",
+      "lesson": "TD. Œdème, protéinurie et syndrome néphrotique",
       "text": "Une ponction-biopsie rénale est indiquée devant les situations suivantes : (cochez la ou les réponses justes)",
       "options": [
         "Syndrome néphrotique pur chez un enfant de 4 ans",
@@ -7778,7 +7778,7 @@
     {
       "year": 2026,
       "rot": 3,
-      "lesson": "TD 04. Syndrome néphritique",
+      "lesson": "TD. Syndrome néphritique",
       "text": "Concernant le syndrome néphritique : (cochez la réponse juste)",
       "options": [
         "Une définition biologique",
@@ -7999,7 +7999,7 @@
     {
       "year": 2026,
       "rot": 3,
-      "lesson": "TD 07. Conduite à tenir devant une rétention d'urine",
+      "lesson": "TD. Conduite à tenir devant une rétention d'urine",
       "text": "Une cystostomie sus-pubienne est indiquée principalement lorsque :",
       "options": [
         "Le sondage urétral est impossible",
@@ -8025,7 +8025,7 @@
     {
       "year": 2026,
       "rot": 3,
-      "lesson": "TD 05. Conduite à tenir devant une colique néphrétique",
+      "lesson": "TD. Conduite à tenir devant une colique néphrétique",
       "text": "La douleur de la colique néphrétique est classiquement :",
       "options": [
         "Calmée par le changement de position",
@@ -8090,7 +8090,7 @@
     {
       "year": 2026,
       "rot": 3,
-      "lesson": "TD 07. Conduite à tenir devant une rétention d'urine",
+      "lesson": "TD. Conduite à tenir devant une rétention d'urine",
       "text": "Cas clinique : Un homme de 65 ans, tabagique chronique ayant comme antécédents une hypertension artérielle, un accident vasculaire cérébral (AVC) et une cardiopathie traitée par Sintrom® (acénocoumarol), consulte aux urgences pour une altération de l’état général, des douleurs pelviennes et une impossibilité d’uriner. À l’interrogatoire, il rapporte plusieurs épisodes d’hématurie macroscopique intermittente évoluant depuis quelques semaines. À l’examen clinique : patient conscient, asthénique, température normale ; le reste de l’examen est sans particularité. — Quelle est votre conduite à tenir en urgence ?",
       "options": [
         "Réaliser une cystostomie sus-pubienne d’emblée.",
@@ -8103,7 +8103,7 @@
     {
       "year": 2026,
       "rot": 3,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "Cas clinique : Un homme de 65 ans, tabagique chronique ayant comme antécédents une hypertension artérielle, un accident vasculaire cérébral (AVC) et une cardiopathie traitée par Sintrom® (acénocoumarol), consulte aux urgences pour une altération de l’état général, des douleurs pelviennes et une impossibilité d’uriner. À l’interrogatoire, il rapporte plusieurs épisodes d’hématurie macroscopique intermittente évoluant depuis quelques semaines. À l’examen clinique : patient conscient, asthénique, température normale ; le reste de l’examen est sans particularité. Après l’évacuation de 800 mL d’urines franchement hématiques : — Quelle est votre attitude immédiate ?",
       "options": [
         "Une échographie réno-vésicale.",
@@ -8116,7 +8116,7 @@
     {
       "year": 2026,
       "rot": 3,
-      "lesson": "TD 08. Conduite à tenir devant une hématurie",
+      "lesson": "TD. Conduite à tenir devant une hématurie",
       "text": "Cas clinique : Un homme de 65 ans, tabagique chronique ayant comme antécédents une hypertension artérielle, un accident vasculaire cérébral (AVC) et une cardiopathie traitée par Sintrom® (acénocoumarol), consulte aux urgences pour une altération de l’état général, des douleurs pelviennes et une impossibilité d’uriner. À l’interrogatoire, il rapporte plusieurs épisodes d’hématurie macroscopique intermittente évoluant depuis quelques semaines. À l’examen clinique : patient conscient, asthénique, température normale ; le reste de l’examen est sans particularité. Après lavage vésical et correction des troubles biologiques, le patient est stabilisé. — Concernant cette hématurie, laquelle des propositions est correcte ?",
       "options": [
         "Elle est toujours d’origine médicale.",

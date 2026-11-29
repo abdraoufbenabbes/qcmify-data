@@ -241,7 +241,6 @@ html.theme-dark .search-wrap input:focus{background:var(--card)}
 .multiselect{position:relative;flex:1 1 160px;min-width:0}
 .ms-trigger{width:100%;display:flex;align-items:center;touch-action:manipulation;position:relative;padding:10px 36px 10px 13px;background:rgba(0,0,0,.04);border:1px solid transparent;border-radius:var(--radius-sm);font-family:inherit;font-size:13.5px;font-weight:500;color:var(--text);cursor:pointer;transition:all .2s var(--ease);text-align:left}
 html.theme-dark .ms-trigger{background:rgba(255,255,255,.06)}
-.ms-trigger:hover{filter:brightness(0.97)}
 .ms-trigger:focus-visible,.ms-trigger[aria-expanded="true"]{outline:none;background:var(--card);border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
 html.theme-dark .ms-trigger:focus-visible,html.theme-dark .ms-trigger[aria-expanded="true"]{background:var(--card)}
 .ms-trigger.has-selection{color:var(--accent-text);font-weight:600}
@@ -254,14 +253,17 @@ html.theme-dark .ms-trigger:focus-visible,html.theme-dark .ms-trigger[aria-expan
 .ms-actions{display:flex;gap:6px;padding:8px 10px;border-bottom:1px solid var(--border);flex-shrink:0}
 .ms-actions button{flex:1;padding:5px 8px;touch-action:manipulation;background:rgba(0,0,0,.04);border:none;border-radius:6px;font-family:inherit;font-size:11.5px;font-weight:600;color:var(--text-2);cursor:pointer;transition:background .15s var(--ease),color .15s var(--ease)}
 html.theme-dark .ms-actions button{background:rgba(255,255,255,.06)}
-.ms-actions button:hover{background:var(--accent-soft);color:var(--accent-text)}
 .ms-list{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:5px}
 .ms-option{display:flex;align-items:center;gap:10px;padding:7px 9px;border-radius:6px;font-size:13px;color:var(--text);cursor:pointer;user-select:none;touch-action:manipulation;transition:background .1s var(--ease)}
-.ms-option:hover{background:rgba(0,0,0,.04)}
-html.theme-dark .ms-option:hover{background:rgba(255,255,255,.06)}
+@media (hover:hover){
+  .ms-trigger:hover{filter:brightness(0.97)}
+  .ms-actions button:hover{background:var(--accent-soft);color:var(--accent-text)}
+  .ms-option:hover{background:rgba(0,0,0,.04)}
+  html.theme-dark .ms-option:hover{background:rgba(255,255,255,.06)}
+  .ms-option.checked:hover{background:var(--accent-soft)}
+}
 .ms-option input{width:15px;height:15px;cursor:pointer;accent-color:var(--accent);flex-shrink:0;touch-action:manipulation}
 .ms-option.checked{background:var(--accent-soft);color:var(--accent-text);font-weight:500}
-.ms-option.checked:hover{background:var(--accent-soft)}
 
 .toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .sort-group{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
@@ -378,15 +380,15 @@ html.theme-dark .empty-icon{background:rgba(255,255,255,.05)}
 html.theme-dark .back-to-filters{box-shadow:0 8px 32px rgba(0,0,0,.55),0 0 24px rgba(147,51,234,.18)}
 html.theme-dark .back-to-filters.visible{box-shadow:0 8px 32px rgba(0,0,0,.55),0 0 28px rgba(147,51,234,.28)}
 @media(max-width:500px){.back-to-filters{bottom:18px;padding:11px 18px;font-size:13px;gap:6px}.back-to-filters svg{width:14px;height:14px}}
-.back-to-filters.repeat-back{background:var(--warning-soft);border-color:var(--warning-border);color:var(--warning-text);box-shadow:0 8px 32px rgba(0,0,0,.14),0 0 0 3px var(--warning-soft)}
-.back-to-filters.repeat-back.diff{background:var(--danger-soft);border-color:var(--danger-border);color:var(--danger-text);box-shadow:0 8px 32px rgba(0,0,0,.14),0 0 0 3px var(--danger-soft)}
+.back-to-filters.repeat-back{background:#fff;border-color:var(--warning-border);color:var(--warning-text);box-shadow:0 8px 32px rgba(0,0,0,.14),0 0 0 3px var(--warning-soft)}
+.back-to-filters.repeat-back.diff{background:#fff;border-color:var(--danger-border);color:var(--danger-text);box-shadow:0 8px 32px rgba(0,0,0,.14),0 0 0 3px var(--danger-soft)}
 .back-to-filters.repeat-back svg{color:currentColor;transform:rotate(180deg);transition:transform .35s var(--ease-out),color .2s var(--ease)}
-.back-to-filters.repeat-back:hover{background:var(--warning-border);border-color:var(--warning-text)}
-.back-to-filters.repeat-back.diff:hover{background:var(--danger-border);border-color:var(--danger-text)}
+.back-to-filters.repeat-back:hover{background:#fff;border-color:var(--warning-text);box-shadow:0 10px 36px rgba(0,0,0,.18),0 0 0 4px var(--warning-soft)}
+.back-to-filters.repeat-back.diff:hover{background:#fff;border-color:var(--danger-text);box-shadow:0 10px 36px rgba(0,0,0,.18),0 0 0 4px var(--danger-soft)}
 .back-to-filters.repeat-back.visible{animation:repeatBackIn .35s var(--ease-out)}
 @keyframes repeatBackIn{from{opacity:0;transform:translate(-50%,12px) scale(.96)}to{opacity:1;transform:translate(-50%,0) scale(1)}}
-html.theme-dark .back-to-filters.repeat-back{box-shadow:0 8px 32px rgba(0,0,0,.55),0 0 0 3px var(--warning-soft)}
-html.theme-dark .back-to-filters.repeat-back.diff{box-shadow:0 8px 32px rgba(0,0,0,.55),0 0 0 3px var(--danger-soft)}
+html.theme-dark .back-to-filters.repeat-back{background:#fff;color:#8a5a00;border-color:rgba(255,149,0,.55);box-shadow:0 8px 32px rgba(0,0,0,.55),0 0 0 3px var(--warning-soft)}
+html.theme-dark .back-to-filters.repeat-back.diff{background:#fff;color:#b3001b;border-color:rgba(255,59,48,.5);box-shadow:0 8px 32px rgba(0,0,0,.55),0 0 0 3px var(--danger-soft)}
 
 footer{padding:40px 24px;text-align:center;font-size:12.5px;color:var(--text-3);border-top:1px solid var(--border);background:var(--bg-2);margin-top:40px;display:flex;flex-direction:column;align-items:center;gap:20px}
 .footer-contact{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;background:var(--accent-soft);color:var(--accent-text);border-radius:var(--radius-pill);font-size:14px;font-weight:600;text-decoration:none;transition:all .2s var(--ease)}
@@ -862,9 +864,14 @@ body.tg-promo-open{overflow:hidden}
       · course-vs-TD classification audited; TD06 is now inactive (24 active
         lessons) and manifest/data version refreshed
       · mobile filter rows select on the first tap
+    v1.17.1 — repeat-return + mobile filter fixes:
+      · leaving a repeat session restores the clicked question at the same
+        viewport position; TD labels are normalized to “TD. Name” in every bank
+      · repeat back button gets an opaque white fill with coloured text + glow
+      · filter rows toggle on the first iPhone tap and ignore scroll gestures
    ════════════════════════════════════════════════════════════════ */
 
-const APP_VERSION = "1.17.0";
+const APP_VERSION = "1.17.1";
 /* Relative on purpose: the app, questions/ and manifest.json ship from the same
    origin. Absolute URLs made previews/localhost fetch cross-origin, which the
    service worker then refused to cache, so banks were not available offline.
@@ -877,7 +884,7 @@ const DATA_BASE = location.protocol === 'file:'
 const DATA_DIR = 'questions/';
 /* Bump DATA_VERSION only when the question banks change: the app version must not
    force every returning client to re-download ~1.3 MB of JSON after a code patch. */
-const DATA_VERSION = '10';
+const DATA_VERSION = '11';
 const DATA_VERSION_QS = '?v=' + DATA_VERSION;
 const MANIFEST_URL = DATA_BASE + DATA_DIR + 'manifest.json' + DATA_VERSION_QS;
 /* Delay between two cards entering, in ms. 60 ms keeps the cascade snappy. */
@@ -1851,10 +1858,13 @@ let msYear = null, msRot = null, msUnit = null, msLesson = null;
 let lastModuleSlug = null;
 let routeGeneration = 0;
 let lastCardQid = null;
-/* qid of the card whose “Répétée” arrows are currently open (null = closed) */
+/* Inline repeated-question session (null = normal list). */
 let repeatSession = null;
 let repeatReturnY = 0;
 let repeatExitTimer = null;
+/* After leaving a session, put the clicked card back at the same viewport
+   offset once the normal list has rendered up to it. */
+let pendingRepeatRestore = null;
 /* signature of the module+language the filter widgets were built for */
 let filtersBuiltFor = '';
 
@@ -2321,17 +2331,49 @@ function createMultiselect(rootEl, opts) {
     refresh();
     onFilterChange();
   }));
-  /* Mobile browsers can make the first tap on a <label> only focus the row.
-     Toggle explicitly for taps on the label text and keep the native checkbox
-     tap working; touch-action:manipulation removes the double-tap zoom delay. */
+  /* iOS Safari can swallow the first synthetic click on a <label> (it treats
+     the tap as a hover/focus). Keep the click path for mouse + keyboard, but
+     also toggle on a completed, non-scrolling touch. Cancelling touchend
+     suppresses the duplicate synthetic click; the timestamp is a fallback
+     for browsers that still emit one. */
+  function toggleMsOption(option) {
+    const cb = option.querySelector('input[type="checkbox"]');
+    if (!cb) return;
+    cb.checked = !cb.checked;
+    cb.dispatchEvent(new Event('change', { bubbles: true }));
+  }
   rootEl.querySelectorAll('.ms-option').forEach(option => {
+    let touchStart = null;
+    option.addEventListener('touchstart', (e) => {
+      if (e.touches.length !== 1) { touchStart = null; return; }
+      const t = e.touches[0];
+      touchStart = { x: t.clientX, y: t.clientY, moved: false };
+    }, { passive: true });
+    option.addEventListener('touchmove', (e) => {
+      if (!touchStart || !e.touches[0]) return;
+      const t = e.touches[0];
+      if (Math.hypot(t.clientX - touchStart.x, t.clientY - touchStart.y) > 12) {
+        touchStart.moved = true;
+      }
+    }, { passive: true });
+    option.addEventListener('touchcancel', () => { touchStart = null; }, { passive: true });
+    option.addEventListener('touchend', (e) => {
+      const start = touchStart;
+      touchStart = null;
+      if (!start || start.moved) return;
+      if (e.changedTouches.length !== 1 || e.target.closest('input')) return;
+      e.preventDefault();
+      option._touchToggleAt = performance.now();
+      toggleMsOption(option);
+    }, { passive: false });
     option.addEventListener('click', (e) => {
       if (e.target.closest('input')) return;
+      if (option._touchToggleAt && performance.now() - option._touchToggleAt < 500) {
+        e.preventDefault();
+        return;
+      }
       e.preventDefault();
-      const cb = option.querySelector('input[type="checkbox"]');
-      if (!cb) return;
-      cb.checked = !cb.checked;
-      cb.dispatchEvent(new Event('change', { bubbles: true }));
+      toggleMsOption(option);
     });
   });
   rootEl.querySelector('[data-ms-all]').addEventListener('click', (e) => {
@@ -3047,6 +3089,24 @@ function startQuestionRender(list) {
   state.visibleCount = 0;
   let cursor = 0;
 
+  /* Returning from a repeat session: render straight through the clicked
+     card before the browser paints, so its original viewport position can be
+     restored without a visible jump or a long smooth scroll. */
+  if (pendingRepeatRestore) {
+    const anchorIndex = list.findIndex(q =>
+      qidFor(state.currentModule.slug, q) === pendingRepeatRestore.qid);
+    if (anchorIndex >= 0) {
+      let anchorHtml = '';
+      while (cursor <= anchorIndex) {
+        anchorHtml += questionCardMarkup(list[cursor], cursor);
+        cursor++;
+      }
+      container.insertAdjacentHTML('beforeend', anchorHtml);
+      state.visibleCount = cursor;
+      restorePendingRepeatPosition();
+    }
+  }
+
   const pump = () => {
     if (token !== questionRenderToken || state.modulePhase !== 'results') return;
     const frameStart = performance.now();
@@ -3074,6 +3134,36 @@ function startQuestionRender(list) {
   questionRenderTimer = setTimeout(pump, 16);
 }
 
+function restorePendingRepeatPosition() {
+  if (!pendingRepeatRestore) return false;
+  const { qid, top } = pendingRepeatRestore;
+  const card = document.querySelector(`.q-card[data-qid="${CSS.escape(qid)}"]`);
+  if (!card) return false;
+  pendingRepeatRestore = null;
+
+  const place = () => {
+    const current = document.querySelector('.q-card[data-qid="' + CSS.escape(qid) + '"]');
+    if (!current || !current.isConnected) return;
+    if (!Number.isFinite(top)) { updateBarVisibility(); return; }
+    const delta = current.getBoundingClientRect().top - top;
+    if (Math.abs(delta) > 0.5) {
+      const root = document.documentElement;
+      const previous = root.style.scrollBehavior;
+      root.style.scrollBehavior = 'auto';
+      window.scrollTo({ top: Math.max(0, window.scrollY + delta), behavior: 'auto' });
+      root.style.scrollBehavior = previous;
+    }
+    updateBarVisibility();
+  };
+
+  /* Content-visibility can settle a few cards after the synchronous render,
+     so correct once more on the next frame and after a short beat. */
+  place();
+  requestAnimationFrame(place);
+  setTimeout(place, 90);
+  return true;
+}
+
 function startRepeatSession(qid) {
   const data = currentModuleData();
   const q = questionByQid(qid);
@@ -3082,11 +3172,14 @@ function startRepeatSession(qid) {
   if (group.length < 2) return;
   clearTimeout(repeatExitTimer);
   repeatExitTimer = null;
+  pendingRepeatRestore = null;
   $('questions-container').classList.remove('repeat-leaving');
+  const anchorCard = document.querySelector(`.q-card[data-qid="${CSS.escape(qid)}"]`);
   repeatReturnY = window.scrollY;
   repeatSession = {
     repKey: q._repKey,
     anchorQid: qid,
+    anchorTop: anchorCard ? anchorCard.getBoundingClientRect().top : null,
     diff: group.some(x => x._repDiff),
     n: group.length
   };
@@ -3108,7 +3201,7 @@ function startRepeatSession(qid) {
 
 function exitRepeatSession() {
   if (!repeatSession || repeatExitTimer) return;
-  const anchorQid = repeatSession.anchorQid;
+  const { anchorQid, anchorTop } = repeatSession;
   const returnY = repeatReturnY;
   const container = $('questions-container');
   repeatSession = null;
@@ -3117,13 +3210,19 @@ function exitRepeatSession() {
   const restore = () => {
     repeatExitTimer = null;
     container.classList.remove('repeat-leaving');
+    pendingRepeatRestore = { qid: anchorQid, top: anchorTop };
     renderModuleBody();
     syncBackButtonAppearance();
+    /* The list renders progressively. If a caller skipped the synchronous
+       restore path, make one final attempt and otherwise return to the old
+       scroll offset rather than leaving the user at the top. */
     requestAnimationFrame(() => {
-      const card = document.querySelector(`.q-card[data-qid="${CSS.escape(anchorQid)}"]`);
-      if (card) card.scrollIntoView({ behavior: smoothBehavior(), block: 'start' });
-      else window.scrollTo({ top: Math.max(0, returnY), behavior: smoothBehavior() });
-      updateBarVisibility();
+      if (!pendingRepeatRestore) { updateBarVisibility(); return; }
+      if (!restorePendingRepeatPosition()) {
+        pendingRepeatRestore = null;
+        window.scrollTo({ top: Math.max(0, returnY), behavior: smoothBehavior() });
+        updateBarVisibility();
+      }
     });
   };
 
@@ -3139,6 +3238,7 @@ function resetRepeatState() {
   clearTimeout(repeatExitTimer);
   repeatExitTimer = null;
   repeatSession = null;
+  pendingRepeatRestore = null;
   const container = $('questions-container');
   if (container) container.classList.remove('repeat-leaving');
   syncBackButtonAppearance();
@@ -3156,6 +3256,7 @@ function renderQuestions() {
   if (!n) {
     cancelQuestionRender();
     pendingRevealQid = null;
+    pendingRepeatRestore = null;
     state.visibleCount = 0;
     $('questions-container').innerHTML = '';
     $('empty-title').textContent = state.filterMistakes ? t('myMistakesTitle') : t('emptyTitle');
