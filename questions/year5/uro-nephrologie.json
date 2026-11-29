@@ -762,14 +762,15 @@
       "year": 2022,
       "rot": 1,
       "lesson": "Rein et médicament",
-      "text": "Parmi les classes médicamenteuses suivantes, lesquelles n'exercent pas d'effet hémodynamique rénal direct ? (Cochez les réponses fausses)",
+      "text": "Parmi les classes médicamenteuses suivantes, lesquelles n'exercent pas d'effet hémodynamique rénal direct ? (Cochez les réponses justes)",
       "options": [
         "Les inhibiteurs de l'enzyme de conversion (IEC)",
         "Les antagonistes des récepteurs de l'angiotensine II (ARA II)",
         "Les corticoïdes",
         "Les inhibiteurs calciques"
       ],
-      "answer": "CD"
+      "answer": "CD",
+      "needsReview": true
     },
     {
       "year": 2022,
@@ -1295,7 +1296,8 @@
         "La polykystose rénale autosomique dominante",
         "La pyélonéphrite"
       ],
-      "answer": "CE"
+      "answer": "CE",
+      "needsReview": true
     },
     {
       "year": 2022,
@@ -1854,11 +1856,12 @@
       "text": "Selon sa chronologie une hématurie est dite terminale si :",
       "options": [
         "D'origine urétro-prostatique",
-        "Fin et milieu de miction",
+        "Fin de miction",
         "Durant toute la miction",
         "S'accompagne de dysurie"
       ],
-      "answer": "B"
+      "answer": "B",
+      "needsReview": true
     },
     {
       "year": 2022,
@@ -1927,7 +1930,8 @@
         "Une restriction protéique modérée.",
         "Une restriction sodée à 6 g/jour de NaCl pour un meilleur contrôle de la TA."
       ],
-      "answer": "B"
+      "answer": "B",
+      "needsReview": true
     },
     {
       "year": 2022,
@@ -2166,11 +2170,12 @@
       "options": [
         "Au niveau de la région cervicoprostatique",
         "Au niveau de la calotte vésicale",
-        "(Option absente sur le sujet original)",
+        "Au niveau du muscle détrusor",
         "Au niveau de l'urètre antérieur",
         "En aucun endroit"
       ],
-      "answer": "A"
+      "answer": "A",
+      "needsReview": true
     },
     {
       "year": 2022,
@@ -3443,7 +3448,8 @@
         "Une lacération du parenchyme rénal 1 cm, épargnant les voies excrétrices, correspond à un stade 3 selon la classification de l'AAST.",
         "Le traitement chirurgical est toujours indiqué pour des lésions stade 5 selon l'AAST."
       ],
-      "answer": "CD"
+      "answer": "CD",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -3729,7 +3735,8 @@
         "Est conservée en cas d'insuffisance chronique secondaire à une pyélonéphrite chronique.",
         "La taille n'oriente pas le médecin dans la plupart des cas."
       ],
-      "answer": "D"
+      "answer": "D",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -3989,7 +3996,8 @@
         "Conservée en cas d'insuffisance chronique secondaire à une néphropathie lupique.",
         "La taille des reins n'est pas un critère d'orientation."
       ],
-      "answer": "A"
+      "answer": "A",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -4197,7 +4205,8 @@
         "Chez les patients habitués des salles de musculation.",
         "Chez les patients en insuffisance hépatique sévère."
       ],
-      "answer": "D"
+      "answer": "D",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -4210,7 +4219,8 @@
         "Chez les patients en insuffisance hépatique sévère.",
         "Chez les patients en insuffisance surrénalienne sévère."
       ],
-      "answer": "D"
+      "answer": "D",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -4522,7 +4532,8 @@
         "Dispense de réaliser un ECBU avant de débuter l'antibiothérapie",
         "Repose en traitement probabiliste sur les fluoroquinolones"
       ],
-      "answer": "B"
+      "answer": "B",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -4884,7 +4895,8 @@
         "Présence d'une hypocalcémie, sauf exceptions",
         "Caractère d'installation aiguë"
       ],
-      "answer": "BD"
+      "answer": "BD",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -5494,7 +5506,8 @@
         "Chez les patients en insuffisance hépatique sévère.",
         "Entre hommes et femmes."
       ],
-      "answer": "D"
+      "answer": "D",
+      "needsReview": true
     },
     {
       "year": 2025,
@@ -5508,7 +5521,8 @@
         "Chez les patients en insuffisance surrénalienne sévère.",
         "Chez les patients en insuffisance rénale aiguë organique."
       ],
-      "answer": "D"
+      "answer": "D",
+      "needsReview": true
     },
     {
       "year": 2025,
@@ -6004,7 +6018,8 @@
         "La maladie lithiasique",
         "Le syndrome néphrotique à lésions glomérulaires minimes (LGM)"
       ],
-      "answer": "CD"
+      "answer": "CD",
+      "needsReview": true
     },
     {
       "year": 2025,
@@ -6056,7 +6071,8 @@
         "L'encéphalopathie urémique",
         "L'hypocalcémie avec une hyperphosphatémie"
       ],
-      "answer": "D"
+      "answer": "D",
+      "needsReview": true
     },
     {
       "year": 2025,
@@ -6173,7 +6189,8 @@
         "Pyélonéphrite aiguë",
         "Patient sous antiagrégant plaquettaire"
       ],
-      "answer": "ACD"
+      "answer": "ACD",
+      "needsReview": true
     },
     {
       "year": 2026,
@@ -6693,7 +6710,8 @@
         "Une pyélonéphrite aiguë",
         "Un traitement par antiagrégant plaquettaire"
       ],
-      "answer": "ACD"
+      "answer": "ACD",
+      "needsReview": true
     },
     {
       "year": 2026,
@@ -7824,7 +7842,8 @@
         "La maladie lithiasique",
         "Le syndrome néphrotique à lésion glomérulaire minime (LGM)"
       ],
-      "answer": "CD"
+      "answer": "CD",
+      "needsReview": true
     },
     {
       "year": 2026,
