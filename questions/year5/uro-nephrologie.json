@@ -5961,12 +5961,11 @@
       "lesson": "IRA – IRC",
       "text": "Dans les contextes suivants, les reins gardent une taille normale jusqu'à un stade avancé de la maladie rénale : (cochez la réponse fausse)",
       "options": [
-        "L'amylose",
-        "Le diabète",
-        "La maladie de Berger",
-        "La polykystose rénale autosomique dominante"
+        "La maladie d'Alport.",
+        "La maladie de Berger.",
+        "La maladie d'Alport + La pyélonéphrite."
       ],
-      "answer": "D"
+      "answer": "C"
     },
     {
       "year": 2025,

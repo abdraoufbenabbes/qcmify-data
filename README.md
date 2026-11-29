@@ -1,4 +1,4 @@
-# QCMify — app + tooling (v1.17.3)
+# QCMify — app + tooling (v1.17.4)
 
 The revision app plus the development tooling around it. The app itself is still a
 single `index.html` with no runtime dependencies; everything else is only needed
@@ -42,6 +42,13 @@ Open `index.html` in a browser. Three behaviours to know:
   `questions/` folder, so previews and mirrors work without editing the code.
 - **Old question links** (`index.html#module=neurologie&q=<hash>`) still resolve
   if you already have one, but the app no longer generates new per-question links.
+
+## What changed in 1.17.4
+
+- **Teacher review adjustment.** The 2025 R2 kidney-size variant now offers
+  Alport, Berger, and Alport + chronic pyelonephritis; the false statement is
+  the combined Alport + pyelonephritis option (key `C`).
+- **Data refresh.** `DATA_VERSION` moved to 14.
 
 ## What changed in 1.17.3
 
