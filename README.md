@@ -1,4 +1,4 @@
-# QCMify — app + tooling (v1.22.0)
+# QCMify — app + tooling (v1.22.1)
 
 The revision app plus the development tooling around it. The app itself is still a
 single `index.html` with no runtime dependencies; everything else is only needed
@@ -55,6 +55,12 @@ The per-question **“Tu dois revérifier celui-ci”** checkbox stores an optio
 `needsReview: true` on that question. In quiz mode the flag stays invisible until
 the answer is verified, then drops in from the top of the page as a review
 banner and leaves a light-red card frame.
+
+## What changed in 1.22.1
+
+- **Render queue hardening.** A cancelled render can leave a queued animation
+  frame or timer callback behind; it now checks that it still owns the queue
+  before clearing the newer render's handles. No visual or data change.
 
 ## What changed in 1.22.0
 

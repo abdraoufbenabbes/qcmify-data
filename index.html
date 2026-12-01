@@ -972,7 +972,7 @@ body.tg-promo-open{overflow:hidden}
       · restored the original BE key on the CKD / renal-size question
    ════════════════════════════════════════════════════════════════ */
 
-const APP_VERSION = "1.22.0";
+const APP_VERSION = "1.22.1";
 /* Relative on purpose: the app, questions/ and manifest.json ship from the same
    origin. Absolute URLs made previews/localhost fetch cross-origin, which the
    service worker then refused to cache, so banks were not available offline.
@@ -3235,7 +3235,9 @@ function scheduleQuestionRender(pump) {
      tabs whose rAF is paused while visibilityState still reports "visible"
      (occluded/automation windows). Whichever fires first clears the other. */
   const run = () => {
-    if (settled) return;
+    /* A cancelled render can leave an already-queued callback behind. Do not
+       let it clear the handles that belong to the newer render. */
+    if (settled || questionRenderPump !== pump) return;
     settled = true;
     if (questionRenderFrame !== null) {
       cancelAnimationFrame(questionRenderFrame);
