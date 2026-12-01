@@ -972,7 +972,7 @@ body.tg-promo-open{overflow:hidden}
       · restored the original BE key on the CKD / renal-size question
    ════════════════════════════════════════════════════════════════ */
 
-const APP_VERSION = "1.22.1";
+const APP_VERSION = "1.22.2";
 /* Relative on purpose: the app, questions/ and manifest.json ship from the same
    origin. Absolute URLs made previews/localhost fetch cross-origin, which the
    service worker then refused to cache, so banks were not available offline.
@@ -4713,6 +4713,11 @@ function showTelegramPromo() {
   const dlg = $('tg-promo');
   if (!dlg || typeof dlg.showModal !== 'function' || dlg.open) return;
   localizeTelegramPromo();
+  /* Lazy loading keeps the poster out of the initial page load while the
+     dialog is closed. Once it is about to open, ask for it eagerly so the
+     panel never shows a blank image. */
+  const poster = $('tg-promo-img');
+  if (poster) poster.loading = 'eager';
   try { dlg.showModal(); } catch (e) { return; }
   document.body.classList.add('tg-promo-open');
   noteTgPromoShown();

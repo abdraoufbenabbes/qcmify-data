@@ -1,4 +1,4 @@
-# QCMify — app + tooling (v1.22.1)
+# QCMify — app + tooling (v1.22.2)
 
 The revision app plus the development tooling around it. The app itself is still a
 single `index.html` with no runtime dependencies; everything else is only needed
@@ -55,6 +55,12 @@ The per-question **“Tu dois revérifier celui-ci”** checkbox stores an optio
 `needsReview: true` on that question. In quiz mode the flag stays invisible until
 the answer is verified, then drops in from the top of the page as a review
 banner and leaves a light-red card frame.
+
+## What changed in 1.22.2
+
+- **Telegram poster on open.** The poster stays lazy at page load but is requested
+  eagerly the moment the promo dialog opens, so the panel never shows a blank
+  image. No data change.
 
 ## What changed in 1.22.1
 
