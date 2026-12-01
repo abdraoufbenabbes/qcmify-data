@@ -1,4 +1,4 @@
-# QCMify — app + tooling (v1.18.1)
+# QCMify — app + tooling (v1.19.0)
 
 The revision app plus the development tooling around it. The app itself is still a
 single `index.html` with no runtime dependencies; everything else is only needed
@@ -54,6 +54,22 @@ the opened file; other browsers download a corrected copy to replace in the repo
 The per-question **“Tu dois revérifier celui-ci”** checkbox stores an optional
 `needsReview: true` on that question. In quiz mode the flag stays invisible until
 the answer is verified, then shows the light-red review tag and card frame.
+
+## What changed in 1.19.0
+
+- **Year-4 gastroenterology bank.** 799 questions from 17 usable papers
+  (2020 R1 and 2021–2026) mapped to the 33 gastro courses and the 8 TD review
+  themes — 41 lessons in total.
+- **Coverage.** The bank spans the full supplied programme, from functional
+  bowel disease and biliary lithiasis through cirrhosis, portal hypertension,
+  inflammatory bowel disease, tumours, trauma and the acute-abdomen TDs.
+- **Exclusions.** The 2020 R2 paper carried no answer key (50 questions left
+  out); 12 annulled questions, two 2024 R3 questions with blank statements and
+  one 2024 R1 question with a truncated option were also excluded.
+- **Review flags.** Two reconstructed keys (2022 R2 Crohn anti-TNF and
+  appendicitis clinical signs) carry `needsReview: true`.
+- **Data refresh.** `DATA_VERSION` moved to 17 so returning clients fetch the
+  new bank and manifest.
 
 ## What changed in 1.18.1
 

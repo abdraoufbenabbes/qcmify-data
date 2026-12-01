@@ -34,5 +34,9 @@
   "endocrinologie": {
     "q": 498,
     "l": 24
+  },
+  "gastro": {
+    "q": 799,
+    "l": 41
   }
 }
