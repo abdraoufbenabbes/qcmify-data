@@ -1,4 +1,4 @@
-# QCMify — app + tooling (v1.21.0)
+# QCMify — app + tooling (v1.22.0)
 
 The revision app plus the development tooling around it. The app itself is still a
 single `index.html` with no runtime dependencies; everything else is only needed
@@ -55,6 +55,25 @@ The per-question **“Tu dois revérifier celui-ci”** checkbox stores an optio
 `needsReview: true` on that question. In quiz mode the flag stays invisible until
 the answer is verified, then drops in from the top of the page as a review
 banner and leaves a light-red card frame.
+
+## What changed in 1.22.0
+
+- **Faster long result lists.** Card batches grew from 12 to 24 per frame and
+  are now scheduled on animation frames, with a timer watchdog for tabs where
+  rAF is paused. A full 799-card gastro list renders in roughly half the time,
+  and the queue resumes immediately when a background tab becomes active.
+- **Less DOM per card.** Empty Type K attributes, the empty result wrapper and
+  the repeated box-selection work on non-Type-K cards are gone: 799 cards now
+  create ~760 fewer nodes and every option click does less work.
+- **Cheaper progress updates.** The module progress bar is built once and then
+  only its width, label and ARIA values change, so it keeps its animation
+  instead of being recreated after each verification. The mistakes counter is
+  only repainted when its value actually changes.
+- **Non-blocking font load.** Inter now loads after first paint (system fonts
+  render immediately), and the Telegram poster loads lazily instead of on every
+  page view.
+- **No data changes.** Question banks, their keys, flags and `DATA_VERSION` 18
+  are untouched.
 
 ## What changed in 1.21.0
 

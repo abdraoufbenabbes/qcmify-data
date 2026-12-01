@@ -36,7 +36,10 @@
      so it is drawn in this family too. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- The system stack renders immediately; Inter swaps in without blocking first paint. -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.onload=null;this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -831,7 +834,7 @@ body.tg-promo-open{overflow:hidden}
       <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
     </button>
     <a class="tg-promo-poster" id="tg-promo-poster" href="https://t.me/QCMify" target="_blank" rel="noopener noreferrer">
-      <img id="tg-promo-img" src="telegram-poster.svg" width="880" height="660" alt="QCMify sur Telegram — nouveaux QCM, mises à jour et annonces de la plateforme">
+      <img id="tg-promo-img" src="telegram-poster.svg" width="880" height="660" loading="lazy" decoding="async" fetchpriority="low" alt="QCMify sur Telegram — nouveaux QCM, mises à jour et annonces de la plateforme">
     </a>
     <div class="tg-promo-body">
       <h2 class="sr-only" id="tg-promo-title">QCMify sur Telegram</h2>
@@ -969,7 +972,7 @@ body.tg-promo-open{overflow:hidden}
       · restored the original BE key on the CKD / renal-size question
    ════════════════════════════════════════════════════════════════ */
 
-const APP_VERSION = "1.21.0";
+const APP_VERSION = "1.22.0";
 /* Relative on purpose: the app, questions/ and manifest.json ship from the same
    origin. Absolute URLs made previews/localhost fetch cross-origin, which the
    service worker then refused to cache, so banks were not available offline.
@@ -2167,9 +2170,20 @@ function updateProgressUI(stats = moduleStats()) {
   const pct = stats.total ? Math.round(stats.answered / stats.total * 100) : 0;
   const label = t('progressLabel')(stats.answered, stats.total, stats.correct);
   wrap.hidden = false;
-  wrap.innerHTML =
-    `<div class="mod-progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${stats.total}" aria-valuenow="${stats.answered}" aria-label="${esc(label)}"><span style="width:${pct}%"></span></div>` +
-    `<div class="mod-progress-text">${esc(label)}</div>`;
+  /* Build once, then update attributes/text. Replacing the bar on every answer
+     also restarted (and therefore killed) its width transition. */
+  let bar = wrap.firstElementChild;
+  if (!bar) {
+    wrap.innerHTML =
+      `<div class="mod-progress-bar" role="progressbar" aria-valuemin="0"><span></span></div>` +
+      `<div class="mod-progress-text"></div>`;
+    bar = wrap.firstElementChild;
+  }
+  bar.setAttribute('aria-valuemax', stats.total);
+  bar.setAttribute('aria-valuenow', stats.answered);
+  bar.setAttribute('aria-label', label);
+  bar.firstElementChild.style.width = pct + '%';
+  wrap.lastElementChild.textContent = label;
   if (resetBtn) resetBtn.hidden = stats.answered === 0;
 }
 
@@ -2178,7 +2192,11 @@ function updateMistakesButton(stats = moduleStats()) {
   if (!btn) return;
   const count = stats ? stats.mistakes : 0;
   btn.setAttribute('aria-pressed', String(!!state.filterMistakes));
-  btn.innerHTML = `${esc(t('myMistakes'))}${count ? ` <b>${count}</b>` : ''}`;
+  const label = t('myMistakes');
+  const renderKey = state.lang + '|' + count + '|' + !!state.filterMistakes;
+  if (btn.dataset.renderKey === renderKey) return;
+  btn.dataset.renderKey = renderKey;
+  btn.innerHTML = `${esc(label)}${count ? ` <b>${count}</b>` : ''}`;
   /* stays enabled even at 0: clicking it explains how mistakes show up
      (better than a dead disabled button nobody can interpret) */
 }
@@ -2197,6 +2215,7 @@ function afterAnswerChange(qid) {
 
 /* Paint the numbered statement boxes for the combinations currently selected. */
 function syncKBoxes(card, uAns) {
+  if (!card.classList.contains('type-k')) return;
   const on = new Set();
   card.querySelectorAll('[data-k-combo]').forEach(btn => {
     if (!uAns.has(btn.dataset.letter) || !btn.dataset.kCombo) return;
@@ -3183,26 +3202,60 @@ function compareQuestions(a, b) {
    time-budgeted batches on animation frames. The total count appears at once,
    every matching card is eventually rendered, and there is no “load more” page. */
 const RENDER_FRAME_BUDGET_MS = 8;
-const RENDER_MAX_PER_FRAME = 12;
+const RENDER_MAX_PER_FRAME = 24;
+const RENDER_WATCHDOG_MS = 16;
 /* only the first cards animate; animating hundreds of entries is expensive */
 const RENDER_ANIMATE_LIMIT = 24;
 
 let questionRenderToken = 0;
 let questionRenderTimer = null;
+let questionRenderFrame = null;
+let questionRenderPump = null;
 let pendingRevealQid = null;
 
 function cancelQuestionRender() {
   questionRenderToken++;
+  questionRenderPump = null;
   if (questionRenderTimer !== null) {
     clearTimeout(questionRenderTimer);
     questionRenderTimer = null;
   }
+  if (questionRenderFrame !== null) {
+    cancelAnimationFrame(questionRenderFrame);
+    questionRenderFrame = null;
+  }
+}
+
+/* One batch per animation frame, with a timer fallback for contexts where rAF
+   is paused but the tab still reports itself visible. */
+function scheduleQuestionRender(pump) {
+  questionRenderPump = pump;
+  let settled = false;
+  /* Run once per batch: rAF for paint alignment, plus a timeout watchdog for
+     tabs whose rAF is paused while visibilityState still reports "visible"
+     (occluded/automation windows). Whichever fires first clears the other. */
+  const run = () => {
+    if (settled) return;
+    settled = true;
+    if (questionRenderFrame !== null) {
+      cancelAnimationFrame(questionRenderFrame);
+      questionRenderFrame = null;
+    }
+    if (questionRenderTimer !== null) {
+      clearTimeout(questionRenderTimer);
+      questionRenderTimer = null;
+    }
+    pump();
+  };
+  questionRenderFrame = requestAnimationFrame(run);
+  questionRenderTimer = setTimeout(run, RENDER_WATCHDOG_MS);
 }
 
 function questionCardMarkup(q, idx) {
   const qid = qidFor(state.currentModule.slug, q);
   const inRepeat = !!repeatSession && q._repKey === repeatSession.repKey;
   let cls = idx < RENDER_ANIMATE_LIMIT ? 'q-card' : 'q-card q-card-static';
+  if (q._combos) cls += ' type-k';
   if (q.needsReview && state.checkedQuestions[qid]) cls += ' needs-review';
   let style = '';
   if (inRepeat) {
@@ -3305,7 +3358,10 @@ function startQuestionRender(list) {
   }
 
   const pump = () => {
-    if (token !== questionRenderToken || state.modulePhase !== 'results') return;
+    if (token !== questionRenderToken) return;
+    if (state.modulePhase !== 'results') { questionRenderPump = null; return; }
+    questionRenderTimer = null;
+    questionRenderFrame = null;
     const frameStart = performance.now();
     let html = '';
     let batch = 0;
@@ -3322,13 +3378,12 @@ function startQuestionRender(list) {
     if (pendingRevealQid && focusQuestionCard(pendingRevealQid)) {
       pendingRevealQid = null;
     }
-    if (cursor < list.length) {
-      questionRenderTimer = setTimeout(pump, 16);
-    } else {
-      questionRenderTimer = null;
-    }
+    if (cursor < list.length) scheduleQuestionRender(pump);
+    else questionRenderPump = null;
   };
-  questionRenderTimer = setTimeout(pump, 16);
+  /* The caller may set pendingRevealQid right after renderQuestions() returns,
+     so the first batch still goes through the scheduler. */
+  scheduleQuestionRender(pump);
 }
 
 function restorePendingRepeatPosition() {
@@ -3490,6 +3545,7 @@ function renderQuestionCard(q, idx, qid) {
     : '';
   const opts = q.options.map((c, j) => {
     const L = LETTERS[j];
+    const combo = q._combos && q._combos[j] ? q._combos[j].join(',') : '';
     const isSel = uAns.has(L);
     const isCor = correctAns.includes(L);
     let cls = 'opt';
@@ -3506,7 +3562,7 @@ function renderQuestionCard(q, idx, qid) {
       }
       else if (!isCor && isSel) { cls += ' incorrect'; mark = '<span class="cross" aria-hidden="true">✕</span>'; }
     } else if (isSel) cls += ' selected';
-    return `<button class="${cls}" data-opt-qid="${qid}" data-letter="${L}" data-k-combo="${q._combos && q._combos[j] ? q._combos[j].join(',') : ''}" aria-pressed="${isSel}" ${isChecked ? 'disabled' : ''}>
+    return `<button class="${cls}" data-opt-qid="${qid}" data-letter="${L}"${combo ? ` data-k-combo="${combo}"` : ''} aria-pressed="${isSel}" ${isChecked ? 'disabled' : ''}>
       <span class="letter">${L}</span>
       <span class="text">${optionHtml[j]}${sr}</span>${mark}
     </button>`;
@@ -3544,9 +3600,7 @@ function renderQuestionCard(q, idx, qid) {
         <button class="validate-btn" data-validate-qid="${qid}" ${isChecked || uAns.size === 0 ? 'disabled' : ''}>${t('verify')}</button>
         <button class="clear-btn" data-clear-qid="${qid}" ${clearStyle}>${t('clear')}</button>
       </div>
-      <div class="q-result-stack">
-        ${feedback}
-      </div>
+      ${feedback ? `<div class="q-result-stack">${feedback}</div>` : ''}
     </div>`;
 }
 
@@ -4097,7 +4151,7 @@ function revealQuestion(target, opts = {}) {
 
   /* An existing stream is still filling the list: let it reach the target and
      scroll there automatically instead of restarting from the top. */
-  if (!filtersChanged && questionRenderTimer !== null && pos >= state.visibleCount) {
+  if (!filtersChanged && questionRenderPump && pos >= state.visibleCount) {
     pendingRevealQid = qid;
     return true;
   }
