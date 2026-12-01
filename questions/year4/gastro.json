@@ -847,7 +847,7 @@
         "Affecte essentiellement le foie.",
         "Le mébendazole est le médicament de choix."
       ],
-      "answer": "CD"
+      "answer": "C"
     },
     {
       "year": 2021,
@@ -1845,7 +1845,8 @@
         "Son pronostic est étroitement lié au développement d'un œdème cérébral (encéphalopathie)",
         "Son évolution peut se faire vers la guérison spontanée ou vers l'aggravation"
       ],
-      "answer": "A"
+      "answer": "A",
+      "needsReview": true
     },
     {
       "year": 2022,
@@ -3373,7 +3374,8 @@
         "Les IPP sont moins efficaces que les antiacides et les alginates.",
         "L'endobrachyœsophage est un état précancéreux qui nécessite une surveillance endoscopique."
       ],
-      "answer": "D"
+      "answer": "AD",
+      "needsReview": true
     },
     {
       "year": 2023,
@@ -3659,7 +3661,8 @@
         "Les antispasmodiques sont utiles.",
         "Une psychothérapie est toujours indiquée."
       ],
-      "answer": "ABCD"
+      "answer": "ABCD",
+      "needsReview": true
     },
     {
       "year": 2023,
@@ -4166,7 +4169,7 @@
         "Présence de cellules malignes.",
         "Risques de complications génitales."
       ],
-      "answer": "BC"
+      "answer": "BD"
     },
     {
       "year": 2023,
@@ -4218,7 +4221,8 @@
         "Le premier diagnostic différentiel est la maladie de Crohn.",
         "Le diagnostic n'est pas facile."
       ],
-      "answer": "ABCD"
+      "answer": "ABCD",
+      "needsReview": true
     },
     {
       "year": 2023,
@@ -5375,7 +5379,8 @@
         "Le diagnostic repose sur la radiographie du thorax.",
         "L'oxygénation veino-artérielle par membrane extracorporelle est nécessaire."
       ],
-      "answer": "ABCD"
+      "answer": "ABCD",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -5778,7 +5783,8 @@
         "Il est indiqué dans la MC touchant l'iléon terminal.",
         "Il est prescrit à la posologie de 9 mg par jour."
       ],
-      "answer": "CD"
+      "answer": "CD",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -5817,7 +5823,8 @@
         "Le budésonide est le corticoïde de choix dans le traitement de la RCH, car il n'entraîne pas d'effets indésirables.",
         "La mésalazine est prescrite à la dose de 3 g/jour dans le traitement de maintien de la rémission de la RCH."
       ],
-      "answer": "ABCD"
+      "answer": "ABCD",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -5960,7 +5967,8 @@
         "Nécessité de la surveillance histologique.",
         "Nécessité de l'administration de la vitamine B12 à vie."
       ],
-      "answer": "ABD"
+      "answer": "ABD",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -5986,7 +5994,8 @@
         "Malformation cardiaque.",
         "Anomalie de rotation et d'accolement de l'anse intestinale."
       ],
-      "answer": "BD"
+      "answer": "BD",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -5999,7 +6008,8 @@
         "Devenus décroissants.",
         "Devenus plus efficaces."
       ],
-      "answer": "AC"
+      "answer": "AC",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -6116,7 +6126,8 @@
         "Peut se voir chez certaines femmes.",
         "La réduction en urgence est de règle pour éviter l'étranglement."
       ],
-      "answer": "A"
+      "answer": "A",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -6207,7 +6218,8 @@
         "Des plaies dues à un objet tranchant.",
         "Des actions violentes entraînant l'ouverture de la peau."
       ],
-      "answer": "AB"
+      "answer": "AB",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -6259,7 +6271,8 @@
         "Hospitaliser le blessé.",
         "Une vaccination antirabique est systématique."
       ],
-      "answer": "ABCD"
+      "answer": "ABCD",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -6402,7 +6415,8 @@
         "Un taux de calprotectine fécale normal élimine une poussée évolutive de MC.",
         "Elle permet de détecter une rechute de la MC chez des patients asymptomatiques."
       ],
-      "answer": "ABCD"
+      "answer": "ABCD",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -6454,7 +6468,8 @@
         "Elle complique le plus souvent les formes étendues actives.",
         "C'est une urgence thérapeutique médicale."
       ],
-      "answer": "AD"
+      "answer": "AD",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -6493,7 +6508,8 @@
         "Le taux de triglycérides dans le liquide d'ascite est ≥ 1 g/l.",
         "Prédominance des lymphocytes et des plasmocytes à l'étude cytologique."
       ],
-      "answer": "CD"
+      "answer": "CD",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -6532,7 +6548,8 @@
         "La cœliochirurgie à visée diagnostique est nécessaire au diagnostic d'une carcinose péritonéale révélatrice.",
         "Lors de la carcinose péritonéale, le ratio LDH sérum / LDH ascite est > 1."
       ],
-      "answer": "BD"
+      "answer": "BD",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -6597,7 +6614,8 @@
         "$\\text{PNN} \\ge 250\\text{ éléments/mm}^3$.",
         "$\\text{PNN} \\ge 1000\\text{ éléments/mm}^3$."
       ],
-      "answer": "C"
+      "answer": "C",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -6688,7 +6706,8 @@
         "Leur traitement de première ligne associe azathioprine et corticothérapie per os.",
         "Elles s'observent le plus souvent dans les localisations iléales de la maladie de Crohn."
       ],
-      "answer": "ACD"
+      "answer": "ACD",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -6792,7 +6811,8 @@
         "Le retour à une alimentation normale est plus court par rapport à l'appendicectomie chirurgicale classique.",
         "Les complications pariétales sont plus fréquentes que celles de l'appendicectomie chirurgicale classique."
       ],
-      "answer": "AC"
+      "answer": "AC",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -6857,7 +6877,8 @@
         "Un gradient albumine sérique – albumine ascitique inférieur à $11\\text{ g/L}$.",
         "Le BK est très rarement isolé à l'examen direct du liquide d'ascite entre lame et lamelle après coloration de Ziehl-Neelsen."
       ],
-      "answer": "B"
+      "answer": "B",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -6870,7 +6891,8 @@
         "Se développe sur un foie pathologique.",
         "Le traitement est médico-chirurgical."
       ],
-      "answer": "AB"
+      "answer": "AB",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -6987,7 +7009,8 @@
         "Les IPP sont moins efficaces que les antiacides et les alginates.",
         "L'endobrachyœsophage est un état précancéreux qui nécessite une surveillance endoscopique."
       ],
-      "answer": "AD"
+      "answer": "AD",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -7013,7 +7036,7 @@
         "Se voit en cas d'insuffisance hépatocellulaire.",
         "Ne se voit jamais en cas d'hépatite auto-immune."
       ],
-      "answer": "AC"
+      "answer": "A"
     },
     {
       "year": 2024,
@@ -7143,7 +7166,8 @@
         "Elle est constante dans la maladie cœliaque.",
         "Une quantité de graisses dans les selles supérieure à $7\\text{ g/jour}$."
       ],
-      "answer": "BD"
+      "answer": "BD",
+      "needsReview": true
     },
     {
       "year": 2024,
@@ -7338,7 +7362,8 @@
         "La perméabilité de la veine ombilicale peut être explorée par écho-Doppler.",
         "La circulation collatérale se développe [entre le système porte et le système cave]."
       ],
-      "answer": "CD"
+      "answer": "CD",
+      "needsReview": true
     },
     {
       "year": 2025,
@@ -7442,7 +7467,8 @@
         "Antibiotiques.",
         "Antiacides uniquement."
       ],
-      "answer": "AC"
+      "answer": "AC",
+      "needsReview": true
     },
     {
       "year": 2025,
@@ -8326,7 +8352,8 @@
         "Infection liée au niveau socio-économique",
         "Une infection chronique"
       ],
-      "answer": "C"
+      "answer": "C",
+      "needsReview": true
     },
     {
       "year": 2025,
@@ -8521,7 +8548,7 @@
         "Des antiémétiques",
         "Des anti-inflammatoires"
       ],
-      "answer": "B"
+      "answer": "A"
     },
     {
       "year": 2025,
@@ -8646,12 +8673,12 @@
       "lesson": "RCUH (Rectocolite ulcéro-hémorragique)",
       "text": "Concernant la RCUH, cocher la ou les bonnes réponses :",
       "options": [
-        "Le diagnostic de la RCUH est histologique",
+        "Se déclare souvent sur un mode progressif",
         "La manifestation extradigestive la plus fréquente est la cholangite sclérosante primitive",
         "La réalisation de la FOGD est de règle au diagnostic",
-        "Se déclare souvent sur un mode progressif"
+        "Le diagnostic de la RCUH est histologique"
       ],
-      "answer": "D"
+      "answer": "A"
     },
     {
       "year": 2025,
@@ -8674,10 +8701,10 @@
       "options": [
         "7 jours",
         "2 semaines",
-        "4 semaines",
-        "3 mois"
+        "3 mois",
+        "4 semaines"
       ],
-      "answer": "C"
+      "answer": "D"
     },
     {
       "year": 2025,
@@ -8738,11 +8765,11 @@
       "text": "La maladie cœliaque est une entéropathie due à :",
       "options": [
         "Une inflammation colique",
+        "Une malabsorption du lactose",
         "Une hypersensibilité au gluten",
-        "Une infection bactérienne",
-        "Une malabsorption du lactose"
+        "Une infection bactérienne"
       ],
-      "answer": "B"
+      "answer": "C"
     },
     {
       "year": 2025,
@@ -8765,10 +8792,10 @@
       "options": [
         "Anticorps anti-nucléaires",
         "Anticorps anti-gliadine IgG",
-        "Anticorps anti-transglutaminase IgA",
-        "Anticorps anti-mitochondries"
+        "Anticorps anti-mitochondries",
+        "Anticorps anti-transglutaminase IgA"
       ],
-      "answer": "C"
+      "answer": "D"
     },
     {
       "year": 2025,
@@ -8868,11 +8895,11 @@
       "text": "Le cholangiocarcinome distal se développe au niveau :",
       "options": [
         "Du canal cholédoque, situé en amont de la confluence biliaire inférieure et au-dessus de l'ampoule de Vater",
-        "Du canal hépatique, situé en aval de la confluence biliaire inférieure et au-dessus de l'ampoule de Vater",
         "Du canal cholédoque, situé en aval de la confluence biliaire inférieure et au-dessus de l'ampoule de Vater",
+        "Du canal hépatique, situé en aval de la confluence biliaire inférieure et au-dessus de l'ampoule de Vater",
         "Du canal cholédoque, situé en dessous du canal cystique et au-dessus de l'ampoule de Vater"
       ],
-      "answer": "CD"
+      "answer": "BD"
     },
     {
       "year": 2025,
@@ -8906,12 +8933,12 @@
       "lesson": "TD. CAT devant une ascite",
       "text": "Quelle est l'utilité de la ponction exploratrice dans le diagnostic de l'ascite ?",
       "options": [
-        "Déterminer la nature de l'épanchement",
         "Mesurer la pression intrapéritonéale",
+        "Déterminer la nature de l'épanchement",
         "Vérifier la présence d'une hypertrophie splénique",
         "Évaluer le volume du liquide d'ascite"
       ],
-      "answer": "A"
+      "answer": "B"
     },
     {
       "year": 2025,
@@ -8932,12 +8959,12 @@
       "lesson": "Tuberculose intestinale",
       "text": "Parmi les propositions suivantes concernant l'ascite au cours de la tuberculose péritonéale, quelle(s) est (sont) celle(s) exacte(s) ?",
       "options": [
-        "Est généralement pauvre en protéines (< 25 g/L)",
         "Est généralement riche en leucocytes (> 1000/mm³)",
+        "Est généralement pauvre en protéines (< 25 g/L)",
         "Les lymphocytes y prédominent (> 70 %)",
         "La recherche de BK est fréquemment positive à la culture de l'ascite"
       ],
-      "answer": "BC"
+      "answer": "AC"
     },
     {
       "year": 2025,
@@ -8976,7 +9003,8 @@
         "Infection liée au niveau socio-économique",
         "Une infection chronique"
       ],
-      "answer": "ABC"
+      "answer": "ABC",
+      "needsReview": true
     },
     {
       "year": 2025,
@@ -8984,12 +9012,12 @@
       "lesson": "Maladie ulcéreuse gastroduodénale",
       "text": "Parmi les propositions suivantes concernant l'infection gastrique par Helicobacter pylori, laquelle (lesquelles) est (sont) exacte(s) ?",
       "options": [
-        "N'explique que 1 % des cancers gastriques",
         "N'est pas un facteur suffisant de carcinogénèse gastrique",
+        "N'explique que 1 % des cancers gastriques",
         "Est un facteur reconnu de cancérogénèse gastrique (adénocarcinome)",
         "Est également un facteur de survenue de lymphome gastrique du MALT"
       ],
-      "answer": "BCD"
+      "answer": "ACD"
     },
     {
       "year": 2025,
@@ -9023,12 +9051,12 @@
       "lesson": "Maladie ulcéreuse gastroduodénale",
       "text": "Quel est le type de douleur typique d'un ulcère duodénal ?",
       "options": [
-        "Douleur épigastrique calmée par l'ingestion d'aliments",
         "Douleur épigastrique augmentée par les repas",
+        "Douleur épigastrique calmée par l'ingestion d'aliments",
         "Douleur thoracique irradiant dans le bras gauche",
         "Douleur abdominale diffuse"
       ],
-      "answer": "A"
+      "answer": "B"
     },
     {
       "year": 2025,
@@ -9063,11 +9091,11 @@
       "text": "Le risque de dégénérescence d'un polype est d'autant plus important que :",
       "options": [
         "La taille ne dépasse pas 1 cm",
-        "Le type histologique est tubuleux",
         "Le type histologique est villeux",
+        "Le type histologique est tubuleux",
         "La forme pédiculée de la base"
       ],
-      "answer": "C"
+      "answer": "B"
     },
     {
       "year": 2025,
@@ -9114,12 +9142,12 @@
       "lesson": "Hernie diaphragmatique",
       "text": "Dans la hernie diaphragmatique postéro-latérale gauche, l'examen clinique retrouve (cochez les propositions justes) :",
       "options": [
+        "Un abdomen excavé",
         "Un hémithorax droit bombé moins mobile",
         "Déviation des bruits du cœur à droite",
-        "Un abdomen excavé",
         "Murmure vésiculaire bien perçu à gauche"
       ],
-      "answer": "BC"
+      "answer": "AC"
     },
     {
       "year": 2025,
@@ -9168,8 +9196,8 @@
       "options": [
         "Des antalgiques",
         "Des antibiotiques",
-        "Des anti-inflammatoires",
-        "Des antiémétiques"
+        "Des antiémétiques",
+        "Des anti-inflammatoires"
       ],
       "answer": "A"
     },
@@ -9393,7 +9421,8 @@
         "(1, 2, 3)",
         "(3, 4, 5)"
       ],
-      "answer": "A"
+      "answer": "A",
+      "needsReview": true
     },
     {
       "year": 2026,
@@ -9731,7 +9760,7 @@
         "Le forage au laser est proposé comme traitement palliatif",
         "Une jéjunostomie d'alimentation peut être proposée dans certains cas"
       ],
-      "answer": "D"
+      "answer": "A"
     },
     {
       "year": 2026,
@@ -9900,7 +9929,8 @@
         "(2, 4)",
         "(3, 4)"
       ],
-      "answer": "B"
+      "answer": "B",
+      "needsReview": true
     },
     {
       "year": 2026,

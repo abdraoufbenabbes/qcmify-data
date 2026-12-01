@@ -1,4 +1,4 @@
-# QCMify — app + tooling (v1.20.0)
+# QCMify — app + tooling (v1.21.0)
 
 The revision app plus the development tooling around it. The app itself is still a
 single `index.html` with no runtime dependencies; everything else is only needed
@@ -53,7 +53,25 @@ the opened file; other browsers download a corrected copy to replace in the repo
 
 The per-question **“Tu dois revérifier celui-ci”** checkbox stores an optional
 `needsReview: true` on that question. In quiz mode the flag stays invisible until
-the answer is verified, then shows the light-red review tag and card frame.
+the answer is verified, then drops in from the top of the page as a review
+banner and leaves a light-red card frame.
+
+## What changed in 1.21.0
+
+- **Duplicate alignment.** The twelve 2025 R2/R3 pairs with shuffled choices now
+  use the R2 option order, with their answer letters remapped to match.
+- **Conflicting duplicate keys.** Six genuine disagreements were corrected:
+  hydatid cyst, RGO, METAVIR, TB peritonitis, oesophageal cancer and acute
+  pancreatitis. The hiatal-hernia 2023/2024 pair was intentionally left
+  untouched.
+- **Review flags.** Thirty unresolved gastro items now carry `needsReview: true`
+  (32 flags in the bank when the two existing ones are included).
+- **Top review banner.** The in-card review tag is gone. A themed banner drops
+  from the top of the page after verification, stays for nine seconds, pauses the
+  reading flow without blocking the question, and can be dismissed by click or
+  Escape. It is hidden in print and respects reduced-motion settings.
+- **Data refresh.** `DATA_VERSION` moved to 18 so returning clients fetch the
+  corrected bank.
 
 ## What changed in 1.20.0
 
