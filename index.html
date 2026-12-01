@@ -52,6 +52,7 @@
   --success:#34c759;--success-soft:rgba(52,199,89,.09);--success-border:rgba(52,199,89,.3);--success-text:#137a38;
   --danger:#ff3b30;--danger-soft:rgba(255,59,48,.08);--danger-border:rgba(255,59,48,.3);--danger-text:#d70015;
   --warning:#ff9500;--warning-soft:rgba(255,149,0,.10);--warning-border:rgba(255,149,0,.30);--warning-text:#a35500;
+  --k-blue:#2563eb;--k-blue-soft:rgba(37,99,235,.10);--k-box:#f2f3f5;--k-box-border:#e2e5e9;
   --shadow-sm:0 1px 2px rgba(0,0,0,.03);
   --shadow-md:0 2px 8px rgba(0,0,0,.04),0 1px 2px rgba(0,0,0,.03);
   --shadow-lg:0 12px 32px rgba(0,0,0,.08);
@@ -69,6 +70,7 @@ html.theme-dark{
   --success:#34d399;--success-soft:rgba(52,211,153,.12);--success-border:rgba(52,211,153,.42);--success-text:#6ee7b7;
   --danger:#ec4899;--danger-soft:rgba(236,72,153,.14);--danger-border:rgba(236,72,153,.42);--danger-text:#f472b6;
   --warning:#fbbf24;--warning-soft:rgba(251,191,36,.12);--warning-border:rgba(251,191,36,.40);--warning-text:#fbbf24;
+  --k-blue:#3b82f6;--k-blue-soft:rgba(59,130,246,.14);--k-box:rgba(255,255,255,.055);--k-box-border:rgba(255,255,255,.09);
   --shadow-sm:0 1px 2px rgba(0,0,0,.4);
   --shadow-md:0 2px 8px rgba(0,0,0,.5);
   --shadow-lg:0 12px 32px rgba(0,0,0,.6);
@@ -311,6 +313,16 @@ html.theme-dark .repeat-session-banner::after{background:linear-gradient(110deg,
 @keyframes repeatShine{to{transform:translateX(120%)}}
 @media (max-width:520px){.repeat-session-banner{gap:9px;padding:11px 12px}.repeat-session-icon{width:32px;height:32px;flex-basis:32px}.repeat-session-icon svg{width:16px;height:16px}.repeat-session-copy strong{font-size:13px}.repeat-session-copy span{font-size:11.5px}.repeat-session-count{font-size:12px;padding:3px 7px}}
 .q-text{font-size:15.5px;font-weight:500;line-height:1.55;letter-spacing:-.015em;margin-bottom:14px;white-space:pre-wrap}
+.q-text.has-k{margin-bottom:10px}
+.k-statements{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.k-stmt{flex:1 1 255px;min-width:0;display:flex;align-items:flex-start;gap:9px;padding:9px 11px;background:var(--k-box);border:1px solid var(--k-box-border);border-radius:12px;font-size:13.5px;line-height:1.45;color:var(--text);transition:background .16s var(--ease),border-color .16s var(--ease),color .16s var(--ease),box-shadow .16s var(--ease)}
+.k-stmt .k-n{flex:0 0 21px;width:21px;height:21px;border-radius:7px;display:grid;place-items:center;background:rgba(0,0,0,.07);color:var(--text-3);font-size:11.5px;font-weight:800;line-height:1;margin-top:1px;transition:background .16s var(--ease),color .16s var(--ease)}
+html.theme-dark .k-stmt .k-n{background:rgba(255,255,255,.09)}
+html.theme-dark .k-stmt.on .k-n{background:rgba(255,255,255,.22)}
+.k-stmt .k-t{min-width:0;flex:1;white-space:normal;overflow-wrap:anywhere}
+.k-stmt.on{background:var(--k-blue);border-color:var(--k-blue);color:#fff;box-shadow:0 3px 12px rgba(37,99,235,.22)}
+.k-stmt.on .k-n{background:rgba(255,255,255,.20);color:#fff}
+@media (max-width:520px){.k-stmt{flex-basis:100%;font-size:13px}}
 .options{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
 .opt{display:flex;align-items:flex-start;gap:11px;padding:10px 13px;background:rgba(0,0,0,.02);border:1px solid transparent;border-radius:var(--radius-sm);font-family:inherit;font-size:14px;color:var(--text);line-height:1.5;text-align:left;width:100%;transition:all .15s var(--ease);cursor:pointer;user-select:text;-webkit-user-select:text}
 html.theme-dark .opt{background:rgba(255,255,255,.03)}
@@ -538,6 +550,8 @@ body.tg-promo-open{overflow:hidden}
   .q-card{break-inside:avoid;page-break-inside:avoid;border:1px solid #ddd;box-shadow:none;margin-bottom:10px;padding:12px;animation:none !important;content-visibility:visible}
   .q-text{font-size:12.5pt}
   .opt{border:1px solid #e2e2e2;background:#fff}
+  .k-stmt{background:#f5f5f5 !important;border-color:#ddd !important;color:#000 !important;box-shadow:none !important}
+  .k-stmt.on{background:#dbeafe !important;border-color:#93c5fd !important;color:#000 !important}
   .feedback{border:1px solid #999}
 }
 </style>
@@ -879,6 +893,12 @@ body.tg-promo-open{overflow:hidden}
         disagreed (dialysis, renal biopsy, kidney size, haematuria, IIEF-5)
       · clarified five stem/option/answer mismatches (paraneoplastic phosphate,
         stone imaging, obstructive anuria)
+    v1.20.0 — Type K (numbered-propositions) questions:
+      · numbered statements are parsed out of the stem and rendered as grey
+        boxes between the stem and the A–D combinations, two-up and wrapping
+      · selecting a combination highlights the referenced boxes in blue before
+        verification; the copy button now prints them as a numbered list
+      · print styles keep the boxes readable; no bank or answer-key changes
     v1.19.0 — year-4 gastroenterology bank:
       · 799 exam questions (2020–2026) parsed from the provided papers and
         mapped to the 33 gastro courses + 8 TD review themes
@@ -907,7 +927,7 @@ body.tg-promo-open{overflow:hidden}
       · restored the original BE key on the CKD / renal-size question
    ════════════════════════════════════════════════════════════════ */
 
-const APP_VERSION = "1.19.0";
+const APP_VERSION = "1.20.0";
 /* Relative on purpose: the app, questions/ and manifest.json ship from the same
    origin. Absolute URLs made previews/localhost fetch cross-origin, which the
    service worker then refused to cache, so banks were not available offline.
@@ -1042,6 +1062,7 @@ const T = {
     questionCopied: 'La question a été copiée',
     copyFailed: 'Copie impossible',
     needsReviewNote: 'Tu dois revérifier celui-ci',
+    kStatements: 'Propositions numérotées',
 
     repeated: 'Répétée',
     repeatTitle: 'Cette question apparaît plusieurs fois',
@@ -1149,6 +1170,7 @@ const T = {
     questionCopied: 'Question copied',
     copyFailed: 'Could not copy',
     needsReviewNote: 'You need to double-check this one',
+    kStatements: 'Numbered statements',
 
     repeated: 'Repeated',
     repeatTitle: 'This question appears more than once',
@@ -1605,6 +1627,40 @@ function touchModule(slug) {
   }
 }
 
+/* Some exams use the "type K" layout: the propositions are numbered inside
+   the stem and each choice is a combination such as (1, 3, 5). Keeping those
+   numbers in the stem makes the card hard to scan, so the renderer pulls them
+   out into separate statement boxes and maps every combination back to them. */
+function parseComboOption(opt) {
+  const s = String(opt == null ? '' : opt).trim();
+  const m = s.match(/^[\(\[]?\s*(\d(?:\s*[,;+–—-]\s*\d)+)\s*[\)\]]?$/);
+  if (!m) return null;
+  const nums = m[1].split(/\s*[,;+–—-]\s*/).map(Number);
+  return nums.every(n => Number.isFinite(n) && n > 0) ? nums : null;
+}
+function parseTypeK(text, options) {
+  if (!Array.isArray(options) || options.length < 2) return null;
+  const combos = options.map(parseComboOption);
+  if (combos.some(c => !c)) return null;
+  const source = String(text == null ? '' : text);
+  const marks = [];
+  const re = /(?:^|\s)([1-9])[\.\)]\s+/g;
+  let m;
+  while ((m = re.exec(source))) {
+    const lead = /^\s/.test(m[0]) ? 1 : 0;
+    marks.push({ n: +m[1], start: m.index + lead, end: re.lastIndex });
+  }
+  if (marks.length < 2 || marks[0].n !== 1) return null;
+  for (let i = 0; i < marks.length; i++) {
+    if (marks[i].n !== i + 1) return null;
+  }
+  const stem = source.slice(0, marks[0].start).trim();
+  const statements = marks.map((mark, i) => source.slice(mark.end, i + 1 < marks.length ? marks[i + 1].start : source.length).trim());
+  if (!stem || statements.some(s => !s)) return null;
+  const valid = combos.every(c => c.length >= 2 && new Set(c).size === c.length && c.every(n => n >= 1 && n <= statements.length));
+  return valid ? { stem, statements, combos } : null;
+}
+
 function normalizeModuleData(raw, slug) {
   if (!raw || !Array.isArray(raw.questions)) throw new Error('missing "questions" array');
   if (raw.questions.length === 0) {
@@ -1631,6 +1687,7 @@ function normalizeModuleData(raw, slug) {
     const ok = Number.isFinite(year) && Number.isFinite(rot) && text
       && options.length >= 2 && options.every(Boolean) && answer.length > 0;
     if (!ok) { dropped++; return; }
+    const typeK = parseTypeK(text, options);
     const item = {
       year, rot,
       unit: String(q.unit == null ? '' : q.unit).trim(),
@@ -1655,7 +1712,11 @@ function normalizeModuleData(raw, slug) {
     item._hay = fold(stripTags(text) + '\n' + options.join('\n'));
     /* Sanitised markup is cached per question: a card can be re-rendered after
        every answer, and re-parsing the stem/options each time is wasted work. */
-    item._textHtml = richText(text);
+    item._stem = typeK ? typeK.stem : text;
+    item._statements = typeK ? typeK.statements : null;
+    item._statementsHtml = typeK ? typeK.statements.map(s => richText(s)) : null;
+    item._combos = typeK ? typeK.combos : null;
+    item._textHtml = richText(item._stem);
     item._optionHtml = options.map(o => richText(o));
     item._answerLetters = answer.split('');
     item._repOptions = [...new Set(options.map(canonOption).filter(Boolean))];
@@ -2088,6 +2149,19 @@ function afterAnswerChange(qid) {
   schedulePersist();
 }
 
+/* Paint the numbered statement boxes for the combinations currently selected. */
+function syncKBoxes(card, uAns) {
+  const on = new Set();
+  card.querySelectorAll('[data-k-combo]').forEach(btn => {
+    if (!uAns.has(btn.dataset.letter) || !btn.dataset.kCombo) return;
+    btn.dataset.kCombo.split(',').forEach(n => {
+      const num = Number(n);
+      if (num) on.add(num);
+    });
+  });
+  card.querySelectorAll('[data-k-n]').forEach(box => box.classList.toggle('on', on.has(Number(box.dataset.kN))));
+}
+
 /* A selection toggle doesn't need a full card rebuild: only classes, aria and the
    two action buttons change. Cheaper, and it keeps the user's focus in place. */
 function updateSelectionUI(qid) {
@@ -2100,6 +2174,7 @@ function updateSelectionUI(qid) {
       btn.classList.toggle('selected', on);
       btn.setAttribute('aria-pressed', String(on));
     });
+    syncKBoxes(card, uAns);
     const validate = card.querySelector('[data-validate-qid]');
     if (validate) validate.disabled = uAns.size === 0;
     const clear = card.querySelector('[data-clear-qid]');
@@ -3321,6 +3396,16 @@ function renderQuestionCard(q, idx, qid) {
   const showRepeat = q._repCount > 1 && !state.exam && !repeatSession;
 
   const optionHtml = q._optionHtml || q.options.map(o => richText(o));
+  const kSelected = new Set();
+  if (q._combos) q._combos.forEach((combo, j) => {
+    if (combo && uAns.has(LETTERS[j])) combo.forEach(n => kSelected.add(n));
+  });
+  const statementsHtml = q._statementsHtml && q._statementsHtml.length
+    ? `<div class="k-statements" role="group" aria-label="${esc(t('kStatements'))}">${q._statementsHtml.map((s, i) => {
+        const n = i + 1;
+        return `<div class="k-stmt${kSelected.has(n) ? ' on' : ''}" data-k-n="${n}"><span class="k-n">${n}</span><span class="k-t">${s}</span></div>`;
+      }).join('')}</div>`
+    : '';
   const opts = q.options.map((c, j) => {
     const L = LETTERS[j];
     const isSel = uAns.has(L);
@@ -3339,7 +3424,7 @@ function renderQuestionCard(q, idx, qid) {
       }
       else if (!isCor && isSel) { cls += ' incorrect'; mark = '<span class="cross" aria-hidden="true">✕</span>'; }
     } else if (isSel) cls += ' selected';
-    return `<button class="${cls}" data-opt-qid="${qid}" data-letter="${L}" aria-pressed="${isSel}" ${isChecked ? 'disabled' : ''}>
+    return `<button class="${cls}" data-opt-qid="${qid}" data-letter="${L}" data-k-combo="${q._combos && q._combos[j] ? q._combos[j].join(',') : ''}" aria-pressed="${isSel}" ${isChecked ? 'disabled' : ''}>
       <span class="letter">${L}</span>
       <span class="text">${optionHtml[j]}${sr}</span>${mark}
     </button>`;
@@ -3373,7 +3458,8 @@ function renderQuestionCard(q, idx, qid) {
         <span class="q-index">${String(idx + 1).padStart(2, '0')}</span>
       </div>
     </div>
-    <div class="q-text">${q._textHtml != null ? q._textHtml : richText(q.text)}</div>
+    <div class="q-text${statementsHtml ? ' has-k' : ''}">${q._textHtml != null ? q._textHtml : richText(q.text)}</div>
+    ${statementsHtml}
     <div class="options">${opts}</div>
     <div class="q-footer">
       <div class="action-btns">
@@ -3812,13 +3898,16 @@ function questionPlainText(value) {
    out of the text so the question can be shared without spoiling it. */
 function questionClipboardText(q) {
   const choices = q.options.map((opt, i) => `${LETTERS[i]}. ${questionPlainText(opt)}`).join('\n');
-  return [
-    'Question',
-    questionPlainText(q.text),
-    '',
-    'Les Choix',
-    choices
-  ].join('\n');
+  const parts = ['Question'];
+  if (q._statements && q._statements.length) {
+    parts.push(questionPlainText(q._stem || q.text));
+    parts.push('', t('kStatements'));
+    parts.push(q._statements.map((s, i) => `${i + 1}. ${questionPlainText(s)}`).join('\n'));
+  } else {
+    parts.push(questionPlainText(q.text));
+  }
+  parts.push('', 'Les Choix', choices);
+  return parts.join('\n');
 }
 
 function legacyCopy(text) {

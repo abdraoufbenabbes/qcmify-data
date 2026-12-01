@@ -1,4 +1,4 @@
-# QCMify — app + tooling (v1.19.0)
+# QCMify — app + tooling (v1.20.0)
 
 The revision app plus the development tooling around it. The app itself is still a
 single `index.html` with no runtime dependencies; everything else is only needed
@@ -54,6 +54,19 @@ the opened file; other browsers download a corrected copy to replace in the repo
 The per-question **“Tu dois revérifier celui-ci”** checkbox stores an optional
 `needsReview: true` on that question. In quiz mode the flag stays invisible until
 the answer is verified, then shows the light-red review tag and card frame.
+
+## What changed in 1.20.0
+
+- **Type K presentation.** Numbered propositions are extracted from the stem
+  and shown as grey boxes between the stem and the A–D combinations. The boxes
+  sit two-up on desktop and one-up on narrow screens.
+- **Blue combination preview.** Selecting a combination option highlights the
+  propositions it references (for example A = 1+3+5 colours boxes 1, 3 and 5)
+  before the answer is checked.
+- **Copy and print.** The copy button now prints the statements as a numbered
+  list instead of a run-on stem, and print styles keep the boxes readable.
+- **No data changes.** The gastro bank, its keys and `DATA_VERSION` are
+  unchanged.
 
 ## What changed in 1.19.0
 
