@@ -1,6 +1,6 @@
 {
   "name": "qcmify-prototype",
-  "version": "1.22.2",
+  "version": "1.22.3",
   "private": true,
   "description": "QCMify revision app — dev tooling only (the app itself has no runtime dependencies)",
   "scripts": {

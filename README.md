@@ -1,4 +1,4 @@
-# QCMify — app + tooling (v1.22.2)
+# QCMify — app + tooling (v1.22.3)
 
 The revision app plus the development tooling around it. The app itself is still a
 single `index.html` with no runtime dependencies; everything else is only needed
@@ -55,6 +55,15 @@ The per-question **“Tu dois revérifier celui-ci”** checkbox stores an optio
 `needsReview: true` on that question. In quiz mode the flag stays invisible until
 the answer is verified, then drops in from the top of the page as a review
 banner and leaves a light-red card frame.
+
+## What changed in 1.22.3
+
+- **i7ssen Academy icon hidden (temporary).** The top-bar icon, its “Découvrez
+  notre nouvelle plateforme” callout and the thin rule that separated it are no
+  longer drawn, and its language/localStorage wiring is skipped — so the space
+  and the extra work both go. Nothing was deleted: set
+  `window.I7_ACADEMY_ENABLED = true` in the small switch block above `<header>`
+  to bring it back. No data change.
 
 ## What changed in 1.22.2
 

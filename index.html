@@ -617,6 +617,16 @@ body.tg-promo-open{overflow:hidden}
   </div>
 </div>
 
+<script>
+/* TEMP: i7ssen Academy header icon is hidden, not deleted. Set to true to restore it. */
+window.I7_ACADEMY_ENABLED = false;
+if (!window.I7_ACADEMY_ENABLED) document.documentElement.classList.add('i7-off');
+</script>
+<style>
+/* TEMP: hide the i7ssen icon, its "new platform" callout and the rule that only separated them. */
+html.i7-off .header-i7,html.i7-off #i7-bubble,html.i7-off .header-sep{display:none!important}
+</style>
+
 <header class="site-header">
   <div class="container">
     <div class="header-left">
@@ -972,7 +982,7 @@ body.tg-promo-open{overflow:hidden}
       · restored the original BE key on the CKD / renal-size question
    ════════════════════════════════════════════════════════════════ */
 
-const APP_VERSION = "1.22.2";
+const APP_VERSION = "1.22.3";
 /* Relative on purpose: the app, questions/ and manifest.json ship from the same
    origin. Absolute URLs made previews/localhost fetch cross-origin, which the
    service worker then refused to cache, so banks were not available offline.
@@ -2690,6 +2700,7 @@ function hideReviewOverlay() {
 }
 
 /* ════════════ PAGE CHROME (language-dependent, view-independent) ════════════ */
+const I7_ACADEMY_ENABLED = window.I7_ACADEMY_ENABLED !== false;   // TEMP: see the hide switch before <header>
 const I7_SEEN_KEY = 'qcm-i7-seen';
 
 function i7BubbleWasSeen() {
@@ -2697,6 +2708,7 @@ function i7BubbleWasSeen() {
 }
 
 function dismissI7Bubble() {
+  if (!I7_ACADEMY_ENABLED) return;
   const bubble = $('i7-bubble');
   if (bubble) bubble.classList.add('is-dismissed');
   try { localStorage.setItem(I7_SEEN_KEY, '1'); } catch (e) {}
@@ -2727,12 +2739,12 @@ function renderChrome() {
     headerTg.setAttribute('aria-label', t('tgHeaderLabel'));
     headerTg.title = t('tgHeaderLabel');
   }
-  const headerI7 = $('header-i7');
+  const headerI7 = I7_ACADEMY_ENABLED ? $('header-i7') : null;
   if (headerI7) {
     headerI7.setAttribute('aria-label', t('i7HeaderLabel'));
     headerI7.title = t('i7HeaderLabel');
   }
-  const i7Bubble = $('i7-bubble');
+  const i7Bubble = I7_ACADEMY_ENABLED ? $('i7-bubble') : null;
   if (i7Bubble) {
     i7Bubble.textContent = t('i7Bubble');
     if (i7BubbleWasSeen()) i7Bubble.classList.add('is-dismissed');
